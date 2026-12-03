@@ -54,6 +54,33 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": ".",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "hizmet_ipuclari": [
+   "4bf58dd8d48988d196941735"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": "çorlu",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.141235,
+  "lng": 27.839994,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.141235,27.839994",
+  "yandex_url": "https://yandex.com/maps/?text=.&ll=27.839994%2C41.141235&z=17",
+  "osm_url": null,
+  "fsq_id": "5a9546483b83071437a0c212",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
   "ad": "1 No'lu Sağlık Ocağı",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -1438,7 +1465,7 @@
   "fsq_id": "58221b9749e90011b52fe68e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "9b641ac1-34aa-42b1-9bd4-3d3878a4d5d5",
   "alt": "muayenehane"
  },
@@ -1933,7 +1960,7 @@
   "fsq_id": "562f352d498eef9971f73c02",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "ada12f79-4cab-46e8-a632-2348b864154d"
  },
  {
@@ -2042,7 +2069,7 @@
   "fsq_id": "53b2c891498e8cd08342a1ef",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "216916f2-df41-4825-8777-6127c869ee7f",
   "alt": "muayenehane"
  },
@@ -2154,7 +2181,7 @@
   "fsq_id": "56838df6498e5253c38e9e55",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "5139b8f5-4ad6-4e19-af74-c9786e843dc2",
   "alt": "muayenehane"
  },
@@ -3186,7 +3213,7 @@
   "fsq_id": "53b289fb498e8128514cf63d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "62405c77-c7a0-45d4-8976-d3f2a5487acb",
   "alt": "muayenehane"
  },
@@ -3269,7 +3296,7 @@
   "fsq_id": "573194e2498e6b3ca2048fd4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "254de735-0b41-4902-a4dd-1cef534f6768",
   "alt": "muayenehane"
  },
@@ -4403,11 +4430,11 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d196941735"
   ],
-  "adres": null,
+  "adres": "Muhittin Mah. Çorlu",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0282) 651 10 51",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -4529,7 +4556,7 @@
   "fsq_id": "60c3e3d7fe532514ad782b85",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "dea69a66-ad29-48f6-8395-6dee010c8548"
  },
  {
@@ -5678,7 +5705,7 @@
   "fsq_id": "56dd672e498ef15011fde0c1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "74673dd4-85db-4c95-964c-b35ade89cfdb"
  },
  {
@@ -5898,7 +5925,7 @@
   "fsq_id": "60a8db7ad4e8e64653aab56e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "3c003f55-f87f-4755-9160-69dbc24fe9f3"
  },
  {
@@ -6286,7 +6313,7 @@
   "fsq_id": "565d3994498ef6985bd808d9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "75799511-b18f-4e09-acfe-6a37c8e8ee79",
   "alt": "muayenehane"
  },
@@ -6342,7 +6369,7 @@
   "fsq_id": "594250873b83073d003d5c2d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "a92bdb4e-c250-44ea-84d4-56af48ed6faf",
   "alt": "muayenehane"
  },
@@ -6371,7 +6398,7 @@
   "fsq_id": "56d45f0a498ea69d3e7422c3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "c3dbb45c-c9cd-4ecb-ad7f-5a74a67cf7c5",
   "alt": "muayenehane"
  },
@@ -7607,7 +7634,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15620243053888,27.83878091908663",
   "yandex_url": "https://yandex.com/maps/?text=Emlak Konutları Aile Sağlık Ocağı&ll=27.83878091908663%2C41.15620243053888&z=17",
   "osm_url": null,
-  "fsq_id": "54646ffd498e2cad5ffdcf93",
+  "fsq_id": "53e328f1498eea3dcf0de23d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -7934,7 +7961,7 @@
   "fsq_id": "5023a19fe4b00ac2d85b3575",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "212e0e2c-f500-46be-9d07-f4b2584875f1",
   "alt": "muayenehane"
  },
@@ -8079,7 +8106,7 @@
   "fsq_id": "55d58670498ee2a886d5207a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "90f60770-02f4-4a03-be6d-10e1409eb8d3",
   "alt": "muayenehane"
  },
@@ -12466,7 +12493,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.156099723909236,27.8182948973209",
   "yandex_url": "https://yandex.com/maps/?text=Medianka Hastanesi Acil&ll=27.8182948973209%2C41.156099723909236&z=17",
   "osm_url": null,
-  "fsq_id": "5547c710498ef5c9d2dfe4e8",
+  "fsq_id": "55794954498e71f91d9da5bf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -14288,7 +14315,7 @@
   "fsq_id": "53f1a596498e350b17f0cab9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "b78219be-6b4d-4cd1-aca6-e453e6df76dd",
   "alt": "muayenehane"
  },
@@ -14560,7 +14587,7 @@
   "fsq_id": "604f7d20d8059c6f99bfc3c0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "ce795aa7-c84d-477c-b712-ba6f2bfbc85a"
  },
  {
@@ -15348,7 +15375,7 @@
   "fsq_id": "515405ade4b0d7cf3ac6b023",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "bff75061-faaa-4096-93db-969ddb00a21f",
   "alt": "muayenehane"
  },
@@ -15406,7 +15433,7 @@
   "fsq_id": "5215c7ae498eabef8a71cec2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "6d5f6760-e7d6-4508-925b-7eb15d1cfd7b",
   "alt": "muayenehane"
  },
@@ -15548,7 +15575,7 @@
   "fsq_id": "66787cf139d933104f8a1951",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "19c3dcfd-c701-4fd3-baac-e63724618db7"
  },
  {
@@ -16224,10 +16251,10 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15470535171063,27.822505015720047",
   "yandex_url": "https://yandex.com/maps/?text=Optimed Cerrahi Tıp Merkezi&ll=27.822505015720047%2C41.15470535171063&z=17",
   "osm_url": null,
-  "fsq_id": "519f72c9498ec0c002a7b889",
+  "fsq_id": "5bbb560b2bf29b002d1a6e36",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "a06beb2b-bf61-4fce-b287-e4d67ac59900",
   "alt": "muayenehane"
  },
@@ -16992,7 +17019,7 @@
   "fsq_id": "4e6106c7ae60e9edf520460e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "a82658a6-60e8-4506-adf7-df1d32f2c9ae"
  },
  {
@@ -17413,8 +17440,8 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0282) 684 02 00",
+  "web": "https://www.reyaphastanesi.com.tr/index.php",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -17586,7 +17613,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15337722890422,27.8287559145144",
   "yandex_url": "https://yandex.com/maps/?text=Reyap Hastanesi Radyoloji Bölümü&ll=27.8287559145144%2C41.15337722890422&z=17",
   "osm_url": null,
-  "fsq_id": "55cede61498e869b77b8cf20",
+  "fsq_id": "5acd9e7295d98634dbb83a21",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -18674,7 +18701,7 @@
   "fsq_id": "567a6497498e18a77c604ebb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "e4772dc4-f7fd-4a12-9f9e-55f85440f11c"
  },
  {
@@ -18763,7 +18790,7 @@
   "fsq_id": "637cb82ec7ee712500d251ab",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "73e2dfac-6d02-44d9-bb88-98f891447be5"
  },
  {
@@ -19538,7 +19565,7 @@
   "fsq_id": "647ee127fbe75568691bb521",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "b7f5e573-67d7-45e9-94dd-4c8d54b47a53",
   "alt": "muayenehane"
  },
@@ -20679,7 +20706,7 @@
   "fsq_id": "563af305498eaf512aaa3371",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "5a7386aa-9d63-4a24-97ac-613066c996fe"
  },
  {
@@ -20735,7 +20762,7 @@
   "fsq_id": "58b56a2d8ae36375a8f7fe9e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "a66308af-827e-4588-9ca1-1d4447e08fa3",
   "alt": "muayenehane"
  },
@@ -21464,7 +21491,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.98144795070236,27.512860955409817",
   "yandex_url": "https://yandex.com/maps/?text=Tekirdağ Devlet Hastanesi Onkoloji&ll=27.512860955409817%2C40.98144795070236&z=17",
   "osm_url": null,
-  "fsq_id": "56fcb273498ed2bf272a9b89",
+  "fsq_id": "550970a9498e88e39911007d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -22260,7 +22287,7 @@
   "fsq_id": "525bb90111d2cf380f7952ef",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "ee81e98b-5ae8-4308-9cf1-2c497764fe4f",
   "alt": "muayenehane"
  },
@@ -23059,7 +23086,7 @@
   "fsq_id": "52677e2a498efbacc9a6a0c4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "efedd99f-2a62-4541-8c9d-e0fb00d3d6f3",
   "alt": "muayenehane"
  },
@@ -23444,7 +23471,7 @@
   "fsq_id": "67e520cc6c56926105868a3b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "fdeec756-36de-445c-a217-ba511083bd94",
   "alt": "muayenehane"
  },
@@ -23473,7 +23500,7 @@
   "fsq_id": "618f98c028314438d28a22b4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "e838f276-9f39-41c1-aa80-8a02c2b32adb"
  },
  {
@@ -23586,7 +23613,7 @@
   "fsq_id": "53b15131498e1475af13a0c4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "8d2905b5-1bd7-48a1-b7dc-bbda366288dd",
   "alt": "muayenehane"
  },
@@ -23917,7 +23944,7 @@
   "fsq_id": "4fcd91e3e4b0e42eec355d1c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "b759781e-617c-4b7e-b5bf-150b23acefdd",
   "alt": "muayenehane"
  },
@@ -24242,7 +24269,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.983044,27.570192",
   "yandex_url": "https://yandex.com/maps/?text=Yaşam Hastanesi&ll=27.570192%2C40.983044&z=17",
   "osm_url": null,
-  "fsq_id": "57440b42498e18d8eaf4ab70",
+  "fsq_id": "57440eec498e78750a008cdc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -24625,7 +24652,7 @@
   "fsq_id": "541c130e498ea8146bd0e097",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "401bf46a-af6e-4749-85a1-a944ac289f83",
   "alt": "muayenehane"
  },
@@ -24791,7 +24818,7 @@
   "fsq_id": "65a5389b5357dd60b21657d2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "517bac4e-fe13-4c40-84fb-198174fcfb8b"
  },
  {
@@ -24981,7 +25008,7 @@
   "fsq_id": "521a0f6a498e368a521a3f85",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "cb41da17-cf56-44d3-990f-5bd1c912865b",
   "alt": "muayenehane"
  },
@@ -26366,7 +26393,7 @@
   "fsq_id": "50c99edf498edd8aa9c8d9fc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "ae3e5952-5778-4e0c-b022-0d7bffb05a79",
   "alt": "muayenehane"
  },
@@ -26935,7 +26962,7 @@
   "fsq_id": "538839c1498e1afc1633e5d4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "d4006c6b-edec-4092-b2b0-de632e739f95",
   "alt": "muayenehane"
  },
@@ -26988,7 +27015,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.152473,27.834684",
   "yandex_url": "https://yandex.com/maps/?text=meral saç ekim merkezi&ll=27.834684%2C41.152473&z=17",
   "osm_url": null,
-  "fsq_id": "5814882a38fa7a8fddf3ed8e",
+  "fsq_id": "5814892c38fac9dab54152f1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -27884,7 +27911,7 @@
   "fsq_id": "50cafb37e4b0a73cc7cfd2a8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "b772a580-b602-4a8d-8961-40db14fc5676",
   "alt": "muayenehane"
  },
@@ -27913,7 +27940,7 @@
   "fsq_id": "5523868e498e1056dbe72e73",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "99a1a7e8-f7cb-4b98-ae05-b786d65157a2",
   "alt": "muayenehane"
  },
@@ -29049,7 +29076,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.97695270123822,27.51322257669827",
   "yandex_url": "https://yandex.com/maps/?text=Çebilerin Muayenehanesi&ll=27.51322257669827%2C40.97695270123822&z=17",
   "osm_url": null,
-  "fsq_id": "518df14a498e1e03332eed46",
+  "fsq_id": "517695dbe4b0dfa381af2be4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -29245,7 +29272,7 @@
   "fsq_id": "56b609ae498e68d95abed90f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "9ff3f712-ea76-495c-8ded-63fbf5ec3791",
   "alt": "muayenehane"
  },
@@ -29840,7 +29867,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15740215747307,27.806236328115418",
   "yandex_url": "https://yandex.com/maps/?text=Çorlu Askeri Hastanesi Fizik Tedavi Servisi&ll=27.806236328115418%2C41.15740215747307&z=17",
   "osm_url": null,
-  "fsq_id": "593e54276bdee61f1534958b",
+  "fsq_id": "57a31eaf498e3f285290aa63",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -30123,12 +30150,12 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d196941735"
   ],
-  "adres": null,
+  "adres": "Zafer Mah Bülent Ecevit Bulvarı",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0282) 652 60 66",
+  "web": "http://www.cdh.gov.tr",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -30138,7 +30165,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.14262,27.837133",
   "yandex_url": "https://yandex.com/maps/?text=Çorlu Devlet Hastanesi Dahiliye Erkek Ekg&ll=27.837133%2C41.14262&z=17",
   "osm_url": null,
-  "fsq_id": "57e8c4cc498e32fd805c3ce1",
+  "fsq_id": "5522cb11498e190b1bcd0bbb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -30356,7 +30383,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=41.141868,27.8394",
   "yandex_url": "https://yandex.com/maps/?text=Çorlu Devlet Hastanesi Çocuk Polikliniği&ll=27.8394%2C41.141868&z=17",
   "osm_url": null,
-  "fsq_id": "5522cb11498e190b1bcd0bbb",
+  "fsq_id": "57691a14498ea43391f7bd09",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -31270,8 +31297,8 @@
   "il": null,
   "ilce": "Çorlu",
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0282) 673 73 73",
+  "web": "http://www.corluvatan.com",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -33690,6 +33717,33 @@
   "yandex_url": "https://yandex.com/maps/?text=şifa hastanesi genel cerrahi polikliniği&ll=27.820271%2C41.154504&z=17",
   "osm_url": null,
   "fsq_id": "564adbcb498ebbd327670c41",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "😥😥😥😳😳😳😷😷😷",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "hizmet_ipuclari": [
+   "4bf58dd8d48988d194941735"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.27945,
+  "lng": 27.607924,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.27945,27.607924",
+  "yandex_url": "https://yandex.com/maps/?text=😥😥😥😳😳😳😷😷😷&ll=27.607924%2C41.27945&z=17",
+  "osm_url": null,
+  "fsq_id": "56b36044498ebefebc277d70",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"

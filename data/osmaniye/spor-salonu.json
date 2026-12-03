@@ -53,7 +53,7 @@
   "fsq_id": "521cd7a111d247f22fd257fe",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "be725dfe-afce-449d-94a5-3f915bb184e7",
   "alt": "fitness"
  },
@@ -334,7 +334,7 @@
   "fsq_id": "5556edb7498e4fcd2eedb0df",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "beb81668-208d-4220-8c0e-9912fc8ed40b",
   "alt": "fitness"
  },
@@ -504,7 +504,7 @@
   "fsq_id": "51ae1f5f498e324383fcb9db",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "56361f52-85e0-4a01-bf92-87b57aa95bf5",
   "alt": "fitness"
  },
@@ -533,7 +533,7 @@
   "fsq_id": "5d82572038cbb5000899d111",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "4d2f11b5-9158-4944-affe-a1feeb3fd6f8",
   "alt": "dovus-sanatlari"
  },
@@ -1319,7 +1319,7 @@
   "fsq_id": "67c08cb3fca60962f83adb39",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "732f943c-766b-4d29-b16a-a30cda37a1a9",
   "alt": "fitness"
  },
@@ -1905,7 +1905,7 @@
   "fsq_id": "54c2818e498e47f3d5c8c6bd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "644a5977-51a6-45b2-aeae-22845fb5ce63",
   "alt": "fitness"
  },
@@ -2075,7 +2075,7 @@
   "fsq_id": "524c5167498e770171bb9a2f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "c87826f3-f15a-458e-9fb5-86ab9fc05623",
   "alt": "yoga"
  },
@@ -2884,7 +2884,7 @@
   "fsq_id": "619b713d2cf19a40c085ae05",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "7295db0b-64d7-4bba-9562-3e38d6a47cfd",
   "alt": "fitness"
  },
@@ -3409,7 +3409,12 @@
   "mahalle": null,
   "telefon": null,
   "web": null,
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/novapilates_"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3418,10 +3423,10 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=36.836508,36.221605",
   "yandex_url": "https://yandex.com/maps/?text=Nova Reformer Pilates Studio&ll=36.221605%2C36.836508&z=17",
   "osm_url": null,
-  "fsq_id": "6484ef065b86cb26db3b3998",
+  "fsq_id": "6484ea13881a592aa4b7d1b3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "18b8e98e-3123-4d2b-8d44-bb2a458f5249",
   "alt": "pilates"
  },
@@ -3564,7 +3569,7 @@
   "fsq_id": "5a99250f9de23b77755e536e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "5ab57196-45bb-4a4b-b6b3-ec6df812e541",
   "alt": "fitness"
  },
@@ -3593,7 +3598,7 @@
   "fsq_id": "5571f058498e9e5553c1fb78",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "3ae51f12-ae43-469d-af60-bdb56afecda4",
   "alt": "fitness"
  },
@@ -4242,7 +4247,7 @@
   "fsq_id": "564a1372498ef3dc12fd9f65",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "d8828657-5d5c-4f40-b382-36537eba917d",
   "alt": "fitness"
  },
@@ -4717,7 +4722,7 @@
   "fsq_id": "53623bb9498e1e84a8119af2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "0371d43d-1768-4f26-b72b-b9a4b6d22528",
   "alt": "fitness"
  },
@@ -5551,7 +5556,7 @@
   "fsq_id": "50d9a2e3e4b05cc5ee501831",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "d44eee7e-6308-4574-8bcb-f009ae4ee28d",
   "alt": "fitness"
  },
@@ -5688,7 +5693,7 @@
   "fsq_id": "511bc19ce4b0b9ae182fe70c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "f32ee756-41c9-4ba0-8d68-8e6aacb46a26",
   "alt": "fitness"
  },
@@ -5800,7 +5805,7 @@
   "fsq_id": "54cbbb35498e42494463a9cb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "ba61f69e-b313-4d19-98b3-5eb0c294431a",
   "alt": "fitness"
  },

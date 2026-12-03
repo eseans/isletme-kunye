@@ -27,6 +27,33 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": ".",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "hizmet_ipuclari": [
+   "4bf58dd8d48988d196941735"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.56148927336428,
+  "lng": 34.964715797592895,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.56148927336428,34.964715797592895",
+  "yandex_url": "https://yandex.com/maps/?text=.&ll=34.964715797592895%2C40.56148927336428&z=17",
+  "osm_url": null,
+  "fsq_id": "51d4d0b0498e3f65ea2c0945",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
   "ad": "02 Nolu Sağlık Ocağı",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -372,7 +399,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.52878170453016,34.950447808668805",
   "yandex_url": "https://yandex.com/maps/?text=3 Nolu 112 A.S.H.İ&ll=34.950447808668805%2C40.52878170453016&z=17",
   "osm_url": null,
-  "fsq_id": "52872148498e77724e27477c",
+  "fsq_id": "57a81fafcd10f20017df449c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -1001,7 +1028,7 @@
   "fsq_id": "4fcd900ae4b06137d55955d4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "47da2268-5097-4c3a-8ff7-6994676048ef",
   "alt": "muayenehane"
  },
@@ -2614,7 +2641,7 @@
   "fsq_id": "5551eb58498e177c1679cc84",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "ada4662a-2e57-4aac-ac6f-7916d5da6f65",
   "alt": "muayenehane"
  },
@@ -3159,7 +3186,7 @@
   "fsq_id": "5e272599daee0b000892ed26",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "830f2464-8961-4ab0-a407-e061167cd23d"
  },
  {
@@ -3516,7 +3543,7 @@
   "fsq_id": "5c612ef2029a5500390194d7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "a9a84f02-ba69-4ae8-8eb5-66270e7066f6",
   "alt": "muayenehane"
  },
@@ -5534,7 +5561,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.55631,34.971764",
   "yandex_url": "https://yandex.com/maps/?text=Hastane&ll=34.971764%2C40.55631&z=17",
   "osm_url": null,
-  "fsq_id": "57b53efdcd10304dab016c87",
+  "fsq_id": "588f6c8c6d349d3000a9e21e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -6136,7 +6163,7 @@
   "fsq_id": "56165919498e673d34becbe4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "913a70c7-839d-4808-a984-2b29650079ec",
   "alt": "muayenehane"
  },
@@ -6652,7 +6679,7 @@
   "fsq_id": "520769f311d263e52b7a3360",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "4e693428-395c-4312-a205-f16757f0a3d7",
   "alt": "muayenehane"
  },
@@ -7314,7 +7341,7 @@
    "4bf58dd8d48988d194941735",
    "4bf58dd8d48988d196941735"
   ],
-  "adres": null,
+  "adres": "Sarıdere Mah. Ceyhan Sok",
   "il": null,
   "ilce": "Mecitözü",
   "mahalle": null,
@@ -7329,7 +7356,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.523050384955916,35.28881638467831",
   "yandex_url": "https://yandex.com/maps/?text=Mecitözü Devlet Hastanesi&ll=35.28881638467831%2C40.523050384955916&z=17",
   "osm_url": null,
-  "fsq_id": "4e2522cd62e12f2b95e55cf4",
+  "fsq_id": "586f34d1e386e36cdb5532ef",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -7633,7 +7660,7 @@
   "fsq_id": "56165153498e3bd23b0afec4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "c41837fd-cca5-4305-a034-d554595b73d5"
  },
  {
@@ -7933,7 +7960,7 @@
   "fsq_id": "5b604326121384002cb53c6f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "949ce89c-3ce1-408b-92f2-835db5bc35b0"
  },
  {
@@ -9177,7 +9204,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.17281911729624,34.40148494360953",
   "yandex_url": "https://yandex.com/maps/?text=Sungurlu Devlet Hastanesi&ll=34.40148494360953%2C40.17281911729624&z=17",
   "osm_url": null,
-  "fsq_id": "4ec0c818f790741161393023",
+  "fsq_id": "57b02066498e7d138ba6af5f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -9532,7 +9559,7 @@
   "fsq_id": "51778dbbe4b0429598aa4d5a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "cfa1fd24-df7f-4bfe-87fe-009d41f100f9",
   "alt": "muayenehane"
  },
@@ -11290,7 +11317,7 @@
   "fsq_id": "54bcca19498e8e0eafeb2623",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "35940627-ed27-488f-bd48-258909cd649b",
   "alt": "muayenehane"
  },
@@ -11756,7 +11783,7 @@
   "fsq_id": "52db6eb411d220878d41be74",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-11-05",
   "overture_id": "a1ceba77-3bc0-4ce7-8b06-1c50a8a881cc",
   "alt": "muayenehane"
  },
@@ -12840,7 +12867,7 @@
   "maps_url": "https://www.google.com/maps/search/?api=1&query=40.72742870812334,34.466123413299876",
   "yandex_url": "https://yandex.com/maps/?text=İskilip Atıf Hoca Devlet Hastanesi Diş Polikliniği&ll=34.466123413299876%2C40.72742870812334&z=17",
   "osm_url": null,
-  "fsq_id": "5672b929498e37990c6fae92",
+  "fsq_id": "564c233f498e8bd58b94a6de",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -13088,6 +13115,33 @@
   "yandex_url": "https://yandex.com/maps/?text=Şizofrenler kahvesi&ll=34.895762%2C40.526162&z=17",
   "osm_url": null,
   "fsq_id": "56b2814c498ee42eaed8d23c",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "👀",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "hizmet_ipuclari": [
+   "52e81612bcbc57f1066b7a3c"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.98143635801611,
+  "lng": 34.79815760923809,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.98143635801611,34.79815760923809",
+  "yandex_url": "https://yandex.com/maps/?text=👀&ll=34.79815760923809%2C40.98143635801611&z=17",
+  "osm_url": null,
+  "fsq_id": "56228dd9498ef8019a5c040d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
