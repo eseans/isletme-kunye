@@ -1,20 +1,35 @@
 {
   "sehir": "Ankara",
-  "tarih": "2026-11-03",
+  "tarih": "2026-12-07",
   "kaynak": "© OpenStreetMap katkıcıları (ODbL)",
-  "ham_oge": 1058,
+  "parca_sayisi": 25,
+  "hatali_parca": [
+    "Ayaş: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Evren: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Şereflikoçhisar: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Nallıhan: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Güdül: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Balâ: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Çamlıdere: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Kalecik: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Altındağ: Overpass uc noktalarinin hepsi bos/gedikli dondu"
+  ],
   "sektorler": {
-    "dis-klinigi": 94,
-    "klinik": 223,
-    "guzellik-salonu": 126,
-    "kuafor": 266,
-    "spor-salonu": 157,
-    "spa-masaj": 0,
-    "dovme": 7,
-    "veteriner": 58,
-    "psikoloji": 0,
-    "diyetisyen": 0,
-    "fotografci": 38
+    "dis-klinigi": 2724,
+    "klinik": 9088,
+    "guzellik-salonu": 5260,
+    "kuafor": 10100,
+    "spor-salonu": 2982,
+    "spa-masaj": 444,
+    "dovme": 536,
+    "veteriner": 696,
+    "psikoloji": 249,
+    "diyetisyen": 171,
+    "fizyoterapi": 62,
+    "tamamlayici-tip": 8,
+    "egitim-kurs": 1456,
+    "optik": 378,
+    "fotografci": 117
   },
-  "toplam": 969
+  "toplam": 34271
 }

@@ -1,20 +1,30 @@
 {
   "sehir": "Izmir",
-  "tarih": "2026-11-03",
+  "tarih": "2026-12-07",
   "kaynak": "© OpenStreetMap katkıcıları (ODbL)",
-  "ham_oge": 793,
+  "parca_sayisi": 30,
+  "hatali_parca": [
+    "Güzelbahçe: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Kemalpaşa: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Kiraz: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Tire: Overpass uc noktalarinin hepsi bos/gedikli dondu"
+  ],
   "sektorler": {
-    "dis-klinigi": 49,
-    "klinik": 135,
-    "guzellik-salonu": 125,
-    "kuafor": 216,
-    "spor-salonu": 100,
-    "spa-masaj": 2,
-    "dovme": 12,
-    "veteriner": 46,
-    "psikoloji": 0,
-    "diyetisyen": 0,
-    "fotografci": 30
+    "dis-klinigi": 2322,
+    "klinik": 8284,
+    "guzellik-salonu": 5742,
+    "kuafor": 11758,
+    "spor-salonu": 3110,
+    "spa-masaj": 471,
+    "dovme": 920,
+    "veteriner": 884,
+    "psikoloji": 244,
+    "diyetisyen": 139,
+    "fizyoterapi": 80,
+    "tamamlayici-tip": 6,
+    "egitim-kurs": 1206,
+    "optik": 410,
+    "fotografci": 127
   },
-  "toplam": 715
+  "toplam": 35703
 }

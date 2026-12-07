@@ -1,25 +1,28 @@
 {
   "sehir": "Istanbul",
-  "tarih": "2026-11-11",
+  "tarih": "2026-12-07",
   "kaynak": "© OpenStreetMap katkıcıları (ODbL)",
   "parca_sayisi": 39,
-  "hatali_parca": [],
+  "hatali_parca": [
+    "Şişli: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Başakşehir: Overpass uc noktalarinin hepsi bos/gedikli dondu"
+  ],
   "sektorler": {
-    "dis-klinigi": 8363,
-    "klinik": 12377,
-    "guzellik-salonu": 15181,
-    "kuafor": 34961,
-    "spor-salonu": 7145,
-    "spa-masaj": 1465,
-    "dovme": 1653,
-    "veteriner": 1397,
-    "psikoloji": 107,
-    "diyetisyen": 195,
-    "fizyoterapi": 28,
-    "tamamlayici-tip": 1,
-    "egitim-kurs": 2981,
-    "optik": 318,
-    "fotografci": 190
+    "dis-klinigi": 9751,
+    "klinik": 28641,
+    "guzellik-salonu": 17768,
+    "kuafor": 36057,
+    "spor-salonu": 11048,
+    "spa-masaj": 1808,
+    "dovme": 1981,
+    "veteriner": 2025,
+    "psikoloji": 872,
+    "diyetisyen": 440,
+    "fizyoterapi": 230,
+    "tamamlayici-tip": 9,
+    "egitim-kurs": 4382,
+    "optik": 1056,
+    "fotografci": 514
   },
-  "toplam": 86362
+  "toplam": 116582
 }
