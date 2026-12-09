@@ -99,6 +99,9 @@ for key, ks in list(kume.items()):
     gor.setdefault(a, []).append(k); tut.append(k)
   kume[key] = tut
 say['cift_atildi'] = cift
+# Sahibinin istegiyle kaldirilanlar (kaldirilan.json) hic yazilmaz.
+KALDIR = set(json.load(open('kaldirilan.json', encoding='utf-8'))) if os.path.exists('kaldirilan.json') else set()
+for key in kume: kume[key] = [k for k in kume[key] if k[7] not in KALDIR]
 ozet = []
 os.makedirs('site/es', exist_ok=True)
 for (prov, sek), ks in kume.items():
