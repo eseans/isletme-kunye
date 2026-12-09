@@ -104,7 +104,12 @@
   "mahalle": null,
   "telefon": "(0454) 202 00 88",
   "web": "https://www.doktortakvimi.com/fatma-yildiz-hacisabanoglu/diyetisyen/giresun",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -117,7 +122,8 @@
   "overture_id": "0370d935-694f-4636-8d76-139a74ff6aa6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Diyetisyen Hilal Demir Diyet ve Andulasyon Terapi Merkezi",

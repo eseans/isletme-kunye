@@ -1167,7 +1167,12 @@
   "mahalle": null,
   "telefon": "(0286) 214 12 62",
   "web": "https://www.englishtime.com/canakkale",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1181,7 +1186,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "4ebe77c5-895d-4e06-9464-49fd6d47f305",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "ESEN MÜZİK Çanakkale",
@@ -2152,7 +2158,12 @@
   "mahalle": null,
   "telefon": "(0850) 550 32 67",
   "web": "http://madydans.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/madydans"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2165,7 +2176,8 @@
   "overture_id": "cb8e7116-8cb9-4a6f-a763-123e5979b552",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://madydans.com/frontend/images/logo-black.png"
  },
  {
   "ad": "Master Dil Akademi",

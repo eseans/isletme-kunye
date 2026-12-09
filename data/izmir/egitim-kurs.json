@@ -1612,8 +1612,13 @@
   "mahalle": null,
   "telefon": "(0232) 364 15 10",
   "web": "https://www.americanlife.com.tr/karsiyaka/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.45668029785156,
@@ -1626,7 +1631,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "3ef29dae-a2b3-4cb5-823c-d33f7961c1d6",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Cultural Association Language Schools",
@@ -1784,7 +1790,7 @@
     "deger": "https://instagram.com/americanlifealsancak"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.440485834790046,
@@ -1797,7 +1803,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "66fb9ea9-dfb5-4068-abca-19051bc04a77",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Life Foça",
@@ -11493,7 +11500,12 @@
   "mahalle": null,
   "telefon": "(0232) 446 46 61",
   "web": "http://www.englishtime.com/izmir-subesi.aspx",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11507,7 +11519,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "b9411ddd-fc87-42b8-84e3-24d5e4347053",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Englısh Time Dil Okulu&Yurt Dışı Eğitim Danışmanlığı",
@@ -11907,9 +11920,14 @@
   "il": null,
   "ilce": "Buca",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 0 165",
   "web": "https://www.englishtime.com/izmir-buca",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11922,7 +11940,8 @@
   "overture_id": "c3489f7b-eb75-47bb-95f1-0d5a12543494",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English Time Language Schools & Overseas Education",
@@ -12022,7 +12041,12 @@
   "mahalle": null,
   "telefon": "(0232) 446 46 61",
   "web": "http://www.englishtime.com/alsancak",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -12034,7 +12058,8 @@
   "fsq_id": "5eef56e37364090008b5b026",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Ergüner sürücü kursu",
@@ -17644,7 +17669,8 @@
   "overture_id": "c9a15a1a-0424-46ce-ac16-3ce9e968e67c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "İzmir Zeybek Dans",
@@ -18514,7 +18540,12 @@
   "mahalle": null,
   "telefon": "(0232) 352 09 35",
   "web": "https://www.englishtime.com/izmir-karsiyaka",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -18527,7 +18558,8 @@
   "overture_id": "d8fa99d5-8154-49f6-b4f9-6b8e90b6f299",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Karşıyaka Halk Eğitim Merkezi",
@@ -32700,7 +32732,7 @@
   "il": null,
   "ilce": "Konak",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 98 99",
   "web": "http://www.wse.com.tr/",
   "sosyal": [],
   "calisma_saatleri": null,
@@ -32716,7 +32748,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "9439106e-51a0-412e-a8b6-555e08e34d48",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "http://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Well-Timed English Language For Courses",
@@ -32788,7 +32821,12 @@
   "mahalle": null,
   "telefon": "(0232) 416 35 02",
   "web": "https://www.wimbledonacademy.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/wimbledonlaturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -32801,7 +32839,8 @@
   "overture_id": "dde6f96e-dc2f-4611-9455-ea9792bb6660",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.wimbledonacademy.com.tr/site/images/apple-touch-icon-57x57-precomposed.png?v=2.16"
  },
  {
   "ad": "Wimbledon Yabancı Dil Kursu",
@@ -32816,7 +32855,12 @@
   "mahalle": null,
   "telefon": "(0232) 999 44 65",
   "web": "https://www.wimbledonacademy.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/wimbledonlaturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -32830,7 +32874,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "8888b86b-a0f3-4d59-a10d-687421e0131d",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.wimbledonacademy.com.tr/site/images/apple-touch-icon-57x57-precomposed.png?v=2.16"
  },
  {
   "ad": "Winona English Language Clup",

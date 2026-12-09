@@ -236,8 +236,13 @@
   "mahalle": null,
   "telefon": "(0462) 328 34 34",
   "web": "https://www.americanlife.com.tr/trabzon",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.00650405883789,
@@ -249,7 +254,8 @@
   "overture_id": "80110287-48c0-457a-a146-9f49e3d6db81",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Life Trabzon",
@@ -749,7 +755,12 @@
   "mahalle": null,
   "telefon": "(0462) 264 60 61",
   "web": "https://www.englishtime.com/trabzon",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -762,7 +773,8 @@
   "overture_id": "018d57c2-71a7-4ae2-a800-a03d00903b8b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "EnglishLife Language Centre",

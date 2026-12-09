@@ -448,7 +448,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/emine-cinar/psikoloji/aydin",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -461,7 +466,8 @@
   "overture_id": "98b7b5b0-21ac-41e7-a6cc-34fa772f9d20",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Klinik Psikolog Hatice ÖZÇELİK İNCE",

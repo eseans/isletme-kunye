@@ -157,7 +157,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/buse-berber-2/diyetisyen/eskisehir",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -170,7 +175,8 @@
   "overture_id": "ef3b61ac-fe06-4d42-ada2-f8cccc313c68",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Dyt. Gürnur Ünalan",

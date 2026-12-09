@@ -457,7 +457,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://instegram.com/mushalkoyunlarikulubu",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/blog"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -470,7 +475,8 @@
   "overture_id": "40c4e7b8-67f2-48e6-a540-e777c7d24955",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.cdninstagram.com/rsrc.php/yj/r/f01UdNyJjJj.webp"
  },
  {
   "ad": "Muş sağlık Spor merkezi",

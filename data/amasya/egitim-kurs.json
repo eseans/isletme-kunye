@@ -154,10 +154,15 @@
   "il": null,
   "ilce": "Merkez",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 (262) 220 00 00",
   "web": "https://www.americanlife.com.tr/amasya/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.670623779296875,
@@ -169,7 +174,8 @@
   "overture_id": "f4050ed6-4b59-4a3e-bd40-843d90282c8a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American LIFE Merzifon",
@@ -185,8 +191,13 @@
   "mahalle": null,
   "telefon": "(0358) 502 50 25",
   "web": "https://www.americanlife.com.tr/merzifon",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.871212005615234,
@@ -198,7 +209,8 @@
   "overture_id": "640ac7e4-b43c-4075-ad17-57148b97e021",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "Amerikan Kültürü Dil Okulu",
@@ -502,7 +514,12 @@
   "mahalle": null,
   "telefon": "(0358) 212 11 00",
   "web": "https://www.englishtime.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -515,7 +532,8 @@
   "overture_id": "3b8f0791-a905-4f62-82a0-35f5ebaf07f0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Es Sanat/ KEREM Demi̇rci̇",

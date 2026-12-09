@@ -211,7 +211,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -224,7 +229,8 @@
   "overture_id": "8dc7e529-5a60-4884-8e51-d003123ea3f2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Corc Alkan Diş Kliniği",
@@ -2236,8 +2242,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.papatyadental.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentalclinicpapatya"
+   }
+  ],
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.20079803466797,
@@ -2249,7 +2260,8 @@
   "overture_id": "9b4caf32-4b15-4697-bc82-7af7bf3d0a4b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.papatyadental.com/logo.webp"
  },
  {
   "ad": "Papatya Dentist",

@@ -6951,7 +6951,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/sule-ozturk-2/dis-hekimi/eskisehir",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -6964,7 +6969,8 @@
   "overture_id": "bb036faf-442d-4e4f-9305-c97038d9c968",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Eskişehir Gülüş Akademisi Ağız ve Diş Polikliniği",

@@ -7955,7 +7955,12 @@
   "mahalle": null,
   "telefon": "(0312) 491 32 51",
   "web": "http://www.maccosmetics.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/maccosmeticsturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7967,7 +7972,8 @@
   "fsq_id": "515eb105e4b09c02eb5efc62",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.maccosmetics.com.tr/mac-logo.svg"
  },
  {
   "ad": "Ocean Club Fitness & Spa / Park Inn by Radisson Ankara Cankaya",
@@ -8211,7 +8217,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.orangeluxuryspa.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/orangeluxuryspaankara"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -8225,7 +8236,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "1fdc23d3-7159-4cb7-acfa-ed57d8c56827",
-  "alt": "spa"
+  "alt": "spa",
+  "logo": "https://www.orangeluxuryspa.com/wp-content/uploads/2019/11/Logo_Web-2.png"
  },
  {
   "ad": "Oranium",

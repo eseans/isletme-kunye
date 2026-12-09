@@ -83580,8 +83580,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.xbody.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/xbodyturkiye"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.32197570800781,
@@ -83593,7 +83598,8 @@
   "overture_id": "3ec9204b-41f7-4b22-bb27-fe414da897af",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.xbody.com.tr/Content/images/logo.png"
  },
  {
   "ad": "XBODY Göztepe",
@@ -84988,7 +84994,12 @@
   "mahalle": null,
   "telefon": "(0232) 381 77 02",
   "web": "http://www.yogaacademy.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yoga_academy"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -85042,7 +85053,12 @@
   "mahalle": null,
   "telefon": "(0232) 422 01 08",
   "web": "http://www.yogaacademy.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yoga_academy"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -85153,7 +85169,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.yogaacademy.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yoga_academy"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -85209,7 +85230,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.yogaacademy.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yoga_academy"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -85264,7 +85290,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.yogaacademy.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yoga_academy"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

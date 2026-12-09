@@ -15866,7 +15866,12 @@
   "mahalle": null,
   "telefon": "(0322) 231 03 80",
   "web": "http://www.sporova.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sporovacom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -15878,7 +15883,8 @@
   "fsq_id": "50fd40fde4b052c5a7167632",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://sporova.com/img/logo-512.png"
  },
  {
   "ad": "Star Academy Spor kulübü Muay Thai",
@@ -15978,7 +15984,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.starbucks.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/starbucks_tr"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

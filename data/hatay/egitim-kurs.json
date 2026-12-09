@@ -329,8 +329,13 @@
   "mahalle": null,
   "telefon": "(0326) 512 07 07",
   "web": "https://www.americanlife.com.tr/hatay",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.08631134033203,
@@ -342,7 +347,8 @@
   "overture_id": "5ebc64dc-0157-4fe6-82a2-259148af84be",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Life Antakya",

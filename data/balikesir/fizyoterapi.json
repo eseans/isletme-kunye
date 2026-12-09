@@ -164,7 +164,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/z/mCt1Wf",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -177,7 +182,8 @@
   "overture_id": "3251a062-dc68-49fe-b50f-a2588275d23b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Fizyorama",

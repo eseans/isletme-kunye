@@ -8575,8 +8575,13 @@
   "mahalle": null,
   "telefon": "(0286) 220 02 20",
   "web": "https://www.santeformcanakkale.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/santeformcanakkale"
+   }
+  ],
+  "calisma_saatleri": "Mo-Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.147335052490234,
@@ -8588,7 +8593,8 @@
   "overture_id": "9a13031f-a5e7-4f4b-9aad-5604605afcea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.santeformcanakkale.com/apple-touch-icon.png"
  },
  {
   "ad": "Santé Form Lazer Güzellik Merkezi",

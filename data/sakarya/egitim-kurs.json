@@ -430,8 +430,13 @@
   "mahalle": null,
   "telefon": "(0264) 277 36 50",
   "web": "https://www.americanlife.com.tr/sakarya",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.777205503765465,
@@ -444,7 +449,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "fc35b6ab-c8b2-46ff-91ce-7a2d1bbeba32",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "Amerikan Kültür Yabanci Dil Okulları",

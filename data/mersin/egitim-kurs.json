@@ -294,8 +294,13 @@
   "mahalle": null,
   "telefon": "(0324) 326 54 33",
   "web": "https://www.americanlife.com.tr/mersin/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.78025436401367,
@@ -307,7 +312,8 @@
   "overture_id": "361bc52b-839a-4ee9-a247-051d09e508fd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Life Language Instıtute",
@@ -1984,7 +1990,12 @@
   "mahalle": null,
   "telefon": "(0850) 265 33 33",
   "web": "https://www.englishtime.com/mersin",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1997,7 +2008,8 @@
   "overture_id": "818d626c-e9ca-4e3e-b244-f7a1a3db0708",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English Time Tarsus",
@@ -2013,7 +2025,12 @@
   "mahalle": null,
   "telefon": "(0324) 622 39 90",
   "web": "https://www.englishtime.com/mersin-tarsus",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2026,7 +2043,8 @@
   "overture_id": "363583b2-2a57-40d6-bd8c-6d694c566414",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Erdemli Derya Sürücü Kursu",
@@ -3116,9 +3134,14 @@
   "il": null,
   "ilce": "Yenişehir",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90-850-305-6632",
   "web": "https://www.modadil.com/mersin",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3131,7 +3154,8 @@
   "overture_id": "4f9db534-5fc2-4be6-9746-882052db8587",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "Marina Dans Akademi",

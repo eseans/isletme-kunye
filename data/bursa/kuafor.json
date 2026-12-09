@@ -94898,7 +94898,8 @@
   "fsq_id": "65522ea5d618c14cc257c784",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://i0.wp.com/www.qbhair.com.tr/wp-content/uploads/2023/10/darklogo.png?fit=1370%2C1522&ssl=1"
  },
  {
   "ad": "Queen Bayan Kuaförü",
@@ -155484,8 +155485,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://kuaforilker.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kuaforilker"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:30-19:00; Tu 09:30-19:00; We 09:30-19:00; Th 09:30-19:00; Fr 09:30-19:00; Sa 09:30-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.258682,
@@ -155497,7 +155503,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "67be4fc6-90d2-411a-9538-acde458dcf9a"
+  "overture_id": "67be4fc6-90d2-411a-9538-acde458dcf9a",
+  "logo": "http://kuaforilker.com.tr/assets/favicon.png"
  },
  {
   "ad": "İlker Kuaför",

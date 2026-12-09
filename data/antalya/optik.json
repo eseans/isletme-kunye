@@ -2560,7 +2560,8 @@
   "overture_id": "9b51ea4a-f46a-4c49-9034-ba66a33472e0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.myikas.com/images/ae4443ef-6281-4516-80cf-e721809a62f1/b6f17676-127a-4889-94c1-37bbdf0e1c8f/image_1080.webp"
  },
  {
   "ad": "Emel Optik",
@@ -6522,7 +6523,12 @@
   "mahalle": null,
   "telefon": "(0242) 247 40 69",
   "web": "http://www.simgeoptik.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/simgeoptik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

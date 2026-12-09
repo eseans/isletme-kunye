@@ -96,10 +96,15 @@
   "il": null,
   "ilce": "Battalgazi",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 (262) 220 00 00",
   "web": "https://www.americanlife.com.tr/malatya/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.34762954711914,
@@ -111,7 +116,8 @@
   "overture_id": "fc4aa02d-18cd-471e-8523-b6aae9cb8631",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "Arapgir Ayhan Sürücü Kursu",
@@ -865,9 +871,14 @@
   "il": null,
   "ilce": "Battalgazi",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90-850-305-6632",
   "web": "https://www.modadil.com/malatya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -880,7 +891,8 @@
   "overture_id": "4416f13f-0d66-45b3-8fbe-8dc21e9f1045",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "Newline English School",

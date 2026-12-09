@@ -1316,7 +1316,12 @@
   "mahalle": null,
   "telefon": "(0466) 212 89 51",
   "web": "https://www.doktortakvimi.com/z/7YsE8U",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1329,7 +1334,8 @@
   "overture_id": "cffdc2cf-f070-4ba3-b668-e58e8f5c38c5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Diyaliz merkezi",

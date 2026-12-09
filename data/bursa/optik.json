@@ -1655,7 +1655,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.efolprotez.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/efolprotezgoz"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -4929,8 +4934,13 @@
   "mahalle": null,
   "telefon": "(0224) 366 50 06",
   "web": "http://Optikturkuaz.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ilkgunesoptik"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-18:00; Tu 08:30-18:00; We 08:30-18:00; Th 08:30-18:00; Fr 08:30-18:00; Sa 08:30-17:00; Su 00:00-00:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.192108154296875,

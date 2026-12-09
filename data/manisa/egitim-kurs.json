@@ -539,8 +539,13 @@
   "mahalle": null,
   "telefon": "(0236) 235 05 50",
   "web": "https://www.americanlife.com.tr/manisa/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.615322,
@@ -553,7 +558,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "66b30f44-a502-404d-8daf-6a63b0ddde99",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "Amerikan Kultur Dil Okullari",

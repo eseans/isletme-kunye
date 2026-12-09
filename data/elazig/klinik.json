@@ -10309,7 +10309,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/dilara-turgut/dermatoloji/elazig",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -10322,7 +10327,8 @@
   "overture_id": "7772908c-a68d-458b-9ccc-a76bb7f66147",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uzm. Dr. Dilara Turgut Dermatoloji Kliniği",

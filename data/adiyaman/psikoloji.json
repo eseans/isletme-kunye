@@ -99,7 +99,12 @@
   "mahalle": null,
   "telefon": "(0850) 333 83 44",
   "web": "https://www.doktortakvimi.com/z/aRu7XH",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -112,7 +117,8 @@
   "overture_id": "4b2b0d08-6050-46fc-93b8-cdf9748623c3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Özbey Psikoterapi ve Aile Danışmanlığı",

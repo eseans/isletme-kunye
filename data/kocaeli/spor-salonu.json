@@ -17010,8 +17010,13 @@
   "mahalle": null,
   "telefon": "(0262) 324 11 40",
   "web": "http://www.xbody.com.tr",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/xbodyturkiye"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.76369625987641,
@@ -17022,7 +17027,8 @@
   "fsq_id": "531b399b11d2edf474aa7fd7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.xbody.com.tr/Content/images/logo.png"
  },
  {
   "ad": "XBODY SPOR STÜDYOSU",
@@ -17037,8 +17043,13 @@
   "mahalle": null,
   "telefon": "(0262) 324 11 40",
   "web": "http://www.xbody.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/xbodyturkiye"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.77323339868334,
@@ -17051,7 +17062,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "78d5ea9e-bb4a-4cc1-95e2-7f57e35af5f4",
-  "alt": "fitness"
+  "alt": "fitness",
+  "logo": "http://www.xbody.com.tr/Content/images/logo.png"
  },
  {
   "ad": "XFİT SPOR SALONU",

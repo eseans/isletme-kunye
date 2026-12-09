@@ -631,7 +631,12 @@
   "mahalle": null,
   "telefon": "(0374) 215 33 00",
   "web": "https://www.englishtime.com/bolu",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -644,7 +649,8 @@
   "overture_id": "ca8d207c-5151-4b6a-9dd0-d1874b3fad2a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English with Ugur",

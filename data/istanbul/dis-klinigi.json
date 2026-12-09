@@ -7817,7 +7817,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://allegroadsp.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/allegrodentistanbul"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7830,7 +7835,8 @@
   "overture_id": "b0cb057a-aa29-415d-8665-a465363159d4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://allegroadsp.com/wp-content/uploads/2025/01/tooth-2-300x300.png"
  },
  {
   "ad": "Allıandı Dental Clınıcs",
@@ -8602,7 +8608,8 @@
   "fsq_id": "56fa1c8b498e4239fbf3b158",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.alpidis.com/assets/ikon/icon-512.png"
  },
  {
   "ad": "Alpi Diş Hastanesi - Pendik",
@@ -8667,7 +8674,8 @@
   "fsq_id": "62ab4baa518fa841f5a62ad9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.alpidis.com/assets/ikon/icon-512.png"
  },
  {
   "ad": "Alpi Diş Sağlığı Merkezi",
@@ -10775,8 +10783,13 @@
   "mahalle": null,
   "telefon": "(0216) 504 76 00",
   "web": "http://www.arident.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/aridentdis"
+   }
+  ],
+  "calisma_saatleri": "Mo-Sa 09:00-8:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.93206787109375,
@@ -10788,7 +10801,8 @@
   "overture_id": "b6fc8b4e-a025-4946-894c-71d366618b1d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://arident.com.tr/src/img/logo.svg"
  },
  {
   "ad": "Armadent Ağız Ve Diş Sağlığı Merkezi",
@@ -10848,7 +10862,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "0cc03232-4cf3-4cb0-ab11-e889d5eb8258"
+  "overture_id": "0cc03232-4cf3-4cb0-ab11-e889d5eb8258",
+  "logo": "https://armagandentalclinic.com/wp-content/uploads/2023/08/armagan-dental-clinic-en-logo.svg"
  },
  {
   "ad": "Arman Orguneser",
@@ -11113,7 +11128,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://Dentartemis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentartemis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11126,7 +11146,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "2a83d65a-d4ee-41b4-8de9-51ce6f01d026"
+  "overture_id": "2a83d65a-d4ee-41b4-8de9-51ce6f01d026",
+  "logo": "https://dentartemis.com/wp-content/uploads/2025/11/cropped-cropped-2-180x180.png"
  },
  {
   "ad": "arthur bozacioglu",
@@ -11580,7 +11601,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.mutlukeskin.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doc.dr.mutlukeskin"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11593,7 +11619,8 @@
   "overture_id": "d0989510-8aaa-4726-a8b4-33815c15e112",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/c6727f_d2986e74057649a09fa3945ccc60790b%7Emv2.jpeg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/c6727f_d2986e74057649a09fa3945ccc60790b%7Emv2.jpeg"
  },
  {
   "ad": "As Dental Diş Laboratuvarı",
@@ -11830,9 +11857,14 @@
   "il": "İstanbul",
   "ilce": "Pendik",
   "mahalle": "Kurtköy Mahallesi",
-  "telefon": null,
+  "telefon": "02167844090",
   "web": "https://asbedis.com.tr/asbe-dis-kurtkoy.html",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/asbedisaydinli"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -12492,10 +12524,15 @@
   "il": null,
   "ilce": "Gaziosmanpaşa",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 212 649 10 51",
   "web": "https://www.atadisklinigi.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/atadisklinik"
+   }
+  ],
+  "calisma_saatleri": "Mo-Fr 09:00-21:00; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.07484817504883,
@@ -13339,7 +13376,12 @@
   "mahalle": null,
   "telefon": "(0216) 469 77 40",
   "web": "https://atasehiradsh.saglik.gov.tr/#",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/atasehiradsh"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13643,7 +13685,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.atikdental.net/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/atikdisdeposuu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -14209,7 +14256,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "2eae841d-2f20-454b-9e35-b5be7f95da6b"
+  "overture_id": "2eae841d-2f20-454b-9e35-b5be7f95da6b",
+  "logo": "https://www.dentaliva.com/wp-content/uploads/2025/06/logo-2.png"
  },
  {
   "ad": "Avcılar Klinik",
@@ -15028,7 +15076,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.avrupaubkfatih.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/avrupaubkdental"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -15041,7 +15094,8 @@
   "overture_id": "c8bb3e9b-6d30-4e8f-aa24-3372ee4dfec3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.avrupaubkfatih.com/wp-content/uploads/2025/02/buyuk-logo-scaled.jpg"
  },
  {
   "ad": "avrupadis",
@@ -21901,7 +21955,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -21914,7 +21973,8 @@
   "overture_id": "633d0984-3dc9-4f57-a3b6-2bc9ce5d9b65",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Isik Dis Poliklinigi",
@@ -22124,7 +22184,12 @@
   "mahalle": "Erenköy Mahallesi",
   "telefon": "4442412",
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22135,7 +22200,8 @@
   "osm_url": "https://www.openstreetmap.org/node/10066669131",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Işık Diş Polikliniği",
@@ -22150,7 +22216,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22163,7 +22234,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "da48788b-d45e-42e6-a768-e29b4ad0d926"
+  "overture_id": "da48788b-d45e-42e6-a768-e29b4ad0d926",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Işık Diş Polikliniği Bahçelievler",
@@ -22178,7 +22250,12 @@
   "mahalle": null,
   "telefon": "444 2 412",
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22191,7 +22268,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "e3a7ff9d-d449-4f4c-b6b5-278d6182940d"
+  "overture_id": "e3a7ff9d-d449-4f4c-b6b5-278d6182940d",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Işık Diş Polikliniği Beylikdüzü",
@@ -22206,7 +22284,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22219,7 +22302,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "8b4e96b2-6c58-4015-aa0d-fa5873b05c2a"
+  "overture_id": "8b4e96b2-6c58-4015-aa0d-fa5873b05c2a",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Işık Diş Polikliniği Fulya",
@@ -22261,7 +22345,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22274,7 +22363,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "cd47c53a-fec5-42cb-81d2-bd424f0093b7"
+  "overture_id": "cd47c53a-fec5-42cb-81d2-bd424f0093b7",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Işık Diş Poliklinikleri",
@@ -22290,7 +22380,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22303,7 +22398,8 @@
   "overture_id": "65ce991e-6063-4695-a05d-86ae519e94c0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Işık Esenler",
@@ -39692,10 +39788,15 @@
   "il": null,
   "ilce": "Gaziosmanpaşa",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 212 649 10 51",
   "web": "https://www.atadisklinigi.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/atadisklinik"
+   }
+  ],
+  "calisma_saatleri": "Mo-Fr 09:00-21:00; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.05672836303711,
@@ -42225,7 +42326,12 @@
   "mahalle": null,
   "telefon": "(0212) 555 54 82",
   "web": "http://www.dentaliva.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentaliva"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -42237,7 +42343,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-11-05",
-  "fsq_id": "4f7186c8e4b068eb3de111e2"
+  "fsq_id": "4f7186c8e4b068eb3de111e2",
+  "logo": "https://www.dentaliva.com/wp-content/uploads/2025/06/logo-2.png"
  },
  {
   "ad": "dentalize",
@@ -45147,7 +45254,8 @@
   "fsq_id": "6a3630f626853143d4bfdbc1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://dentart.com.tr/wp-content/uploads/2023/06/dentart-logo.png"
  },
  {
   "ad": "Dentart Estetik Clinic",
@@ -45622,7 +45730,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "d93e6a3f-8441-4f11-9a0e-f798d82e6909"
+  "overture_id": "d93e6a3f-8441-4f11-9a0e-f798d82e6909",
+  "logo": "https://www.dentaslan.com/wp-content/plugins/dentaslan-ana-sayfa/assets/original/dentaslan.com.tr/wp-content/uploads/2026/03/cropped-dentaslan_clean_transparent-180x180.png"
  },
  {
   "ad": "Dentasy Oral and Maxillofacial Clinic",
@@ -45720,7 +45829,12 @@
   "mahalle": null,
   "telefon": "(0216) 577 06 06",
   "web": "http://www.dentatacity.com/en",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentatacity"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -45827,7 +45941,7 @@
   "il": "İstanbul",
   "ilce": "Kadıköy",
   "mahalle": "Sahrayıcedit Mahallesi",
-  "telefon": null,
+  "telefon": "+902162089007",
   "web": "https://dentatay.com",
   "sosyal": [],
   "calisma_saatleri": null,
@@ -45840,7 +45954,8 @@
   "osm_url": "https://www.openstreetmap.org/node/12840682396",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://dentatay.com/wp-content/uploads/2021/10/cropped-dentatay-kurumsal-01-180x180.png"
  },
  {
   "ad": "Dentatay Diş Polikliniği",
@@ -46248,7 +46363,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "a35a56da-8bf5-40b8-9103-cb512ddcf189"
+  "overture_id": "a35a56da-8bf5-40b8-9103-cb512ddcf189",
+  "logo": "https://static.wixstatic.com/media/2daaf7_63ca12bc652d4b4c9c134840f642a37c%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/2daaf7_63ca12bc652d4b4c9c134840f642a37c%7Emv2.png"
  },
  {
   "ad": "dentaworld",
@@ -47428,7 +47544,12 @@
   "mahalle": null,
   "telefon": "(0212) 555 44 44",
   "web": "http://www.dentelit.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dent.elit"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -47441,7 +47562,8 @@
   "overture_id": "761891fd-5ba1-4d0a-8b9a-b3fd346dbb2f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/a7ba87_4cb985b8ad5e4c408d4c13a7751d55a9.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/a7ba87_4cb985b8ad5e4c408d4c13a7751d55a9.png"
  },
  {
   "ad": "Dentelite Dentistry",
@@ -47784,14 +47906,19 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d178941735"
   ],
-  "adres": null,
+  "adres": "Tütüncü Mehmet Efendi Cad. No:17 Göztepe",
   "il": null,
   "ilce": "Kadıköy",
   "mahalle": null,
   "telefon": "(0216) 356 17 17",
   "web": "http://www.dentestetik.com.tr",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/istanbuldentestetik"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr 09:00-20:00; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.973396286198806,
@@ -47802,7 +47929,8 @@
   "fsq_id": "50cc72c9e4b0cbbccfc82a20",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.dentestetik.com.tr/wp-content/uploads/2020/05/Logo.png"
  },
  {
   "ad": "DENTethic",
@@ -47926,7 +48054,12 @@
   "mahalle": null,
   "telefon": "(0216) 472 03 47",
   "web": "https://dentetik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentetikdisklinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -47939,7 +48072,8 @@
   "overture_id": "e70eb2b6-cc0f-467b-a7b3-1e10cb10b1b2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://dentetik.com/wp-content/uploads/2022/06/Dentetik.svg"
  },
  {
   "ad": "DentEtiler Ağız ve Diş Sağlığı Polikliniği",
@@ -47972,7 +48106,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "21bfb271-15a6-4e15-9655-0365a7e40121"
+  "overture_id": "21bfb271-15a6-4e15-9655-0365a7e40121",
+  "logo": "https://www.dentetiler.com/assets/images/favicon-128x128.png"
  },
  {
   "ad": "DentEuropa",
@@ -48000,7 +48135,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "8b01c3ad-f5d0-4a31-9b56-5d4218765040"
+  "overture_id": "8b01c3ad-f5d0-4a31-9b56-5d4218765040",
+  "logo": "https://forsale.spaceship-cdn.com/static/latest/3.latest/assets/fonts/apple-touch-icon-57x57.png"
  },
  {
   "ad": "Dentev",
@@ -48028,7 +48164,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "8e39684f-e2ee-4e57-abe0-8a2aa4b1fe97"
+  "overture_id": "8e39684f-e2ee-4e57-abe0-8a2aa4b1fe97",
+  "logo": "https://www.dentev.com/og-image.png"
  },
  {
   "ad": "Dentev Ağız ve Diş Sağlığı Polikliniği",
@@ -48084,7 +48221,8 @@
   "overture_id": "ab426367-90ca-4ec4-9964-87b7e16bc25c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.dentevim.com/themes/dentevim/assets/images/apple-touch-icon.png?v=20260729b"
  },
  {
   "ad": "dentevim ağız ve diş sağlığı polikliniği",
@@ -48154,7 +48292,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.dentextrem.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentextrem"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -48358,7 +48501,12 @@
   "mahalle": null,
   "telefon": "(0216) 900 28 33",
   "web": "http://dentgoclinic.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentgo.clinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -48371,7 +48519,8 @@
   "overture_id": "7bcedad2-9b37-4b1f-8864-8b3cb7c3c579",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.bitrix24.com.tr/b21008315/landing/213/21351f4f62a847c3a49444f322d02fd6/Fearless_180_60_piksel_1080_1080_piksel_180_60_piksel_1800_600_piksel_80_80_piksel_80_80_piksel_Kopyas_800_1120_piksel_200_50_piksel_4000_200_piksel_4000_3000_piksel_400_1_1x.png"
  },
  {
   "ad": "Dentgroup",
@@ -48461,7 +48610,12 @@
   "mahalle": null,
   "telefon": "(0212) 555 55 65",
   "web": "http://dentgroup.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentgroup_clinics"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -48474,7 +48628,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "e12f5389-d416-475d-ae75-8f8fcd88e7db"
+  "overture_id": "e12f5389-d416-475d-ae75-8f8fcd88e7db",
+  "logo": "https://dentgroup.com.tr/assets/image/dg-20-logo.webp"
  },
  {
   "ad": "DentGroup Acarkent Diş Kliniği",
@@ -48613,7 +48768,12 @@
   "mahalle": null,
   "telefon": "(0216) 387 50 50",
   "web": "https://www.dentgroupkids.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentgroupkids"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -48626,7 +48786,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "47ad5a82-510a-4190-ae74-bb177fbc2755"
+  "overture_id": "47ad5a82-510a-4190-ae74-bb177fbc2755",
+  "logo": "https://dentgroupkids.com/assets/image/dentgroup-kids-logo-20yil.svg"
  },
  {
   "ad": "DentGroup Bahçelievler Diş Kliniği",
@@ -49243,7 +49404,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://denthes.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/denthes.clinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -49256,7 +49422,8 @@
   "overture_id": "b8a7f83a-a491-4f6f-88cb-14c57d997ec7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://denthes.com/wp-content/uploads/2024/08/denthes.png"
  },
  {
   "ad": "Denthill",
@@ -49607,7 +49774,12 @@
   "mahalle": null,
   "telefon": "(0212) 603 50 50",
   "web": "http://www.denticainternational.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentica_international"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -49620,7 +49792,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "59458f57-c3e3-459f-bff0-c3e0825a1abe"
+  "overture_id": "59458f57-c3e3-459f-bff0-c3e0825a1abe",
+  "logo": "https://denticainternational.com/wp-content/uploads/2024/07/cropped-logo-150x150.png"
  },
  {
   "ad": "dentident",
@@ -49805,7 +49978,7 @@
     "deger": "https://instagram.com/dentilklinik"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-23:59; Tu 09:00-23:59; We 09:00-23:59; Th 09:00-23:59; Fr 09:00-23:59; Sa 09:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.94930679753841,
@@ -49817,7 +49990,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "25c0d2a4-8c94-4933-84a4-ad5392f8161e"
+  "overture_id": "25c0d2a4-8c94-4933-84a4-ad5392f8161e",
+  "logo": "https://lemaclinic.com/brand/logo-horizontal.png"
  },
  {
   "ad": "Dentim",
@@ -50493,7 +50667,12 @@
   "mahalle": null,
   "telefon": "(0212) 864 11 51",
   "web": "http://dentipol.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentipol"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -51226,7 +51405,12 @@
   "mahalle": null,
   "telefon": "(0212) 543 30 31",
   "web": "http://www.dentistdent.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/Dentistdent"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -54544,7 +54728,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "57baacfd-f818-4aa2-b2ba-e2d6ef7934a8"
+  "overture_id": "57baacfd-f818-4aa2-b2ba-e2d6ef7934a8",
+  "logo": "https://dentnis.com/wp-content/uploads/dentnis-logo-512.png"
  },
  {
   "ad": "Dentofficial Kartal Ağız Ve Diş Sağlığı Poliklinikleri",
@@ -59871,7 +60056,12 @@
   "mahalle": "Fenerbahçe Mahallesi",
   "telefon": "+90 216 360 5570",
   "web": "https://disdoktoru.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dis.doktoru"
+   }
+  ],
   "calisma_saatleri": "Mo-Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
@@ -63644,7 +63834,8 @@
   "overture_id": "156caecf-6921-40f5-a1b2-492a21183dfb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.denizisik.com/icon.svg?icon.1h6a6d539lh47.svg"
  },
  {
   "ad": "Dis hekimi Dr. Isınsu Turan",
@@ -67186,7 +67377,8 @@
   "fsq_id": "65898338699c9e029c7787e0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://img1.wsimg.com/isteam/ip/a708f1ac-f0c2-4b1a-951e-dde3ff8c31f5/F%E6%9C%97ALyaz%E8%A1%8C%E9%89%B1.jpg/:/rs=w:57,h:57,m"
  },
  {
   "ad": "Dis Hekimi Mete Baytur",
@@ -74535,10 +74727,15 @@
   "il": null,
   "ilce": "Kâğıthane",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902128094747",
   "web": "https://ekizclinic.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ekiz.clinic"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr 09:00-18:30; Sa 10:30-16:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.089214,
@@ -74550,7 +74747,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "9f16cf05-2837-48cd-8e10-c535e06b5ed3"
+  "overture_id": "9f16cf05-2837-48cd-8e10-c535e06b5ed3",
+  "logo": "https://ekizclinic.com/wp-content/uploads/2023/03/ekizclinic-logo.svg"
  },
  {
   "ad": "dishekimi muzzaffer erdogan",
@@ -76806,8 +77004,13 @@
   "mahalle": null,
   "telefon": "(0216) 360 55 70",
   "web": "http://www.disdoktoru.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dis.doktoru"
+   }
+  ],
+  "calisma_saatleri": "Mo-Fr 10:00-18:00; Sa 09:00-14:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.969825744628906,
@@ -105017,7 +105220,8 @@
   "osm_url": "https://www.openstreetmap.org/node/14206252698",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://besteirem.com/apple-touch-icon.png?v=20260824b"
  },
  {
   "ad": "Diş Hekimi İrfan",
@@ -156143,7 +156347,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://dentnis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dt.abdulkadirnarin"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -156156,7 +156365,8 @@
   "overture_id": "cecbfa7a-5f0c-411f-97b3-e95d676eb014",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://dentnis.com/wp-content/uploads/dentnis-logo-512.png"
  },
  {
   "ad": "Dt. Alp Benan Çevik",
@@ -161798,8 +162008,13 @@
   "mahalle": null,
   "telefon": "(0212) 809 47 47",
   "web": "https://ekizclinic.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ekiz.clinic"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr 09:00-18:30; Sa 10:30-16:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.113561,
@@ -161811,7 +162026,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "19640507-3276-48f6-8b8e-5bbe956492cf"
+  "overture_id": "19640507-3276-48f6-8b8e-5bbe956492cf",
+  "logo": "https://ekizclinic.com/wp-content/uploads/2023/03/ekizclinic-logo.svg"
  },
  {
   "ad": "Ekol Dental",
@@ -167992,7 +168208,12 @@
   "mahalle": "Meşrutiyet Mahallesi",
   "telefon": null,
   "web": "https://dentnis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dt.abdulkadirnarin"
+   }
+  ],
   "calisma_saatleri": "Mo-Sa 08:30-19:30",
   "randevu": null,
   "engelli_erisimi": null,
@@ -168003,7 +168224,8 @@
   "osm_url": "https://www.openstreetmap.org/node/10755644866",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-11"
+  "son_gorulme": "2026-11-11",
+  "logo": "https://dentnis.com/wp-content/uploads/dentnis-logo-512.png"
  },
  {
   "ad": "Estetik Diş Hekimi Yaprak Ustabaşı",
@@ -169205,7 +169427,8 @@
   "fsq_id": "4e6f6faf62e1d475e22fa482",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.dentetiler.com/assets/images/favicon-128x128.png"
  },
  {
   "ad": "Etiler Tıp Merkezi Ağız ve Diş Sağlığı",
@@ -192869,7 +193092,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://klinikuskudar.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/klinik.uskudar"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -192882,7 +193110,8 @@
   "overture_id": "e7aeccfe-1804-4b95-9d44-202850c51504",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://klinikuskudar.com/wp-content/uploads/2021/11/cropped-logo.jpg"
  },
  {
   "ad": "Klinik Viyana Ağız Ve Diş Sağlığı Polikliniği",
@@ -192981,7 +193210,12 @@
   "mahalle": null,
   "telefon": "(0212) 852 52 82",
   "web": "http://klinik10.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/klinik10_"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -194422,8 +194656,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.kuzey-dis.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kuzey.dis"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-20:00; Tu 09:00-20:00; We 09:00-20:00; Th 09:00-20:00; Fr 09:00-20:00; Sa 09:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.019229888916016,
@@ -194435,7 +194674,8 @@
   "overture_id": "ccf96c5a-abe6-4425-acf8-ee96eccf703d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/8a862b_56620f1ab1d04e4f957aa63f3530789c~mv2.png"
  },
  {
   "ad": "kuzey nurcan kantirali dis hekimi",
@@ -194539,7 +194779,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://kulahlident.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kulahlident"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -195184,7 +195429,12 @@
   "mahalle": null,
   "telefon": "(0212) 801 81 01",
   "web": "https://www.likesmileturkey.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/likesmileturkey"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -195197,7 +195447,8 @@
   "overture_id": "66ef4c54-b01a-4f8a-bf06-2543db99786e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://likesmileturkey.com/wp-content/uploads/2025/04/cropped-LikeSmileTurkey-Logo-1-180x180.png"
  },
  {
   "ad": "Lineadent",
@@ -195240,7 +195491,12 @@
   "mahalle": null,
   "telefon": "(0216) 456 02 56",
   "web": "http://ortodontist.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/baris.unlu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -195253,7 +195509,8 @@
   "overture_id": "cecbd3e6-2940-40f1-8dda-0ffdc495a00a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.ortodontist.com/ico/apple-icon-57x57.png"
  },
  {
   "ad": "Linya Dental Clinic",
@@ -195494,8 +195751,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://liveradentalclinic.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/liveraclinic"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.98128890991211,
@@ -195507,7 +195769,8 @@
   "overture_id": "b717106b-d992-4a9f-84e7-ad2e1ce13c44",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://liveradentalclinic.com/img/livera-logo-dark.png"
  },
  {
   "ad": "Loradent Ağız Ve Diş Sağlığı Polikliniği",
@@ -195565,7 +195828,8 @@
   "overture_id": "484ce729-3faa-4d53-b415-4cc66fd3165a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn-ilbgacd.nitrocdn.com/HqiWPSWKAhJoZSJbIxogbdewkEjRiCtw/assets/images/optimized/rev-4d09b8a/www.lostdent.com/wp-content/uploads/2024/11/cropped-favicon-180x180.png"
  },
  {
   "ad": "Lotus Diş",
@@ -195641,8 +195905,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://loyalclinic.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/loyaldental.clinic"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-20:00; Tu 09:00-20:00; We 09:00-20:00; Th 09:00-20:00; Fr 09:00-20:00; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.03621292114258,
@@ -195654,7 +195923,8 @@
   "overture_id": "4c9020ad-ee23-499a-9202-5d2098143089",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://loyalclinic.com.tr/wp-content/uploads/2025/10/Untitled-7-min.webp"
  },
  {
   "ad": "Loyal Dental Taksim",
@@ -195817,7 +196087,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.lunadente.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/lunadenteclinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -195830,7 +196105,8 @@
   "overture_id": "b2b456c4-d652-422c-a0d9-49d1010e95d5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://framerusercontent.com/images/yRVg19RSHRVt3aXPwKIhCDsNbAk.png"
  },
  {
   "ad": "Lusi Malki (diş)",
@@ -196147,8 +196423,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://madalyondis.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/madalyondis"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-18:00; Tu 09:00-18:00; We 09:00-18:00; Th 09:00-18:00; Fr 09:00-18:00; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.877567291259766,
@@ -196160,7 +196441,8 @@
   "overture_id": "5f90d231-16b5-4b84-ae86-1bf206187c4e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://madalyondis.com/assets/images/logo-orijinal.jpg"
  },
  {
   "ad": "Maestro Dental Lab | Diş Laboratuvarı – Dijital Dental Üretim",
@@ -196176,7 +196458,12 @@
   "mahalle": null,
   "telefon": "(0212) 424 42 07",
   "web": "http://www.maestrodentallab.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/maestrodentallab"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -196189,7 +196476,8 @@
   "overture_id": "9251e3b8-0eb0-4fdc-89a4-ef12c54185d1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://framerusercontent.com/assets/lKEDROYbBaM51YqCCqo5utRGWYs.png"
  },
  {
   "ad": "Magical Touch Dental Lab",
@@ -196205,7 +196493,12 @@
   "mahalle": null,
   "telefon": "(0216) 474 68 30",
   "web": "https://magicaltouch.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/magicaltouchdentlab"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -196218,7 +196511,8 @@
   "overture_id": "ef8c6c5b-265e-4525-b58f-9171a63fb155",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://magicaltouch.com.tr/assets/img/apple-touch-icon.png"
  },
  {
   "ad": "Mai Ağız ve Diş Sağlığı Polikliniği",
@@ -196428,7 +196722,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.maltepedentalclinic.com/dream-smiles-in-istanbul",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/maltepedentalclinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -196441,7 +196740,8 @@
   "overture_id": "a5565028-4357-4df9-ae45-449741162b33",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.maltepedentalclinic.com/wp-content/uploads/2021/09/Gold_logo-tr.png"
  },
  {
   "ad": "Maltepe Diş Hastanesi",
@@ -196565,9 +196865,14 @@
   "il": null,
   "ilce": "Maltepe",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "4440347",
   "web": "http://www.maltepeortodonti.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/maltepeortodonti"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -196651,7 +196956,12 @@
   "mahalle": null,
   "telefon": "(0212) 635 77 26",
   "web": "http://www.mannas.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mannasdental"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -196787,7 +197097,12 @@
   "mahalle": null,
   "telefon": "(0212) 882 08 02",
   "web": "https://marinadis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/marinaprofdent"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -196800,7 +197115,8 @@
   "overture_id": "c665f1ec-dd10-49de-ae6c-ea6a529b31a8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://mlyj8r792jef.i.optimole.com/w:auto/h:auto/q:mauto/f:best/https://marinadis.com/wp-content/uploads/2025/11/Marinprofdent-1692-x-452-px-Logo.png"
  },
  {
   "ad": "Markos Erkol",
@@ -197224,7 +197540,12 @@
   "mahalle": null,
   "telefon": "(0212) 803 81 80",
   "web": "http://www.marsdis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/marsklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -197237,7 +197558,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "5a017193-a3bd-4a74-8764-e179188f41bf"
+  "overture_id": "5a017193-a3bd-4a74-8764-e179188f41bf",
+  "logo": "https://static.wixstatic.com/media/df7962_b2a8a23a2a6d422ea876dbeeafb34b34%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/df7962_b2a8a23a2a6d422ea876dbeeafb34b34%7Emv2.png"
  },
  {
   "ad": "Marsklinik",
@@ -197253,7 +197575,12 @@
   "mahalle": null,
   "telefon": "(0212) 294 80 81",
   "web": "http://www.marsdis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/marsklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -197266,7 +197593,8 @@
   "overture_id": "17413a9c-c1dc-4a00-bd80-ecbe1852be54",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/df7962_b2a8a23a2a6d422ea876dbeeafb34b34%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/df7962_b2a8a23a2a6d422ea876dbeeafb34b34%7Emv2.png"
  },
  {
   "ad": "marşan diş klinigi",
@@ -197501,8 +197829,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.mavidenta.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mavidentaclinic"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.06349182128906,
@@ -197514,7 +197847,8 @@
   "overture_id": "f57fed44-0b99-4c16-b0b6-b6a9709a3179",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://mavidenta.com/wp-content/uploads/2025/11/Mavidenta.webp"
  },
  {
   "ad": "maxident",
@@ -197912,7 +198246,12 @@
   "mahalle": null,
   "telefon": "(0216) 441 51 51",
   "web": "https://www.mbclinica.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mbclinicatr"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -197925,7 +198264,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "a0eb9b87-1b85-482e-9f3b-6ae4a5eaf787"
+  "overture_id": "a0eb9b87-1b85-482e-9f3b-6ae4a5eaf787",
+  "logo": "http://mbclinica.com/wp-content/uploads/2023/07/logoweb.png"
  },
  {
   "ad": "Mb Clinica Diş Kliniği",
@@ -198020,7 +198360,12 @@
   "mahalle": null,
   "telefon": "(0212) 481 24 21",
   "web": "http://www.dentegris.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentegris.implant.turkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -198033,7 +198378,8 @@
   "overture_id": "c04ceedf-f4a0-4855-954c-327954c53a03",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://dentegris.com.tr/media/logo@2x.png"
  },
  {
   "ad": "MD Diş Hekimliği",
@@ -199020,7 +199366,8 @@
   "fsq_id": "4d3ef79aa2e4b1f751daff25",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.medicadent.com/wp-content/uploads/2021/11/Medicadent-Logo-1-1.jpg"
  },
  {
   "ad": "Medicadent Ağız ve Diş Sağlığı Polikliniği",
@@ -199054,7 +199401,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "4db984f2-de36-4b36-b6f4-3b184c1c6ddd"
+  "overture_id": "4db984f2-de36-4b36-b6f4-3b184c1c6ddd",
+  "logo": "https://www.medicadent.com/wp-content/uploads/2021/11/Medicadent-Logo-1-1.jpg"
  },
  {
   "ad": "medical dentist",
@@ -199371,7 +199719,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "7c2cf5dd-f900-400a-87d1-410457c09a79"
+  "overture_id": "7c2cf5dd-f900-400a-87d1-410457c09a79",
+  "logo": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/m6LjVXvpZ9cQW8QX/medicinehelplogo-YD0BZKj6zBcKXMky.png"
  },
  {
   "ad": "medicine hospital diş polikliniği",
@@ -199498,8 +199847,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://medidentistanbul.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/medidentistanbul"
+   }
+  ],
+  "calisma_saatleri": "Mo-Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.892704010009766,
@@ -199511,7 +199865,8 @@
   "overture_id": "6ecf78bd-cfe3-45aa-b24f-08572d14d6c7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://medidentistanbul.com/assets/img/logo.png"
  },
  {
   "ad": "Medidentist",
@@ -199947,7 +200302,8 @@
   "overture_id": "3932caa3-d63d-49d8-a65e-257fd64c378d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://medmal.com.tr/wp-content/uploads/2022/09/IconOnly_Transparent.png"
  },
  {
   "ad": "Medworkt Dental Clinic",
@@ -199964,7 +200320,7 @@
   "telefon": null,
   "web": "https://www.medworkt.com/",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo-Fr 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.05131149291992,
@@ -199976,7 +200332,8 @@
   "overture_id": "6161c250-191f-4c31-94ff-4333bf7422aa",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.medworkt.com/logo.png"
  },
  {
   "ad": "Medxdent",
@@ -200005,7 +200362,8 @@
   "overture_id": "53a18097-ff8e-4dff-a7bc-57e8a63f6f76",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.medxdent.com/site/sized/0/2015/03/_isimsiz_1-180x180.png"
  },
  {
   "ad": "mefdentalfarsi",
@@ -200019,9 +200377,14 @@
   "il": null,
   "ilce": "Başakşehir",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 5102",
   "web": "https://www.mefdentalgrup.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mefdentalgrup"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -200215,7 +200578,12 @@
   "mahalle": null,
   "telefon": "(0212) 211 39 32",
   "web": "http://megagen.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/megagenturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -200228,7 +200596,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "ac20c4ec-f2c7-4ac4-9983-4a81cd5c00c5"
+  "overture_id": "ac20c4ec-f2c7-4ac4-9983-4a81cd5c00c5",
+  "logo": "https://www.megagen.com.tr/wp-content/uploads/2022/12/favicon_192.png"
  },
  {
   "ad": "Megagen R2 Gate Dijital İmplantoloji Merkezi",
@@ -200708,8 +201077,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.mehmetekerdisklinigi.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mehmetekerdisklinigi"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.032848,
@@ -200721,7 +201095,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "1511fecc-392e-45e7-9dd2-545eb3845007"
+  "overture_id": "1511fecc-392e-45e7-9dd2-545eb3845007",
+  "logo": "https://mehmetekerdisklinigi.com/wp-content/uploads/2022/11/mehmet-eker-bagcilar.jpg"
  },
  {
   "ad": "Mehmet Eker Diş Kliniği - Bahçelievler Şube",
@@ -201190,7 +201565,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "ddf915c9-7e46-4493-acb9-ae304e4fc7d7"
+  "overture_id": "ddf915c9-7e46-4493-acb9-ae304e4fc7d7",
+  "logo": "https://mehtapcakir.com.tr/wp-content/uploads/2025/04/cropped-faviconsssss-300x300-1.png"
  },
  {
   "ad": "Mehterçeşme Diş Hekimi",
@@ -201273,7 +201649,8 @@
   "overture_id": "4e4be14d-7836-4156-b780-19d4f32ac630",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/1a7780_e38ed00d42f94efd9f8712c4d2155c2e%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1a7780_e38ed00d42f94efd9f8712c4d2155c2e%7Emv2.png"
  },
  {
   "ad": "Melan Ağız ve Diş Sağlığı Polikliniği",
@@ -201325,7 +201702,8 @@
   "fsq_id": "64be216ef118e97fa44e5708",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://static.wixstatic.com/media/1a7780_e38ed00d42f94efd9f8712c4d2155c2e%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1a7780_e38ed00d42f94efd9f8712c4d2155c2e%7Emv2.png"
  },
  {
   "ad": "Melehat Tatlidamak Boztepe Dis Polikliniği",
@@ -202184,8 +202562,13 @@
   "mahalle": null,
   "telefon": "(0212) 302 79 68",
   "web": "https://www.metedis.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/meteclinic"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.003421783447266,
@@ -202197,7 +202580,8 @@
   "overture_id": "1770fc38-dbc1-4c82-a534-e129dbeaf6a1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://metedis.com/wp-content/uploads/2025/03/mete-logo-.jpg"
  },
  {
   "ad": "Mete Yaşar Turan Diş Hekimi",
@@ -202486,7 +202870,12 @@
   "mahalle": null,
   "telefon": "(0216) 208 54 34",
   "web": "https://www.metroplus.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/metroplusdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -202499,7 +202888,8 @@
   "overture_id": "e8432228-df9b-4da4-97ac-24804fc0bf8c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://metroplus.com.tr/wp-content/uploads/2025/12/cropped-metro-dis-adsp-favicon-180x180.png"
  },
  {
   "ad": "Metropolis ağız ve diş sağlığı merkezi",
@@ -202582,7 +202972,8 @@
   "overture_id": "3440ac06-8ca9-4a30-897a-01337cad0a37",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.mevadis.com.tr/wp-content/uploads/2022/11/unnamed.jpg"
  },
  {
   "ad": "Mevlana ağız Ve Diş Sağlığı Polikliniği",
@@ -202716,7 +203107,8 @@
   "fsq_id": "5ea7029d2531f90008d4930e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.mevsimdis.com/assets/media/img/website/favicon/apple-touch-icon.png"
  },
  {
   "ad": "MHG Dental Klinik",
@@ -203402,7 +203794,8 @@
   "overture_id": "42af7b04-4b04-44e3-98cd-9e87af85ea1d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://modeimplant.com/wp-content/uploads/2026/06/modeimplast@2x.png"
  },
  {
   "ad": "Model Dental Clinics",
@@ -204498,7 +204891,12 @@
   "mahalle": null,
   "telefon": "(0212) 530 51 18",
   "web": "https://muhammetserif.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/drmuhammedserif"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -204511,7 +204909,8 @@
   "overture_id": "a1034723-13ff-42d1-87f8-92cac673170f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://muhammetserif.com/wp-content/uploads/2023/09/cropped-doctorserif-01.jpg"
  },
  {
   "ad": "Muharrem Barut & Nilüfer Sönmez Barut Diş Hekimi",
@@ -206459,7 +206858,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "4042917e-3212-4df4-83e2-673c85f832ac"
+  "overture_id": "4042917e-3212-4df4-83e2-673c85f832ac",
+  "logo": "https://naimekor.com/images/logo-icon.png"
  },
  {
   "ad": "Nano Diş",
@@ -206475,7 +206875,12 @@
   "mahalle": null,
   "telefon": "(0216) 208 97 79",
   "web": "https://www.ozelnanodis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/nanodis_kartal"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -206488,7 +206893,8 @@
   "overture_id": "809d211c-b790-40d3-92a1-a94454b0989e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.nanodis.com.tr/wp-content/uploads/2024/09/logo-tek-footer.png"
  },
  {
   "ad": "Nanotech diş protez laboratuvarı",
@@ -208588,7 +208994,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.nilklinik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/nildentalklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -208601,7 +209012,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "7b2a00a9-526f-4ae7-a396-aae84e8efff8"
+  "overture_id": "7b2a00a9-526f-4ae7-a396-aae84e8efff8",
+  "logo": "https://www.nilklinik.com/wp-content/uploads/2024/03/PNG-512.png"
  },
  {
   "ad": "nil üşenmez diş hekimliği",
@@ -211358,7 +211770,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.oncesmile.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/once_smile_tr"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -211371,7 +211788,8 @@
   "overture_id": "997b3afc-e1a6-4c03-bbe5-b92b1859b750",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://img1.wsimg.com/isteam/ip/88b4d4da-cd00-45f2-8ed3-589c5774bce4/png1.png/:/rs=w:57,h:57,m"
  },
  {
   "ad": "Ondental",
@@ -211485,7 +211903,12 @@
   "mahalle": null,
   "telefon": "(0212) 635 78 84",
   "web": "http://www.onurdental.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/onurdisdeposu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -212442,7 +212865,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://orientdentalclinic.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/orientdentalclinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -212455,7 +212883,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "51c09f03-ddee-41cd-9896-923d587a3014"
+  "overture_id": "51c09f03-ddee-41cd-9896-923d587a3014",
+  "logo": "https://static.parastorage.com/client/pfavico.ico"
  },
  {
   "ad": "Orka Ağız Ve Diş Sağlığı Polikliniği",
@@ -213192,7 +213621,12 @@
   "mahalle": null,
   "telefon": "(0262) 645 08 08",
   "web": "http://www.ortodontiklinigi.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ortodonti_klinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -213219,7 +213653,12 @@
   "mahalle": null,
   "telefon": "(0216) 455 23 32",
   "web": "http://www.ortodontiklinigi.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ortodonti_klinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -213840,14 +214279,19 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d178941735"
   ],
-  "adres": null,
+  "adres": "Aytar Caddesi, Dilek Apt. No:28/7",
   "il": null,
   "ilce": "Beşiktaş",
   "mahalle": null,
   "telefon": "(0212) 280 07 49",
   "web": "http://www.ortodontistweb.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/drcuneytkeskin"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-18:00; Tu 09:00-18:00; We 09:00-18:00; Th 09:00-18:00; Fr 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.075384537612756,
@@ -213858,7 +214302,8 @@
   "fsq_id": "4d838a135ad3a093bcdcbcfd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://drcuneytkeskin.com/wp-content/uploads/2022/09/dr-cuneyt-keskin-logo-black.png"
  },
  {
   "ad": "Ortodontist Dr. Günseli Ağaoğlu Uygur",
@@ -215048,7 +215493,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.dissagligim.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dt.serdarekici"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -215160,7 +215610,12 @@
   "mahalle": null,
   "telefon": "(0212) 347 20 97",
   "web": "https://tr.denall.com/main",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/osstemtr"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -216771,9 +217226,14 @@
   "il": null,
   "ilce": "Kartal",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902163615577",
   "web": "http://www.kbklinik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kbklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -216786,7 +217246,8 @@
   "overture_id": "f2f53d41-6d66-4470-b81f-67fdd2d661cb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://kbklinik.com/wp-content/uploads/2023/05/KBKLINIK_logo.png"
  },
  {
   "ad": "Ozel Koza Dent Agız ve Dıs Polınıklıgı",
@@ -217053,7 +217514,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.ozelnanodis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/nanodis_kartal"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -217066,7 +217532,8 @@
   "overture_id": "7dcf2942-3785-4dfb-87b6-872823047518",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.nanodis.com.tr/wp-content/uploads/2024/09/logo-tek-footer.png"
  },
  {
   "ad": "Ozel Naturadent Dis Polikinligi",
@@ -217305,7 +217772,12 @@
   "mahalle": null,
   "telefon": "(0212) 872 70 50",
   "web": "http://www.sentezdis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sentez.dis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -217469,9 +217941,14 @@
   "il": null,
   "ilce": "Üsküdar",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90216 650 93 93",
   "web": "http://www.triadent.net/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/triadentklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -217484,7 +217961,8 @@
   "overture_id": "b76c1a55-9267-4342-a367-501ff364dd4b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.triadent.net/wp-content/uploads/2022/04/cropped-Untitled-2-01-180x180.png"
  },
  {
   "ad": "Ozel Turan Dis Poliklinigi",
@@ -217899,7 +218377,12 @@
   "mahalle": null,
   "telefon": "(0216) 388 90 90",
   "web": "http://www.ogutdis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ogut.dis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -217912,7 +218395,8 @@
   "overture_id": "09ac38cc-f2c7-42ca-97c4-a59a88bc74b0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/90a314_fd3151eac5644583890a626efed0d8a0%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/90a314_fd3151eac5644583890a626efed0d8a0%7Emv2.jpg"
  },
  {
   "ad": "Ömer Faruk Tanı",
@@ -218288,7 +218772,7 @@
     "deger": "https://instagram.com/ozbudent.tr"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-23:59; Tu 09:00-23:59; We 09:00-23:59; Th 09:00-23:59; Fr 09:00-23:59; Sa 09:00-23:59; Su 09:00-23:59; Mo 00:00-03:00; Tu 00:00-03:00; We 00:00-03:00; Th 00:00-03:00; Fr 00:00-03:00; Sa 00:00-03:00; Su 00:00-03:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.021703172593696,
@@ -218300,7 +218784,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "ff409b90-d99b-481b-b903-cc84b31b2ce0"
+  "overture_id": "ff409b90-d99b-481b-b903-cc84b31b2ce0",
+  "logo": "https://ozbudent.com/brand_assets/ozbudent-logo.png"
  },
  {
   "ad": "Özbudent Diş Hastanesi Pendik Şubesi",
@@ -218321,7 +218806,7 @@
     "deger": "https://instagram.com/ozbudent.tr"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-23:59; Tu 09:00-23:59; We 09:00-23:59; Th 09:00-23:59; Fr 09:00-23:59; Sa 09:00-23:59; Su 09:00-23:59; Mo 00:00-03:00; Tu 00:00-03:00; We 00:00-03:00; Th 00:00-03:00; Fr 00:00-03:00; Sa 00:00-03:00; Su 00:00-03:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.878029534502105,
@@ -218332,7 +218817,8 @@
   "fsq_id": "676fdb8db1cfa96e49dba835",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://ozbudent.com/brand_assets/ozbudent-logo.png"
  },
  {
   "ad": "Özbudent Diş Hastanesi Sancaktepe Şubesi",
@@ -218345,7 +218831,7 @@
   "il": null,
   "ilce": "Sancaktepe",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902166482280",
   "web": "http://www.ozbudent.com",
   "sosyal": [
    {
@@ -218353,7 +218839,7 @@
     "deger": "https://instagram.com/ozbudent.tr"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-23:59; Tu 09:00-23:59; We 09:00-23:59; Th 09:00-23:59; Fr 09:00-23:59; Sa 09:00-23:59; Su 09:00-23:59; Mo 00:00-03:00; Tu 00:00-03:00; We 00:00-03:00; Th 00:00-03:00; Fr 00:00-03:00; Sa 00:00-03:00; Su 00:00-03:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.00904,
@@ -218364,7 +218850,8 @@
   "fsq_id": "5e53ed2bae8c7d0008ea4551",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://ozbudent.com/brand_assets/ozbudent-logo.png"
  },
  {
   "ad": "Özbudent Diş Hastanesi Sultanbeyli Şubesi",
@@ -218412,7 +218899,7 @@
     "deger": "https://instagram.com/ozbudent.tr"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-23:59; Tu 09:00-23:59; We 09:00-23:59; Th 09:00-23:59; Fr 09:00-23:59; Sa 09:00-23:59; Su 09:00-23:59; Mo 00:00-03:00; Tu 00:00-03:00; We 00:00-03:00; Th 00:00-03:00; Fr 00:00-03:00; Sa 00:00-03:00; Su 00:00-03:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.023528454469435,
@@ -218423,7 +218910,8 @@
   "fsq_id": "6132922d4676374de506ebed",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://ozbudent.com/brand_assets/ozbudent-logo.png"
  },
  {
   "ad": "Özbudent Diş Hastanesi Üsküdar Şubesi",
@@ -218438,8 +218926,13 @@
   "mahalle": null,
   "telefon": "(0216) 648 22 80",
   "web": "http://www.ozbudent.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ozbudent.tr"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-23:59; Tu 09:00-23:59; We 09:00-23:59; Th 09:00-23:59; Fr 09:00-23:59; Sa 09:00-23:59; Su 09:00-23:59; Mo 00:00-03:00; Tu 00:00-03:00; We 00:00-03:00; Th 00:00-03:00; Fr 00:00-03:00; Sa 00:00-03:00; Su 00:00-03:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.02022186452975,
@@ -218451,7 +218944,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "c92f70e0-834d-438a-8947-7bd17084d141"
+  "overture_id": "c92f70e0-834d-438a-8947-7bd17084d141",
+  "logo": "https://ozbudent.com/brand_assets/ozbudent-logo.png"
  },
  {
   "ad": "Özcan Çakmakcıoğlu Dentec Nişantaşı Dental Clinic",
@@ -218494,7 +218988,12 @@
   "mahalle": null,
   "telefon": "(0212) 660 42 42",
   "web": "http://www.ozcaredental.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/SPY77"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -218507,7 +219006,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "9d26e715-aea3-4495-befa-7b08f0df0ab5"
+  "overture_id": "9d26e715-aea3-4495-befa-7b08f0df0ab5",
+  "logo": "https://77group.sgp1.cdn.digitaloceanspaces.com/Aimg/SPY77/1logo.webp"
  },
  {
   "ad": "Özde Dental",
@@ -219339,8 +219839,13 @@
   "mahalle": null,
   "telefon": "(0212) 812 61 56",
   "web": "https://altigendis.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/altigendis"
+   }
+  ],
+  "calisma_saatleri": "Pzt – Paz: 09:00 – 22:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.05736541748047,
@@ -219352,7 +219857,8 @@
   "overture_id": "dfd6247c-cef7-49fd-9ebd-a1e7f858ff71",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://altigendis.com/wp-content/uploads/2026/09/cropped-ChatGPT-Gorseli-26-Eyl-2026-04_29_59-180x180.png"
  },
  {
   "ad": "Özel Alya Ağız Ve Diş Sağlığı Polikliniği",
@@ -219913,7 +220419,12 @@
   "mahalle": null,
   "telefon": "(0212) 568 25 32",
   "web": "https://www.avicennadispoliklinigi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/avicennadis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -219926,7 +220437,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "2aec0998-54dd-46f8-827a-7cacfa610e6e"
+  "overture_id": "2aec0998-54dd-46f8-827a-7cacfa610e6e",
+  "logo": "https://www.avicennadispoliklinigi.com/wp-content/uploads/2026/03/avicennadis-logo-guncel.webp"
  },
  {
   "ad": "Özel Avrasya Ağiz ve Diş Sağlığı Polikliniği",
@@ -220165,7 +220677,12 @@
   "mahalle": null,
   "telefon": "(0212) 479 45 00",
   "web": "http://www.avrupainci.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/avrupainci"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -220178,7 +220695,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "9851cffc-e313-442d-bec6-3a5d9d397bbb"
+  "overture_id": "9851cffc-e313-442d-bec6-3a5d9d397bbb",
+  "logo": "https://static.wixstatic.com/media/5c33c5_217f05736e4a4c77b857b7088e176d0f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/5c33c5_217f05736e4a4c77b857b7088e176d0f%7Emv2.png"
  },
  {
   "ad": "Özel Avrupa UBK Ağız Ve Diş Sağlığı Polikliniği",
@@ -220744,7 +221262,12 @@
   "mahalle": null,
   "telefon": "(0212) 671 34 77",
   "web": "http://www.basaksehirorto.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ozelbasaksehirortodonti"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -220757,7 +221280,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "b94c1e42-5a1d-44ca-b63f-7e7be94ac9d9"
+  "overture_id": "b94c1e42-5a1d-44ca-b63f-7e7be94ac9d9",
+  "logo": "https://basaksehirorto.com/wp-content/uploads/2024/07/Basaksehir-Ortodonti-Yeni-Logo-01-1.png"
  },
  {
   "ad": "Özel Başaran Diş Polikliniği",
@@ -220849,10 +221373,15 @@
   "il": null,
   "ilce": "Bahçelievler",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 212 555 60 99",
   "web": "https://www.batudent.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/batudentklinik"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-21:00; Tu 09:00-21:00; We 09:00-21:00; Th 09:00-21:00; Fr 09:00-21:00; Sa 09:00-21:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.00360107421875,
@@ -220864,7 +221393,8 @@
   "overture_id": "85ee2a3c-62cc-4253-a3c5-f513b25c6994",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.batudent.com/wp-content/uploads/2020/09/logo-hor.png"
  },
  {
   "ad": "Özel Bayındır Beşiktaş Ağız ve Diş Sağlığı Polikiliğini",
@@ -221772,7 +222302,7 @@
     "deger": "https://instagram.com/byistanbuladsp"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo-Sa 10:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.93864518109591,
@@ -221784,7 +222314,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "1aef5ccc-42e3-4194-8aca-5b8770217226"
+  "overture_id": "1aef5ccc-42e3-4194-8aca-5b8770217226",
+  "logo": "http://byistanbuladsp.com.tr/apple-touch-icon.png"
  },
  {
   "ad": "Özel byDent",
@@ -222087,7 +222618,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "813b58c6-1db7-4b21-85a5-97d853f99fae"
+  "overture_id": "813b58c6-1db7-4b21-85a5-97d853f99fae",
+  "logo": "https://img.sirgroup.workers.dev/cerah88-logo.png"
  },
  {
   "ad": "Özel Çamlıca Dent Ağız ve Diş Sağlığı Polikliniği",
@@ -222102,7 +222634,12 @@
   "mahalle": null,
   "telefon": "(0216) 520 20 98",
   "web": "http://www.camlicadent.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/camlicadent"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -222220,7 +222757,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "d24878ef-9cbd-48b7-b199-759972eb1352"
+  "overture_id": "d24878ef-9cbd-48b7-b199-759972eb1352",
+  "logo": "http://www.capadis.com/wp-content/uploads/2024/11/cropped-cropped-dr-sabri-sencan-logo-180x180.png"
  },
  {
   "ad": "Özel Çapa Dis Cerrahi&Estetik Klinigi",
@@ -222275,7 +222813,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "7d94bce7-69f1-4a7e-b546-a30bf824398d"
+  "overture_id": "7d94bce7-69f1-4a7e-b546-a30bf824398d",
+  "logo": "https://ozelcapadis.com/wp-content/uploads/2026/09/logo.png"
  },
  {
   "ad": "Özel çapa estetik",
@@ -222694,8 +223233,13 @@
   "mahalle": null,
   "telefon": "(0212) 890 40 40",
   "web": "http://www.deltadis.com.tr",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/deltadis"
+   }
+  ],
+  "calisma_saatleri": "Mo-Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.0786788809593,
@@ -222707,7 +223251,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "123f6069-8c71-48af-9794-5d256fc3e182"
+  "overture_id": "123f6069-8c71-48af-9794-5d256fc3e182",
+  "logo": "https://www.deltadis.com.tr/assets/img/brand/logo-deltadis.svg"
  },
  {
   "ad": "Özel Demir Ağız ve Diş Sağlığı Polikniliği",
@@ -223107,7 +223652,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.dentmodern.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentmodern"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -223120,7 +223670,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "1f15bf31-0fa9-4100-be8a-63f70335e3ab"
+  "overture_id": "1f15bf31-0fa9-4100-be8a-63f70335e3ab",
+  "logo": "http://www.dentmodern.com/apple-touch-icon.png"
  },
  {
   "ad": "Özel Dent Nişantaşı Agiz Diş Sağlığı poliklinigi",
@@ -223439,7 +223990,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://dentalcorner.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentalcorneratakent"
+   }
+  ],
   "calisma_saatleri": "Mo-Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
@@ -223450,7 +224006,8 @@
   "osm_url": "https://www.openstreetmap.org/node/7354615476",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://dentalcorner.com.tr/wp-content/uploads/2025/06/cropped-Yeni-Proje-75-180x180.png"
  },
  {
   "ad": "Özel Dental Diş Protez Laboratuarı",
@@ -225306,7 +225863,8 @@
   "osm_url": "https://www.openstreetmap.org/way/462845857",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://disevim.com/wp-content/uploads/2023/12/disevim-logo-1.png"
  },
  {
   "ad": "Özel Dişhane Ağız ve Diş Sağlığı Polikliniği",
@@ -225429,8 +225987,13 @@
   "mahalle": null,
   "telefon": "(0216) 499 88 99",
   "web": "https://www.diyalogdis.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/diyalogdis"
+   }
+  ],
+  "calisma_saatleri": "Mo-Fr 09:00-19:00; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.01075744628906,
@@ -225754,9 +226317,14 @@
   "il": null,
   "ilce": "Güngören",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902125570610",
   "web": "https://efedispoliklinigi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/efedentalclinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -225769,7 +226337,8 @@
   "overture_id": "f7a298fb-764e-4b79-b365-1d5627fe3364",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://efedispoliklinigi.com/wp-content/uploads/2023/05/favicon.png"
  },
  {
   "ad": "Özel Efe Diş Polikliniği",
@@ -225992,7 +226561,8 @@
   "overture_id": "bf20f40e-a24e-4a94-bb08-854eb05811e1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/2b053c_966e1e4952824629ab572078e92be36d%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/2b053c_966e1e4952824629ab572078e92be36d%7Emv2.jpg"
  },
  {
   "ad": "Özel Elmas Diş",
@@ -226324,14 +226894,19 @@
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
   "hizmet_ipuclari": [],
-  "adres": null,
+  "adres": "Sarı Sümbül Sok. No:1 D:3B,",
   "il": "Istanbul",
   "ilce": "Ataşehir",
   "mahalle": null,
   "telefon": null,
   "web": "https://esatpasadis.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/esatpasaadsp"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.9992719,
@@ -226341,7 +226916,8 @@
   "osm_url": "https://www.openstreetmap.org/node/12066856159",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://esatpasadis.com/wp-content/uploads/2021/09/LOGO-Esatpasa.png"
  },
  {
   "ad": "Özel Esenelit Agiz ve Dis Sagligi Poliklinigi",
@@ -226357,8 +226933,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://esenelit.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/elit.dissagligi"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.034915924072266,
@@ -226370,7 +226951,8 @@
   "overture_id": "742a590e-0f9b-40c4-a593-16f3f624507c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://esenelit.com/wp-content/uploads/2021/12/elit-logo.jpg"
  },
  {
   "ad": "Özel Esenyurt Dent a Vie Ağız ve Diş Sağlığı Polikliniği",
@@ -228184,7 +228766,12 @@
   "mahalle": null,
   "telefon": "(0212) 236 33 68",
   "web": "https://www.ihlamurdent.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ihlamurdent"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -228197,7 +228784,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "c269f564-8d2d-4504-a7ec-d5113eac285c"
+  "overture_id": "c269f564-8d2d-4504-a7ec-d5113eac285c",
+  "logo": "https://www.ihlamurdent.com/images/favicon.ico"
  },
  {
   "ad": "Özel Inonu Mahallesi Agiz ve Diş Sağlığı Polikinligi.",
@@ -228612,7 +229200,12 @@
   "mahalle": null,
   "telefon": "(0212) 234 05 25",
   "web": "http://www.marsdis.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/marsklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -228625,7 +229218,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "5b49c19b-bd02-4c79-8574-9e861ad15eb8"
+  "overture_id": "5b49c19b-bd02-4c79-8574-9e861ad15eb8",
+  "logo": "https://static.wixstatic.com/media/df7962_b2a8a23a2a6d422ea876dbeeafb34b34%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/df7962_b2a8a23a2a6d422ea876dbeeafb34b34%7Emv2.png"
  },
  {
   "ad": "Özel İnci Estetik Ağız Ve Diş Sağlığı Polikliniği",
@@ -233199,7 +233793,8 @@
   "fsq_id": "63aae8a2047655037c2d3cb1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://dentterrace.com/app/Images/dentterrace-logo-1_1731503804.svg"
  },
  {
   "ad": "Özel Tosun Ağız ve Diş Sağlığı Polikliniği",
@@ -234324,9 +234919,14 @@
   "il": "İstanbul",
   "ilce": "Pendik",
   "mahalle": "Harmandere Mahallesi",
-  "telefon": null,
+  "telefon": "02166067544",
   "web": "https://ozelyenisehirdis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yenisehiragizvedis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -234337,7 +234937,8 @@
   "osm_url": "https://www.openstreetmap.org/node/13444761783",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://ozelyenisehirdis.com/wp-content/uploads/fbrfg/apple-touch-icon.png"
  },
  {
   "ad": "Özel Yenitepe Ağız ve Diş Sağlığı Polikliniği",
@@ -236067,7 +236668,8 @@
   "overture_id": "d55b1d5d-484f-4aad-b301-3981171ebaab",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.pendikfiziktedavi.com.tr/wp-content/uploads/2022/04/logofavicon-1.png"
  },
  {
   "ad": "Pendik Diş Kliniği - İmplant Tedavisi - Diş Hekimi Ece Kara & Cengizhan Demir",
@@ -250512,7 +251114,12 @@
   "mahalle": null,
   "telefon": "(0216) 520 20 98",
   "web": "http://www.camlicadent.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/camlicadent"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -256537,7 +257144,12 @@
   "mahalle": null,
   "telefon": "(0216) 650 93 93",
   "web": "http://www.triadent.net",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/triadentklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -256549,7 +257161,8 @@
   "fsq_id": "52a2ec1111d2c1fa28b1bb94",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.triadent.net/wp-content/uploads/2022/04/cropped-Untitled-2-01-180x180.png"
  },
  {
   "ad": "Triadent Medical Devices",
@@ -257453,9 +258066,14 @@
   "il": "İstanbul",
   "ilce": "Kadıköy",
   "mahalle": "Caddebostan Mahallesi",
-  "telefon": null,
+  "telefon": "+90 216 336 42 40",
   "web": "https://dentturkuaz.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/turkuazdentalclinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -257466,7 +258084,8 @@
   "osm_url": "https://www.openstreetmap.org/node/10338421272",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://dentturkuaz.com/wp-content/uploads/2019/06/Lg-04.png"
  },
  {
   "ad": "Turkuaz Dis Sarigazi",
@@ -257909,7 +258528,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "f6dfa46f-a252-4755-b119-65e272b7ea90"
+  "overture_id": "f6dfa46f-a252-4755-b119-65e272b7ea90",
+  "logo": "https://www.turkiyedental.com/ico/apple-icon-57x57.png"
  },
  {
   "ad": "Türkiye Dental",
@@ -259960,7 +260580,8 @@
   "fsq_id": "62f79657f26ef62eb2122209",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://sedakocyigit.com/wp-content/uploads/2023/10/1322b9d3-5900-43e4-a254-43f47566eac6.png"
  },
  {
   "ad": "Uzm. Dr. Sema Özgen Erdoğan / Diş Eti Hastalıkları ve Cerrahisi / Periodontoloji Uzmanı",
@@ -260040,7 +260661,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/z/LAmn2G",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -260053,7 +260679,8 @@
   "overture_id": "d7ee11bf-a3d2-49f7-91e2-36d2ba1974f2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uzm. Dt. Berkman Albayrak Dental Clinic",
@@ -261267,9 +261894,14 @@
   "il": "İstanbul",
   "ilce": "Ümraniye",
   "mahalle": "Tepeüstü Mahallesi",
-  "telefon": null,
+  "telefon": "+908508008090",
   "web": "https://www.umrandis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/umrandis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -261295,7 +261927,12 @@
   "mahalle": null,
   "telefon": "(0216) 328 30 30",
   "web": "http://www.umrandis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/umrandis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -261885,7 +262522,7 @@
   "il": null,
   "ilce": "Sultangazi",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "0212 595 05 96",
   "web": "https://vestetikdis.com",
   "sosyal": [
    {
@@ -261919,9 +262556,14 @@
   "il": null,
   "ilce": "Sultangazi",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "0212 595 05 96",
   "web": "https://vestetikdis.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vestetikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -262771,7 +263413,12 @@
   "mahalle": "Koydonboyu Mahallesi",
   "telefon": null,
   "web": "https://www.verasmile.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/verasmile.dental"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -262782,7 +263429,8 @@
   "osm_url": "https://www.openstreetmap.org/node/14338032439",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-07",
+  "logo": "https://www.verasmile.com/wp-content/uploads/2026/02/Birles%CC%A7ik-Logo-scaled.png"
  },
  {
   "ad": "Verapol Diş Pendik",
@@ -263193,7 +263841,12 @@
   "mahalle": null,
   "telefon": "(0212) 548 18 28",
   "web": "http://www.vitadenta.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vita.dentaa"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -263206,7 +263859,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "f02beb46-8518-4431-815a-362136d373af"
+  "overture_id": "f02beb46-8518-4431-815a-362136d373af",
+  "logo": "http://www.vitadenta.com.tr/build/assets/apple-icon-57x57-DnLK2Ac-.png"
  },
  {
   "ad": "Vita Master Dent",
@@ -263814,7 +264468,7 @@
   "il": null,
   "ilce": "Şişli",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 212 261 17 17",
   "web": "http://www.voadent.com",
   "sosyal": [
    {
@@ -263822,7 +264476,7 @@
     "deger": "https://instagram.com/voadent"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-18:00; Tu 09:00-18:00; We 10:00-16:00; Th 10:00-19:00; Fr 10:00-19:00; Sa 09:00-15:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.065736,
@@ -263834,7 +264488,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "612dab05-c9a6-4bf7-9d9c-8b57a509b99e"
+  "overture_id": "612dab05-c9a6-4bf7-9d9c-8b57a509b99e",
+  "logo": "https://voadent.com/assets/img/logo.png"
  },
  {
   "ad": "Volkan Ağız ve Diş Sağlığı Polikliniği",
@@ -264261,7 +264916,7 @@
     "deger": "https://instagram.com/welldent216"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 08:30-19:00; Tu 08:30-19:00; We 08:30-19:00; Th 08:30-19:00; Fr 08:30-19:00; Sa 08:30-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.99934037640331,
@@ -264408,7 +265063,12 @@
   "mahalle": null,
   "telefon": "(0212) 222 55 00",
   "web": "http://whitedent.net",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/whitedentistanbul"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -264420,7 +265080,8 @@
   "fsq_id": "53eb6171498eb21a2b5082f3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://whitedent.net/wp-content/uploads/2023/07/faviconwhite-300x300.png"
  },
  {
   "ad": "White Dental Laboratory",
@@ -265398,7 +266059,12 @@
   "mahalle": null,
   "telefon": "(0216) 567 61 64",
   "web": "https://www.yasarbaytakdispoliklinigi.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yasarbaytakdispoliklinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -266163,7 +266829,8 @@
   "overture_id": "1f13da85-478f-428e-ab98-c5c5bb7595e8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/ac91e7_a26dd4f7a3de49bca7589825e8870f29%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ac91e7_a26dd4f7a3de49bca7589825e8870f29%7Emv2.png"
  },
  {
   "ad": "Yesil Kosk Agiz ve Dis Sagligi Poliklinigi",
@@ -268246,7 +268913,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://zurihdis.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/zurihdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -268258,7 +268930,8 @@
   "fsq_id": "6a3e71ccc11305544601c1e1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://zurihdis.com/wp-content/uploads/2026/03/zurihdislogo-300x171.png"
  },
  {
   "ad": "На стоматолог в Истанбул",
@@ -268513,7 +269186,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.rozadent.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/rozadentmedikal"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

@@ -201,7 +201,8 @@
   "fsq_id": "54674f68498ebcd5abfdee7d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.alasanat.com/assets/images/logo-ala.svg"
  },
  {
   "ad": "Ala Sanat Akademisi (Baçelievler Şubesi)",
@@ -308,8 +309,13 @@
   "mahalle": null,
   "telefon": "(0266) 502 52 10",
   "web": "https://www.americanlife.com.tr/balikesir/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.624061584472656,
@@ -321,7 +327,8 @@
   "overture_id": "fe672a22-19e0-4168-9bf9-90da3330aabc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Life Edremit",
@@ -3633,7 +3640,8 @@
   "fsq_id": "673df63cea4caf3ba9a1f795",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://idaegitim.com/wp-content/uploads/2024/09/cropped-IDA-YURT-DISI-TESLIM-180x180.png"
  },
  {
   "ad": "Şan Surucu Kursu",

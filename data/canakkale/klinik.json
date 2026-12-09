@@ -6688,7 +6688,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/memet-ali-kilcik-2/kadin-hastaliklari-ve-dogum/canakkale",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -6701,7 +6706,8 @@
   "overture_id": "77f399fb-3d80-4e82-8cf9-9e9aca14ef25",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Dr. Pınar Gökmen Kayhan",

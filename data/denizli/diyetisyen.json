@@ -252,7 +252,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/cansu-catal/diyetisyen/denizli",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -265,7 +270,8 @@
   "overture_id": "48b9b505-6728-4ee8-b56f-5560563a74ed",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Diyetisyen Merve Kızıl Beslenme Ve Diyet Danışmanlığı",

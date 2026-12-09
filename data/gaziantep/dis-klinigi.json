@@ -6875,7 +6875,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/buket-cikolar/dis-hekimi/gaziantep",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -6888,7 +6893,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "874cf628-ee79-451a-97b1-0845799ab194"
+  "overture_id": "874cf628-ee79-451a-97b1-0845799ab194",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Dt. Heba Almosa",

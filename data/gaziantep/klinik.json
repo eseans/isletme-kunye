@@ -33479,7 +33479,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/murat-mermerkaya/uroloji/gaziantep",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -33492,7 +33497,8 @@
   "overture_id": "72bd7579-fdce-4425-8cab-44b9b26f8497",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Op.Dr.Rohat Kutlay",

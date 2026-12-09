@@ -594,7 +594,12 @@
   "mahalle": null,
   "telefon": "(0256) 219 34 44",
   "web": "http://www.akindil.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/akindil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3044,7 +3049,12 @@
   "mahalle": null,
   "telefon": "(0256) 542 07 09",
   "web": "https://www.englishtime.com/aydin",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3058,7 +3068,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "1b798779-9f40-4640-a27b-8bd0f6700338",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "EnglishLine Nazilli",

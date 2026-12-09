@@ -935,9 +935,14 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90-850-305-6632",
   "web": "https://www.modadil.com/elazig",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -950,7 +955,8 @@
   "overture_id": "f357a3f1-35bd-43ec-bb55-a03ad0ef4336",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "Nobel Elazığ İngilizce Kursu",

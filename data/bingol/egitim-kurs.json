@@ -265,9 +265,14 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90-850-305-6632",
   "web": "https://www.modadil.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -281,7 +286,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "edc25972-df90-4646-97a0-52fd41f206aa",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "MİHENK SÜRÜCÜ KURSU EĞİTİM ALANI",

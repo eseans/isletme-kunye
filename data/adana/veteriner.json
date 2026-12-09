@@ -921,7 +921,12 @@
   "mahalle": null,
   "telefon": "(0322) 235 28 98",
   "web": "http://www.agrovet.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/agrovetilac"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3640,8 +3645,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.patimiss.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/patimissveterinerr"
+   }
+  ],
+  "calisma_saatleri": "Mo-Sa 08:30-20:00; Su 08:30-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.035132,
@@ -3653,7 +3663,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "793c5ec4-ded8-41c8-a7b2-cd2b7600ec14"
+  "overture_id": "793c5ec4-ded8-41c8-a7b2-cd2b7600ec14",
+  "logo": "https://www.patimiss.com/assets/img/logo-patimiss.jpg"
  },
  {
   "ad": "Patim Pet Kuafor",

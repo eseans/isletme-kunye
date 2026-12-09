@@ -64573,8 +64573,13 @@
   "mahalle": null,
   "telefon": "(0322) 242 00 22",
   "web": "http://www.mustafabeyaz.com.tr",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mustafabeyazofficial"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:00-21:00; Tu 08:00-21:00; We 08:00-21:00; Th 08:00-21:00; Fr 08:00-21:00; Sa 08:00-21:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.05667164756969,
@@ -64586,7 +64591,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "6cc80e0d-d3e9-47f8-918d-2d42a8a858da"
+  "overture_id": "6cc80e0d-d3e9-47f8-918d-2d42a8a858da",
+  "logo": "https://mustafabeyaz.com.tr/mustafabeyaz-logo.png"
  },
  {
   "ad": "Mustafa Beyaz İzzet begoviç",
@@ -64595,14 +64601,19 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d110951735"
   ],
-  "adres": null,
+  "adres": "Güzelyalı Mah. 81213 Sk., Süleyman Demirel Blv. No:31, 01170 Çukurova / Adana",
   "il": null,
   "ilce": null,
   "mahalle": null,
   "telefon": null,
   "web": "http://www.mustafabeyaz.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mustafabeyazofficial"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:00-21:00; Tu 08:00-21:00; We 08:00-21:00; Th 08:00-21:00; Fr 08:00-21:00; Sa 08:00-21:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.02293043285074,
@@ -64615,7 +64626,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "3cea50e8-c35a-4ed5-9b52-e71e32bece79",
-  "alt": "berber"
+  "alt": "berber",
+  "logo": "https://mustafabeyaz.com.tr/mustafabeyaz-logo.png"
  },
  {
   "ad": "Mustafa DEMIR",

@@ -77,7 +77,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/omer-kan-2/psikoloji/diyarbakir?utm_campaign=249712&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -90,7 +95,8 @@
   "overture_id": "fe300017-7bf4-4ef1-a8ac-3b609b68fce1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Asude Bakım Merkezi",

@@ -150,7 +150,12 @@
   "mahalle": null,
   "telefon": "(0850) 265 08 90",
   "web": "http://www.englishtime.com/hakkari",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -163,7 +168,8 @@
   "overture_id": "67c54406-1734-4cea-acc2-933d4bef4bfd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Famlspa_Havuz_Jakuzi",

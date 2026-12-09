@@ -649,8 +649,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.antalyaterapimerkezi.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/cevrimiciterapi"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-23:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.89043045043945,
@@ -662,7 +667,8 @@
   "overture_id": "04b8b601-38bf-4316-b022-b973be34550e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.antalyaterapimerkezi.com/wp-content/uploads/2020/08/Antalya-Terapi-Merkezi-1.png"
  },
  {
   "ad": "Antalya Çocuk Psikoloğu | Afife Selvitopu",
@@ -1995,7 +2001,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://ngpsikoloji.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/uzmanpsikolognisagumus"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2008,7 +2019,8 @@
   "overture_id": "7bf8d7c6-2a83-4dac-b9e0-0c42bc9c352b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://ngpsikoloji.com/panel/uploads/settings_v/32x32/logo.png"
  },
  {
   "ad": "Natura Psikoloji",
@@ -2120,7 +2132,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://ngpsikoloji.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/uzmanpsikolognisagumus"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2132,7 +2149,8 @@
   "fsq_id": "669ac88470f490302660d4cb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://ngpsikoloji.com/panel/uploads/settings_v/32x32/logo.png"
  },
  {
   "ad": "Odak Psikoloji",
@@ -2282,7 +2300,8 @@
   "fsq_id": "67348f823a56f17c265632bb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://psikalyapsikoloji.com/wp-content/uploads/2026/01/psikalya-psikoloji-logo.webp"
  },
  {
   "ad": "Psikalya Psikoloji",
@@ -2449,7 +2468,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/ayca-babacanoglu-2/psikoloji/antalya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2462,7 +2486,8 @@
   "overture_id": "db557e16-fd8f-4604-8ac6-bcb5db61e143",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Psikolog Barış Kemal Kirik - Everest Psikoloji",
@@ -2880,7 +2905,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://sentapsikoloji.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sentapsikoloji"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2893,7 +2923,8 @@
   "overture_id": "739459bf-8a30-4bd7-b71a-7a38e904b865",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://sentapsikoloji.com/apple-touch-icon.png"
  },
  {
   "ad": "Sisü Psikolojı",
@@ -2991,8 +3022,13 @@
   "mahalle": "Oba",
   "telefon": null,
   "web": "https://ergoterapistim.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ergoterapist.tugce"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-18:00; Tu 09:00-18:00; We 09:00-18:00; Th 09:00-18:00; Fr 09:00-18:00; Sa 09:00-18:00",
   "lat": 36.5402332,
   "lng": 32.0409551,
   "maps_url": "https://www.google.com/maps/search/?api=1&query=36.5402332%2C32.0409551",
@@ -3000,7 +3036,8 @@
   "osm_url": "https://www.openstreetmap.org/node/13753403139",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-03"
+  "son_gorulme": "2026-11-03",
+  "logo": "https://ergoterapistim.com/icon-512.png"
  },
  {
   "ad": "UPDA Uzman Psikolojik Danışmanlık ve Özel Eğitim Akademisi",
@@ -3016,7 +3053,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.uzmanpsikolojikdanisman.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/uzm.psk.dan_davutkilinc"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3216,7 +3258,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.sinanyuksel.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/psikologsinanyuksel"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3229,7 +3276,8 @@
   "overture_id": "9f56f115-0376-4991-b6d3-692fd8441808",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://sinanyuksel.com/uploads/resim/logo1663758294.png"
  },
  {
   "ad": "Uzman Klinik Psikolog Yalçın Kurtcebe",
@@ -3330,7 +3378,12 @@
   "mahalle": null,
   "telefon": "(0242) 312 60 13",
   "web": "http://www.antalyapsikolojikdanisma.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/senolbaygul"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3475,7 +3528,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.antalyayanki.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/antalyayanki_psikoloji"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3488,7 +3546,8 @@
   "overture_id": "9c3ecc1a-91b5-432b-bd1e-1235b60db064",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://antalyayanki.com/wp-content/uploads/2019/08/logo_color.png"
  },
  {
   "ad": "Yankı Psikoloji",
@@ -3504,7 +3563,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.yankipsikoloji.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yankipsikoloji"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3517,7 +3581,8 @@
   "overture_id": "fec533c3-6728-405c-b151-b76f859f2a64",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.yankipsikoloji.com/wp-content/uploads/2026/11/yanki-isaret.svg"
  },
  {
   "ad": "Yaşam Psikoloji",
@@ -3533,7 +3598,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.antalyayasampsikoloji.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/antalyayasampsikoloji"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3546,7 +3616,8 @@
   "overture_id": "fbed7c54-fc24-43fc-a2bb-f681e0cafa82",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.antalyayasampsikoloji.com/wp-content/uploads/2025/09/antalya_psikolog_yasam_logo.jpeg"
  },
  {
   "ad": "psk.caglayardimsever",
@@ -3717,7 +3788,12 @@
   "mahalle": null,
   "telefon": "(0242) 212 04 99",
   "web": "http://www.imgeegitim.net/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/imgedanismanlik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

@@ -1336,7 +1336,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/erkan-sekerci/dis-hekimi/malatya?utm_source=google&utm_medium=gmb&utm_campaign=163646&utm_content=website",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1349,7 +1354,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "21e45056-ef2b-4860-a6a1-3f82acc6d8f2"
+  "overture_id": "21e45056-ef2b-4860-a6a1-3f82acc6d8f2",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Diş Hekimi Gökhan Türkoğlu",

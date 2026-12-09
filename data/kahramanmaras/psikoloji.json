@@ -42,7 +42,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/sibel-kilic/psikoloji/kahramanmaras",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -55,7 +60,8 @@
   "overture_id": "676ec2b7-069f-4576-bc61-fb0991bece0f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uzm. Klinik Psikolog Gizem Tepebaş",

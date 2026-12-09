@@ -3833,7 +3833,12 @@
   "mahalle": null,
   "telefon": "(0282) 673 30 92",
   "web": "https://www.doktortakvimi.com/ebubekir-unalan/dis-hekimi/tekirdag?utm_campaign=235755&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3846,7 +3851,8 @@
   "overture_id": "569e7aaa-1de4-4526-8664-591eeac0e308",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Doğa Dent Klinik",

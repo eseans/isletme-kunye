@@ -11518,7 +11518,12 @@
   "mahalle": null,
   "telefon": "(0422) 212 23 44",
   "web": "https://www.doktortakvimi.com/rifat-karlidag/psikiyatri/malatya#address-id=%5B515673%5D&filters%5Bspecializations%5D%5B%5D=120",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11531,7 +11536,8 @@
   "overture_id": "a4b78200-b520-4f07-a02f-ae70a39ef3db",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Prof. Dr. Mehmet Ali Erkurt",

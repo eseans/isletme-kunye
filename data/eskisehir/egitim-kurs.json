@@ -300,8 +300,13 @@
   "mahalle": null,
   "telefon": "(0222) 234 42 42",
   "web": "https://www.americanlife.com.tr/eskisehir/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.77642059326172,
@@ -313,7 +318,8 @@
   "overture_id": "c79344e6-e1af-4819-a4c7-67309b570c91",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Life Eskişehir",
@@ -2505,7 +2511,12 @@
   "mahalle": null,
   "telefon": "(0222) 222 20 02",
   "web": "http://www.englishtime.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2519,7 +2530,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "f48ab9e0-22c6-4104-a7b3-16e0c25f9369",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English Weekend Lesson",
@@ -4110,7 +4122,12 @@
   "mahalle": null,
   "telefon": "(0222) 220 53 40",
   "web": "https://www.modadil.com/eskisehir",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -4123,7 +4140,8 @@
   "overture_id": "83b3ce20-985e-4ac8-85df-055ae05ae732",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "Mola Muzik",
@@ -5730,7 +5748,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "165a758e-c777-4cc3-a859-1950d48c3cf5",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wimbledon Language Academy",

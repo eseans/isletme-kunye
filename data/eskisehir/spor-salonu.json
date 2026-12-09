@@ -970,7 +970,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://eskisehir.gsb.gov.tr/Sayfalar/tesisDetay.aspx?DT=32",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gencliksporbak"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -982,7 +987,8 @@
   "fsq_id": "4f9664abe4b058034c25d6df",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://eskisehir.gsb.gov.tr/assets/img/favicon3.ico"
  },
  {
   "ad": "Atatürk Parkı",
@@ -2009,7 +2015,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.biggym.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/biggymeskisehir"
+   }
+  ],
   "calisma_saatleri": null,
   "lat": 39.7871625,
   "lng": 30.5105112,
@@ -2020,7 +2031,8 @@
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-11-26",
   "overture_id": "92ff16e8-1802-4347-b9eb-8bd673c5f868",
-  "alt": "fitness"
+  "alt": "fitness",
+  "logo": "https://biggym.com.tr/wp-content/uploads/2021/02/logo-big.png"
  },
  {
   "ad": "Big Gym Studio",
@@ -4155,7 +4167,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://eskisehir.gsb.gov.tr/Sayfalar/tesisDetay.aspx?DT=32",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gencliksporbak"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -4168,7 +4185,8 @@
   "overture_id": "941f9bf4-65d9-40d6-a031-a3b30ba71a53",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://eskisehir.gsb.gov.tr/assets/img/favicon3.ico"
  },
  {
   "ad": "Eskisehir Buyuksehir Belediyesi Riskli Alan Projesi Iletisim Merkezi",
@@ -7231,7 +7249,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.anadolu.edu.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/anadoluuniv"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -9192,7 +9215,12 @@
   "mahalle": null,
   "telefon": "(0222) 230 27 51",
   "web": "http://eskisehir.gsb.gov.tr/Sayfalar/tesisDetay.aspx?DT=28",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gencliksporbak"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -9204,7 +9232,8 @@
   "fsq_id": "4d3accd8beb7b1f702f4ec71",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://eskisehir.gsb.gov.tr/assets/img/favicon3.ico"
  },
  {
   "ad": "Portakal Spor",
@@ -11612,7 +11641,12 @@
   "mahalle": null,
   "telefon": "(0222) 324 38 58",
   "web": "http://eskisehir.gsb.gov.tr/Sayfalar/tesisDetay.aspx?DT=33",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gencliksporbak"
+   }
+  ],
   "calisma_saatleri": null,
   "lat": 39.7653476,
   "lng": 30.4780004,
@@ -11622,7 +11656,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-11-05",
-  "fsq_id": "4ee785d577c85a4265dff8f4"
+  "fsq_id": "4ee785d577c85a4265dff8f4",
+  "logo": "http://eskisehir.gsb.gov.tr/assets/img/favicon3.ico"
  },
  {
   "ad": "Venüs Sportif Club",
@@ -11896,7 +11931,7 @@
     "deger": "https://instagram.com/xbodyeskisehir"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.78321219967491,
@@ -11907,7 +11942,8 @@
   "fsq_id": "582314facd49d23701d1e62a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.xbody.com.tr/Content/images/logo.png"
  },
  {
   "ad": "XBody Eskişehir",
@@ -11923,8 +11959,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.xbody.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/xbodyturkiye"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.78321075439453,
@@ -11936,7 +11977,8 @@
   "overture_id": "82f25efa-ee42-4cb9-b4d8-1d3d738432bb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.xbody.com.tr/Content/images/logo.png"
  },
  {
   "ad": "XOON2 GYM SPOR Salonu",

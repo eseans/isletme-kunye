@@ -665,7 +665,12 @@
   "mahalle": null,
   "telefon": "(0326) 713 07 70",
   "web": "https://www.englishtime.com/hatay-dortyol",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -678,7 +683,8 @@
   "overture_id": "46145419-1ae2-4f29-b82b-97f5c2eb6f02",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Erdem Yetkin Akademi",

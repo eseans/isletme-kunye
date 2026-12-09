@@ -98,8 +98,13 @@
   "mahalle": null,
   "telefon": "(0346) 225 33 33",
   "web": "https://www.americanlife.com.tr/sivas/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.75072479248047,
@@ -111,7 +116,8 @@
   "overture_id": "6db961d0-9f1f-4a81-882f-8fd8d56bf196",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "Bahçeşehir Koleji Kampüs Yüzme Havuzu",

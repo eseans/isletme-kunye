@@ -21691,7 +21691,7 @@
   "telefon": "(0322) 456 09 06",
   "web": "http://www.3k.com.tr",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 08:30-18:00; Tu 08:30-18:00; We 08:30-18:00; Th 08:30-18:00; Fr 08:30-18:00; Sa 08:30-12:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.000762939453125,
@@ -21703,7 +21703,8 @@
   "overture_id": "ece31618-3754-4f79-960d-a4567af436e8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.3k.com.tr/_astro/3k-logo-tam.DQB5l_Lj_g8Jn5.png"
  },
  {
   "ad": "KA 3 Erkek Kuaförü",
@@ -31013,8 +31014,13 @@
   "mahalle": null,
   "telefon": "(0322) 242 00 22",
   "web": "http://www.mustafabeyaz.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mustafabeyazofficial"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:00-21:00; Tu 08:00-21:00; We 08:00-21:00; Th 08:00-21:00; Fr 08:00-21:00; Sa 08:00-21:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.05562210083008,
@@ -31026,7 +31032,8 @@
   "overture_id": "d45132c3-19e7-4c64-a9c8-ead27f6ac87a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://mustafabeyaz.com.tr/mustafabeyaz-logo.png"
  },
  {
   "ad": "Mustafa Kurt Hair Studio",

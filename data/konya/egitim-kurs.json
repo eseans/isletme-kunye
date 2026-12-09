@@ -348,7 +348,12 @@
   "mahalle": null,
   "telefon": "(0332) 350 30 04",
   "web": "http://www.akindil.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/akindil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2631,7 +2636,12 @@
   "mahalle": null,
   "telefon": "(0332) 320 80 30",
   "web": "http://www.englishtime.com/konya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2644,7 +2654,8 @@
   "overture_id": "fc6d91b9-6a3f-4b7f-ba9f-cc520130473d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English Time Konya Bosna Kampüsü",
@@ -2678,7 +2689,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "65043c34-a445-40fa-b877-6c4ab6cfd85b",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English Time Languange School",
@@ -3764,7 +3776,12 @@
   "mahalle": null,
   "telefon": "(0332) 350 30 04",
   "web": "http://www.akindil.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/akindil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5035,7 +5052,12 @@
   "mahalle": null,
   "telefon": "(0332) 353 60 20",
   "web": "https://www.modadil.com/konya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5048,7 +5070,8 @@
   "overture_id": "6ca623f4-5583-4977-899c-11590b746922",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "NOSVILLE VIP PT STUDIO",
@@ -7219,7 +7242,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "4b33211d-ac94-4abc-b387-b57bb3c12257",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "http://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wall Street English",
@@ -7252,7 +7276,8 @@
   "fsq_id": "5225c43e93cd1295d005ad42",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wimbledon Academy Konya Selçuklu",
@@ -7315,7 +7340,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "b904421c-a04f-4729-b6aa-d8aeebfdbaa4",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.wimbledonacademy.com.tr/site/images/apple-touch-icon-57x57-precomposed.png?v=2.16"
  },
  {
   "ad": "Wimbledon Academy Selçuklu",

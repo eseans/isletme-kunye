@@ -9060,7 +9060,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/z/x1kG1s",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -9073,7 +9078,8 @@
   "overture_id": "cf4cf6d1-5484-4aa0-9d75-03a31295fdf6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Aydın Ticaret Borsası Laboratuvarı",

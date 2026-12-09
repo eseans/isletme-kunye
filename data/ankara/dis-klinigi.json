@@ -67342,8 +67342,13 @@
   "mahalle": null,
   "telefon": "444 5 178",
   "web": "https://www.rosedent.com.tr/tr/yenimahalle",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/rosedent06"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-22:00; Tu 09:00-22:00; We 09:00-22:00; Th 09:00-22:00; Fr 09:00-22:00; Sa 09:00-22:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.96597203058796,
@@ -67355,7 +67360,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "6d210860-68a8-4f8b-b067-e0d448583b47"
+  "overture_id": "6d210860-68a8-4f8b-b067-e0d448583b47",
+  "logo": "https://rosedent.com.tr/wp-content/themes/rosedent-theme/assets/images/rosedent/rosedent-logo-dark.png"
  },
  {
   "ad": "Rota Dent Ağız ve Diş Sağlığı Kliniği Etimesgut",
@@ -72580,7 +72586,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/burcu-toksoy/protetik-dis-tedavisi-dis-hekimi/ankara",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -72593,7 +72604,8 @@
   "overture_id": "3e793a3f-e837-49bb-a30f-e4da9c06187c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uzm. Dt. Selim Han Turer Dis Estetigi ve Implantoloji Klinigi",
@@ -72708,7 +72720,12 @@
   "mahalle": null,
   "telefon": "(0312) 336 35 34",
   "web": "https://www.doktortakvimi.com/orkun-topcu/periodontoloji-dis-hekimi/ankara",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -72721,7 +72738,8 @@
   "overture_id": "09a8d148-7734-4d00-9bca-666fa3eea2f5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uzman Diş Hekimi Serap Şimşek",
@@ -73854,7 +73872,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/yilmaz-kiran/dis-hekimi/ankara",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -73867,7 +73890,8 @@
   "overture_id": "7835ea46-d66b-400b-b524-4d87e7d5e6c5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Yiğit  Dental",

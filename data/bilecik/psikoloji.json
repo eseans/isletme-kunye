@@ -165,7 +165,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/sueyda-cura/psikoloji/izmir",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -178,7 +183,8 @@
   "overture_id": "bc8866be-1ade-4b6e-b166-0f43a8827220",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uludağ Gümrük Müşavirliği",

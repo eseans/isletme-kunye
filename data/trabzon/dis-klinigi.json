@@ -484,7 +484,12 @@
   "mahalle": null,
   "telefon": "(0462) 333 44 00",
   "web": "https://www.doktortakvimi.com/klinikler/ozel-dekodent-ozel-agiz-ve-dis-sagligi-poliklinigi",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -497,7 +502,8 @@
   "overture_id": "ea2ad136-780b-42a3-bcab-3eba51014147",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "DT.METİN ALİ DEMİREL",

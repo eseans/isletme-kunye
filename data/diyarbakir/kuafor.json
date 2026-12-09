@@ -8230,7 +8230,12 @@
   "mahalle": null,
   "telefon": "(0412) 229 22 23",
   "web": "http://www.hdc.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/HDCProtezSac"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11716,7 +11721,8 @@
   "fsq_id": "4fba7563e4b0310b9c25cb92",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.kuaforcuneyt.com/assets/favicon-180.png"
  },
  {
   "ad": "Kuaför Deniz",

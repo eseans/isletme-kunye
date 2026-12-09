@@ -815,8 +815,13 @@
   "mahalle": null,
   "telefon": "(0224) 503 30 30",
   "web": "https://www.americanlife.com.tr/bursa",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.23207477802759,
@@ -829,7 +834,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "300fa390-8815-4213-acba-880d944c7e02",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Life Yabancı Dil Okulu",
@@ -998,7 +1004,12 @@
   "mahalle": null,
   "telefon": "(0224) 241 77 77",
   "web": "https://www.modadil.com/bursa",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1011,7 +1022,8 @@
   "overture_id": "326d7996-b71f-44e6-bd7b-3ed847aa5599",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "Amerikan Kültür Derneği Dil Okulları",
@@ -12807,7 +12819,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "3feafd71-150c-4c47-ab96-2355fe89137e",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wall Street English",
@@ -12848,7 +12861,7 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 98 99",
   "web": "https://www.wse.com.tr/ingilizce-kursu/bursa-ozluce",
   "sosyal": [
    {
@@ -12868,7 +12881,8 @@
   "overture_id": "bb8f12eb-5d6e-4e71-8380-8d4b46f8c8f8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wall Street English FSM",
@@ -12895,7 +12909,8 @@
   "fsq_id": "54539bb0498ecfacfdf80ebf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wimbledon Language Academy",
@@ -12994,9 +13009,14 @@
   "il": null,
   "ilce": "Nilüfer",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 5 897",
   "web": "https://www.wimbledonacademy.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/wimbledonlaturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13009,7 +13029,8 @@
   "overture_id": "e53739fa-1f10-45bc-9d4e-c8cee74b8fc4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.wimbledonacademy.com.tr/site/images/apple-touch-icon-57x57-precomposed.png?v=2.16"
  },
  {
   "ad": "Y.E.S. Yurtdışı Eğitim Servisleri",

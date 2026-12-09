@@ -377,8 +377,13 @@
   "mahalle": null,
   "telefon": "(0342) 651 11 11",
   "web": "https://www.americanlife.com.tr/gaziantep/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.07140350341797,
@@ -390,7 +395,8 @@
   "overture_id": "fc28fa94-9a9a-44cc-be05-6f649868d6bd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "Amerikan Kültür",
@@ -1649,7 +1655,12 @@
   "mahalle": null,
   "telefon": "0850 265 0727",
   "web": "https://www.englishtime.com/gaziantep",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1661,7 +1672,8 @@
   "fsq_id": "661063246512894d2fd14996",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English Time Şehitkamil - Dil Kursu ve Yurtdışı Eğitim Danışmanlığı",
@@ -1677,7 +1689,12 @@
   "mahalle": null,
   "telefon": "(0850) 265 07 27",
   "web": "https://www.englishtime.com/gaziantep",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/englishtimedilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1690,7 +1707,8 @@
   "overture_id": "3011bd5a-fc51-43d8-b22e-7b2a6404cfaf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "English for All Institute",
@@ -3445,7 +3463,12 @@
   "mahalle": null,
   "telefon": "(0850) 305 66 32",
   "web": "https://www.modadil.com/gaziantep",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/modadil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3458,7 +3481,8 @@
   "overture_id": "41b1838d-4920-41a7-a137-132701afd4b0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
   "ad": "MUF MÜZİK",
@@ -5161,7 +5185,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "01e8ee23-b3f5-4f5b-ad12-889829a69ba5",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wall Street English",
@@ -5175,7 +5200,7 @@
   "il": null,
   "ilce": "Şehitkamil",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 98 99",
   "web": "https://www.wse.com.tr/ingilizce-kursu/gaziantep",
   "sosyal": [
    {
@@ -5195,7 +5220,8 @@
   "overture_id": "0df8de5d-387e-43e2-a87d-3bc65193a2d2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.wse.com.tr/icons/icon-48x48.png?v=7a02387a2533c535d9055d349fc4e987"
  },
  {
   "ad": "Wimbledon Gaziantep ",
@@ -5209,9 +5235,14 @@
   "il": null,
   "ilce": "Şehitkamil",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 5 897",
   "web": "https://www.wimbledonacademy.com.tr/gaziantep",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/wimbledonlaturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5224,7 +5255,8 @@
   "overture_id": "e557f9ef-4470-4d12-981a-dfb5a7859731",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.wimbledonacademy.com.tr/site/images/apple-touch-icon-57x57-precomposed.png?v=2.16"
  },
  {
   "ad": "Yasemin Sürücü Kursu",

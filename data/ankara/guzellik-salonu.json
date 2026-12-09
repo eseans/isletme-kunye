@@ -5436,8 +5436,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.egeundora.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/egeundora"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:00-23:00; Tu 08:00-23:00; We 08:00-23:00; Th 08:00-23:00; Fr 08:00-23:00; Sa 08:00-23:00; Su 08:00-23:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.92704391479492,
@@ -5449,7 +5454,8 @@
   "overture_id": "764debbe-cb39-4c1f-bfa8-2d339e0aafcd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.wixstatic.com/media/52b51f_078b4880eaf54ac9995fa1293019d4b2~mv2.png/v1/fill/w_113,h_108,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/52b51f_078b4880eaf54ac9995fa1293019d4b2~mv2.png"
  },
  {
   "ad": "Ankara Estetik",
@@ -37403,8 +37409,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.egeundora.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/egeundora"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:00-23:00; Tu 08:00-23:00; We 08:00-23:00; Th 08:00-23:00; Fr 08:00-23:00; Sa 08:00-23:00; Su 08:00-23:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.926983,
@@ -37415,7 +37426,8 @@
   "fsq_id": "68fd34cbaaf11e01b1647a3f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://static.wixstatic.com/media/52b51f_078b4880eaf54ac9995fa1293019d4b2~mv2.png/v1/fill/w_113,h_108,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/52b51f_078b4880eaf54ac9995fa1293019d4b2~mv2.png"
  },
  {
   "ad": "Egzozcu Halis",
@@ -72967,7 +72979,12 @@
   "mahalle": "Ehlibeyt Mahallesi",
   "telefon": null,
   "web": "https://kibelebeautystudio.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kibelebeautystudio"
+   }
+  ],
   "calisma_saatleri": "Ptesi-Pz 08:30-20:30",
   "randevu": null,
   "engelli_erisimi": null,
@@ -77465,7 +77482,12 @@
   "mahalle": null,
   "telefon": "(0312) 417 19 08",
   "web": "http://www.kumsalguzellik.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kumsalguzellik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -77478,7 +77500,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "1dae4d7a-edb0-401d-8ba2-9c669d0ed1a5"
+  "overture_id": "1dae4d7a-edb0-401d-8ba2-9c669d0ed1a5",
+  "logo": "http://www.kumsalguzellik.com/LogoSon_Kumsal.png"
  },
  {
   "ad": "Kumsal Saç Tasarım&Güzellik Salonu",
@@ -82513,7 +82536,12 @@
   "mahalle": null,
   "telefon": "(0312) 219 98 13",
   "web": "http://www.maccosmetics.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/maccosmeticsturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -82527,7 +82555,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "38f31e45-dc8b-4b08-af80-efd544f8397d",
-  "alt": "tirnak"
+  "alt": "tirnak",
+  "logo": "https://www.maccosmetics.com.tr/mac-logo.svg"
  },
  {
   "ad": "MAC Cosmetics",
@@ -82999,7 +83028,8 @@
   "fsq_id": "5688004f498edeff7b209122",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.madamejolly.com.tr/resimler/siteayarlari/781a7233fb7dc0d525bc299dec7d5c882.png"
  },
  {
   "ad": "Madame Jolly Peruk",
@@ -83031,7 +83061,8 @@
   "fsq_id": "65904529b7d6c910108a354e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.madamejolly.com.tr/resimler/siteayarlari/781a7233fb7dc0d525bc299dec7d5c882.png"
  },
  {
   "ad": "Madame Jolly Saç Kaynak",
@@ -83063,7 +83094,8 @@
   "fsq_id": "5a634c492d2fd96f6d5b58b8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.madamejolly.com/resimler/siteayarlari/781a7233fb7dc0d525bc299dec7d5c882.png"
  },
  {
   "ad": "Madame Jolly Saç Kaynak Merkezi",
@@ -83090,7 +83122,8 @@
   "fsq_id": "5bb7351193bd630039d20835",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.madamejolly.com.tr/resimler/siteayarlari/781a7233fb7dc0d525bc299dec7d5c882.png"
  },
  {
   "ad": "Madame Minie",
@@ -83151,7 +83184,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "a4fc4919-46a5-4ccc-9c68-064e8a0aa242",
-  "alt": "tirnak"
+  "alt": "tirnak",
+  "logo": "http://www.madamejolly.com.tr/resimler/siteayarlari/781a7233fb7dc0d525bc299dec7d5c882.png"
  },
  {
   "ad": "Madelon Güzellik ve Estetik Merkezi",
@@ -85211,7 +85245,12 @@
   "mahalle": null,
   "telefon": "(0312) 433 91 20",
   "web": "http://www.maviguzellik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/maviguzellik_ank"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -92236,7 +92275,12 @@
   "mahalle": null,
   "telefon": "(0312) 419 29 09",
   "web": "http://www.monalisasaglikliguzellik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/monalisasaglikliguzellikluxury"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -103977,7 +104021,12 @@
   "mahalle": null,
   "telefon": "(0312) 433 39 73",
   "web": "http://www.suguzellik.blogspot.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/oyasuguzellik_kalicimakyaj"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -104801,7 +104850,12 @@
   "mahalle": null,
   "telefon": "(0312) 428 75 53",
   "web": "http://www.ozdemirlazermedikal.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ozdemirlazermedikallsatis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -104813,7 +104867,8 @@
   "fsq_id": "5426beeb498e786c480ca278",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.ozdemirlazermedikal.com/wp-content/uploads/2022/10/Ozdemir_Lazer_Medikal-1.svg"
  },
  {
   "ad": "Özdemir Estetik Güzellik Merkezi",
@@ -104856,7 +104911,12 @@
   "mahalle": null,
   "telefon": "(0312) 428 75 53",
   "web": "http://www.ozdemirlazermedikal.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ozdemirlazermedikallsatis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -104869,7 +104929,8 @@
   "overture_id": "c618d54e-7a1e-4e7d-8808-d1bb9d44be97",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.ozdemirlazermedikal.com/wp-content/uploads/2022/10/Ozdemir_Lazer_Medikal-1.svg"
  },
  {
   "ad": "Özdemir Lazer",
@@ -105599,7 +105660,12 @@
   "mahalle": null,
   "telefon": "(0312) 417 85 85",
   "web": "http://www.ozkayaguzellik.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ozkayaguzellikrehberiankara"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

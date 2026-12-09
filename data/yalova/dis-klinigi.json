@@ -411,7 +411,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -424,7 +429,8 @@
   "overture_id": "63edd65b-2aff-4fce-8a68-cd619f525f3c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyaz Işık Diş Polikliniği Yalova",

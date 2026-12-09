@@ -1898,7 +1898,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/dilara-alim/dis-hekimi/samsun",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1911,7 +1916,8 @@
   "overture_id": "e366a172-1562-43d0-8925-520633e5b3f1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Diş Hekimi Dilek Uçar Çiftçi",

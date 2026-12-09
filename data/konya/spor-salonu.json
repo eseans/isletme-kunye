@@ -5530,7 +5530,12 @@
   "mahalle": null,
   "telefon": "(0332) 210 00 11",
   "web": "http://www.score.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/memetbozkus"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5543,7 +5548,8 @@
   "overture_id": "a160d6be-1a40-41f6-afe4-612c07dbd48c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.trdot.com/favicon.png"
  },
  {
   "ad": "KONYA DRAG Sporlari kulübü",

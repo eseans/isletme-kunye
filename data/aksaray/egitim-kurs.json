@@ -368,8 +368,13 @@
   "mahalle": null,
   "telefon": "(0382) 333 33 68",
   "web": "https://www.americanlife.com.tr/aksaray/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanlifecomtr"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.36476516723633,
@@ -381,7 +386,8 @@
   "overture_id": "d6877e21-4302-412b-8baa-b5709d1f929b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
   "ad": "American Yabancı Dil Kursu",
@@ -989,7 +995,7 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 0 165",
   "web": "https://www.englishtime.com/aksaray",
   "sosyal": [
    {
@@ -1010,7 +1016,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "fe9b95eb-4371-4d33-a07d-8cc3763a65f1",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.englishtime.com/svg/logorenkli.svg"
  },
  {
   "ad": "Fadiyez Müzik Evi",
@@ -1645,7 +1652,12 @@
   "mahalle": null,
   "telefon": "(0382) 213 71 86",
   "web": "http://www.zumrutsurucukursu.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/zumrutsurucukursu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

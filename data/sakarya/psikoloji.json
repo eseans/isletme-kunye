@@ -849,7 +849,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/hakan-durmaz-3/psikolojik-danisma-ve-rehberlik/sakarya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -862,7 +867,8 @@
   "overture_id": "9d8c0be3-7fa0-4748-a3a5-53e4e46195d7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Psk. Uğur Can Yeşildağ",

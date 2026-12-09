@@ -5557,7 +5557,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://beyazisik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/beyazisikdis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5570,7 +5575,8 @@
   "overture_id": "ecdff917-f069-4723-a76d-2d5d4fb5fa65",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
   "ad": "Beyazsaray Adsm",

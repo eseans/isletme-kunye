@@ -1006,7 +1006,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/busra-akdeniz/psikoloji-aile-danismani/kocaeli",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1019,7 +1024,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "68bedb1d-0a07-479d-bc8f-184548579287"
+  "overture_id": "68bedb1d-0a07-479d-bc8f-184548579287",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uzman Psikolojik Danışman Ayperi Otru Kılıç",

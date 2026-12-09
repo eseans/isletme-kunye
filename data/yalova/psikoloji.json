@@ -796,7 +796,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/oykum-ilayda-bal/psikoloji/yalova?utm_campaign=258818&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -809,7 +814,8 @@
   "overture_id": "e7ffd803-8867-4816-97b7-290a4fe6fe5c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Uzman Klinik Psikolog Mısra Adıyaman",

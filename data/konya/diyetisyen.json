@@ -905,7 +905,12 @@
   "mahalle": null,
   "telefon": "(0850) 333 83 44",
   "web": "https://www.doktortakvimi.com/ertan-akpolat/diyetisyen/konya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -918,7 +923,8 @@
   "overture_id": "c5c8ca58-ff24-4c34-993a-739a1a285bfb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Dyt. Zişan Taşdemir",

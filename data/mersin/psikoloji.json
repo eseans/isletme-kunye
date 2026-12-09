@@ -540,7 +540,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/gorkem-yilmaz-5/psikoloji/mersin?utm_source=google&utm_medium=gmb&utm_campaign=266764&utm_content=post_book_now",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -553,7 +558,8 @@
   "overture_id": "501494b1-e1f5-4457-886c-a28b9897c9b0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "KlİNİK PsİKolog ÖYkÜ AribaŞ",

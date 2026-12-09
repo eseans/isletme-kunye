@@ -29744,8 +29744,13 @@
   "mahalle": null,
   "telefon": "(0212) 923 02 03",
   "web": "https://meydanparkveteriner.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/meydanparkvet"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-00:00; Tu 09:00-00:00; We 09:00-00:00; Th 09:00-00:00; Fr 09:00-00:00; Sa 09:00-00:00; Su 09:00-00:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.008863,
@@ -29756,7 +29761,8 @@
   "fsq_id": "5b81eb2a018cbb0039970b50",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://static.wixstatic.com/media/6dd4b3_d047cf514cdd430394d9b0d319e4cb6a%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/6dd4b3_d047cf514cdd430394d9b0d319e4cb6a%7Emv2.png"
  },
  {
   "ad": "Mezbahalar Müdürlüğü",
@@ -49277,7 +49283,7 @@
     "deger": "https://instagram.com/vet216vet"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.946899,
@@ -49288,7 +49294,8 @@
   "fsq_id": "5d8a27d2664d98000806e071",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://vet216kosuyolu.com/wp-content/uploads/2022/10/VET216-VETERINER-POLIKLINIGI.png"
  },
  {
   "ad": "Vet24 Veteriner Muayenehanesi",

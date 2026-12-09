@@ -2875,7 +2875,12 @@
   "mahalle": null,
   "telefon": "(0850) 811 76 10",
   "web": "https://www.doktortakvimi.com/deniz-demirci-3/dis-hekimi/denizli",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2888,7 +2893,8 @@
   "overture_id": "e8e366e0-f7c0-4e76-b9f9-79e27d5f6a61",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Diş Hekimi Deren Genceli",

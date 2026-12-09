@@ -8561,7 +8561,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/sena-sener/diyetisyen/hatay?utm_campaign=255925&utm_medium=link&utm_source=widget&utm_term=instagram-profile-link",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -8574,7 +8579,8 @@
   "overture_id": "9bac9894-28ea-4600-bcd3-f4344ca903f5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Sahil tennis kort",

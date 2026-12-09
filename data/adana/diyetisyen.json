@@ -302,7 +302,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktortakvimi.com/ceylan-ekici/diyetisyen/adana?fbclid=PAb21jcANwIt9leHRuA2FlbQIxMQABp9pIsm-DMw3cM6hcEoWwIlTgQRHyI4yViLH2PwmXNfNOuijhSNUzt1caaXwx_aem_gaauK8JEy2UgHgudrT7LpQ",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -315,7 +320,8 @@
   "overture_id": "f1031d69-6603-4138-9feb-4487fdd872df",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Diyetisyen Dilan Canpolat",
