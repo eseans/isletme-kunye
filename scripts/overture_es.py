@@ -102,6 +102,12 @@ say['cift_atildi'] = cift
 # Sahibinin istegiyle kaldirilanlar (kaldirilan.json) hic yazilmaz.
 KALDIR = set(json.load(open('kaldirilan.json', encoding='utf-8'))) if os.path.exists('kaldirilan.json') else set()
 for key in kume: kume[key] = [k for k in kume[key] if k[7] not in KALDIR]
+# Sahibinin istegiyle duzeltilen alanlar (duzeltilen.json: id -> {indeks: deger}).
+DUZELT = json.load(open('duzeltilen.json', encoding='utf-8')) if os.path.exists('duzeltilen.json') else {}
+for ks in kume.values():
+  for k in ks:
+    for i, v in DUZELT.get(k[7], {}).items():
+      if i.isdigit(): k[int(i)] = v
 ozet = []
 os.makedirs('site/es', exist_ok=True)
 for (prov, sek), ks in kume.items():
