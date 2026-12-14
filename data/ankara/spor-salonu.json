@@ -325,7 +325,7 @@
   "osm_url": "https://www.openstreetmap.org/way/738235205",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "18boutiquepilates",
@@ -383,7 +383,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1202535771",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "19 Fit",
@@ -1126,7 +1126,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12998743301",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "A Plus Pilates Salonu",
@@ -2337,7 +2337,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12361987093",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Akademi Spor Merkezi",
@@ -2701,7 +2701,7 @@
   "osm_url": "https://www.openstreetmap.org/way/493527800",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Akyurt Spor Salonu",
@@ -3064,7 +3064,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4886017454",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "ALLINPERSONALCOACHING",
@@ -3332,7 +3332,10 @@
   "ad": "Altındağ Belediyesi Yüzme Havuzu ve Sosyal Tesisleri",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
-  "adres": "83. Sk. No:36, Altındağ",
+  "hizmet_ipuclari": [
+   "swimming"
+  ],
+  "adres": null,
   "il": "Ankara",
   "ilce": "Altındağ",
   "mahalle": null,
@@ -3340,6 +3343,8 @@
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
   "lat": 39.9680174,
   "lng": 32.8993069,
   "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9680174%2C32.8993069",
@@ -3347,9 +3352,7 @@
   "osm_url": "https://www.openstreetmap.org/way/414806840",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-26",
-  "overture_id": "d5fbe879-bbd8-4c42-b748-10f4328e91ff",
-  "alt": "fitness"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Altındağ Hanımlar Lokali",
@@ -3470,6 +3473,9 @@
   "ad": "Altınpark Go Kart",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
+  "hizmet_ipuclari": [
+   "karting"
+  ],
   "adres": null,
   "il": "Ankara",
   "ilce": "Altındağ",
@@ -3478,6 +3484,8 @@
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
   "lat": 39.9651042,
   "lng": 32.8764757,
   "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9651042%2C32.8764757",
@@ -3485,7 +3493,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1507718855",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-03"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Altınpark paten oyun salonu",
@@ -4073,7 +4081,7 @@
   "osm_url": "https://www.openstreetmap.org/way/405162002",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Anil Spor Center",
@@ -4404,7 +4412,7 @@
   "osm_url": "https://www.openstreetmap.org/way/316524227",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ankara Alperen Ocakları",
@@ -5082,7 +5090,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1186286514",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ankara Gençlik Spor Kulübü",
@@ -5739,6 +5747,10 @@
   "ad": "Ankara Spor Salonu",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
+  "hizmet_ipuclari": [
+   "basketball",
+   "volleyball"
+  ],
   "adres": null,
   "il": "Ankara",
   "ilce": "Altındağ",
@@ -5747,6 +5759,8 @@
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
   "lat": 39.937922,
   "lng": 32.8439119,
   "maps_url": "https://www.google.com/maps/search/?api=1&query=39.937922%2C32.8439119",
@@ -5754,7 +5768,7 @@
   "osm_url": "https://www.openstreetmap.org/way/419275960",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-03"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ankara taekwondo kıckboks spor kulübü",
@@ -6143,7 +6157,7 @@
   "osm_url": "https://www.openstreetmap.org/way/422677082",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ankara Üniversitesi Olimpik Yüzme Havuzu",
@@ -6167,7 +6181,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12395793901",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ankara Üniversitesi Spor Eğitim Merkezi",
@@ -6307,7 +6321,7 @@
   "osm_url": "https://www.openstreetmap.org/way/381441164",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ankara Voleybol Kulübü",
@@ -6473,7 +6487,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1162986062",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ankaragücü Spor Kulübü Tandoğan Tesisleri",
@@ -6526,7 +6540,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1162986061",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "AnkaraLux Spor Academy",
@@ -7152,7 +7166,7 @@
   "osm_url": "https://www.openstreetmap.org/way/316524226",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Arife Geçer Pilates Studio Batıkent",
@@ -7797,7 +7811,7 @@
   "osm_url": "https://www.openstreetmap.org/way/419462192",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "ASKI Sport Hall",
@@ -7852,7 +7866,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1019659298",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Aski Spor Salonu",
@@ -8291,7 +8305,7 @@
   "osm_url": "https://www.openstreetmap.org/way/623352993",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Atabey Spor TesİSlerİ",
@@ -9129,7 +9143,7 @@
   "osm_url": "https://www.openstreetmap.org/way/422639648",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Atik Spor Merkezi",
@@ -10061,7 +10075,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14405936086",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ayaş Açık Yüzme Havuzu",
@@ -11887,7 +11901,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13477955001",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Baglıca Spor Merkezi",
@@ -11940,7 +11954,7 @@
   "osm_url": "https://www.openstreetmap.org/way/617184209",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Bağlıca Başkent Akademi Cimnastik",
@@ -12473,7 +12487,7 @@
   "osm_url": "https://www.openstreetmap.org/relation/9042020",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Barış Özel Spor Kulübü",
@@ -12526,7 +12540,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13990316801",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Baron Cafe Bilardo",
@@ -12552,7 +12566,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14430069481",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "barstarzz",
@@ -12632,7 +12646,7 @@
   "osm_url": "https://www.openstreetmap.org/node/2293040732",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Base Life Tenis Kortlari",
@@ -12766,7 +12780,7 @@
   "osm_url": "https://www.openstreetmap.org/way/419623971",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Başarı Spor Akademisi",
@@ -12989,7 +13003,7 @@
   "osm_url": "https://www.openstreetmap.org/way/174818500",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Başkent Cafe Bilardo",
@@ -13015,7 +13029,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14430069457",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Başkent Çınar Spor Kulübü",
@@ -13133,7 +13147,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14197079530",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Başkent Spor Eğitim Merkezi",
@@ -13157,7 +13171,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14359346103",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Başkent SPOR Eğitim Merkezi",
@@ -13210,7 +13224,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14273721118",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Başkent Spor Kulübü / Derneği",
@@ -13400,7 +13414,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1568787829",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Batı Fit Slimming Studio",
@@ -13720,6 +13734,9 @@
   "ad": "Battalgazi Yüzme Havuzu",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
+  "hizmet_ipuclari": [
+   "swimming"
+  ],
   "adres": null,
   "il": "Ankara",
   "ilce": "Altındağ",
@@ -13728,6 +13745,8 @@
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
   "lat": 39.9651201,
   "lng": 32.926183,
   "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9651201%2C32.926183",
@@ -13735,7 +13754,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12086661068",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-03"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Batuğ Sözen's Pilates & P.T. Studio",
@@ -16389,7 +16408,7 @@
   "osm_url": "https://www.openstreetmap.org/node/5090963321",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "BOB GYM Çukurambar",
@@ -16415,7 +16434,7 @@
   "osm_url": "https://www.openstreetmap.org/node/9415864874",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "BOB GYM Oran",
@@ -16439,7 +16458,7 @@
   "osm_url": "https://www.openstreetmap.org/node/9415895376",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "BOB GYM XL Çayyolu",
@@ -16496,7 +16515,7 @@
   "osm_url": "https://www.openstreetmap.org/node/9415881075",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Bob XL Gym",
@@ -17490,7 +17509,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14356381936",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Bull Fitness",
@@ -17713,7 +17732,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4959827721",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Büşra Alkış Reformer Pilates Stüdyosu",
@@ -17857,7 +17876,7 @@
   "osm_url": "https://www.openstreetmap.org/way/28115990",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Büyükşehir Belediyesi Sincan Aile Yaşam Merkezi",
@@ -18030,7 +18049,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14359210670",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Cafe Pilates",
@@ -18195,7 +18214,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13988695501",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Canberk Blokları Basketbol Sahası",
@@ -18751,7 +18770,7 @@
   "osm_url": "https://www.openstreetmap.org/way/525709643",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Centilmen 2 Spor Kulübü",
@@ -19250,7 +19269,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12651728630",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Club One Sport & Health",
@@ -19416,7 +19435,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13634478524",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Coolpilatesstudio",
@@ -19476,7 +19495,7 @@
   "osm_url": "https://www.openstreetmap.org/node/9443027241",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Coopers Pilates",
@@ -20668,7 +20687,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1124514408",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Çayyolu Atlı Spor Binicilik",
@@ -21616,7 +21635,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12051506354",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Delos",
@@ -21974,7 +21993,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14366487923",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Deniz Pilates Etlik - Hamesa Cadde",
@@ -22283,7 +22302,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13938507303",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "DGM Pilates",
@@ -23347,7 +23366,7 @@
   "osm_url": "https://www.openstreetmap.org/way/422958984",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Doğu Yoga",
@@ -23483,7 +23502,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13787383433",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Dolphin Saglikli Yasam Kulub",
@@ -23822,7 +23841,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14430069421",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Drifter Bjj",
@@ -24854,7 +24873,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12358888901",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "EKC fitness center",
@@ -24992,7 +25011,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14222230546",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Elif İlhan Pilates Studio",
@@ -25155,7 +25174,7 @@
   "osm_url": "https://www.openstreetmap.org/node/10778085827",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Elvankent Banka Blokları -k6 Adası",
@@ -25550,7 +25569,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14172687401",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Endora Eryaman Spor Salonu",
@@ -25804,7 +25823,7 @@
   "osm_url": "https://www.openstreetmap.org/way/682346923",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Erdem Spor Merkezi",
@@ -26167,7 +26186,7 @@
   "osm_url": "https://www.openstreetmap.org/way/198196966",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Eryaman Fetih Spor Akademisi",
@@ -28231,7 +28250,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13626789071",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Fetih Spor Akademisi",
@@ -29057,7 +29076,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4886017456",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Fit Life Gym",
@@ -29672,7 +29691,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1120945880",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Fitnesesss",
@@ -29860,7 +29879,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13918216830",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Fitness Life",
@@ -29942,7 +29961,7 @@
   "osm_url": "https://www.openstreetmap.org/way/230929584",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Fitness Salonu",
@@ -29966,7 +29985,7 @@
   "osm_url": "https://www.openstreetmap.org/way/506287878",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Fitness Salonu",
@@ -30222,7 +30241,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14348977401",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Fitown Training",
@@ -31447,7 +31466,7 @@
   "osm_url": "https://www.openstreetmap.org/way/904803680",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Formfit Pilates",
@@ -31639,7 +31658,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12957856389",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Free Gym Goksu Prestij",
@@ -32228,7 +32247,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1557688220",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Gazi İhtisas Spor Kulübü",
@@ -32918,7 +32937,7 @@
   "osm_url": "https://www.openstreetmap.org/way/862954395",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "GENÇLİK VE SPOR BAKANLIĞI YENİMAHALLE SPORCU KOMPLEKSİ",
@@ -33984,7 +34003,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13023064860",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Goril GYM",
@@ -34205,7 +34224,7 @@
   "osm_url": "https://www.openstreetmap.org/way/476140189",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Göktürk Aile Yaşam Merkezi",
@@ -34963,7 +34982,7 @@
   "osm_url": "https://www.openstreetmap.org/node/1864649461",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Gultepe Yuzme Havuzu",
@@ -35628,7 +35647,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13758263911",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Gym Fury",
@@ -36866,7 +36885,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4228157765",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Hacı Sabancı Aktif Spor Salonu",
@@ -37534,7 +37553,7 @@
   "osm_url": "https://www.openstreetmap.org/way/686302299",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Hazer Spor",
@@ -38676,7 +38695,7 @@
   "osm_url": "https://www.openstreetmap.org/way/439656407",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "IPF Pilates Studio Batıkent",
@@ -39402,7 +39421,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1001758615",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "İncek Loft Gym",
@@ -40504,7 +40523,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13997374001",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Just-Training",
@@ -40555,7 +40574,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13009849768",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "K Centrum Spor Salonu",
@@ -40780,7 +40799,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1116687905",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Kahramankazan İlçe Stadı",
@@ -40804,7 +40823,7 @@
   "osm_url": "https://www.openstreetmap.org/relation/13190595",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "KAHUNA DANIŞMANLIK",
@@ -41077,7 +41096,7 @@
   "osm_url": "https://www.openstreetmap.org/way/231206018",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Kapital Tenis Kulübü",
@@ -41989,8 +42008,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14324991502",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07",
-  "logo": "https://www.katsuankara.com/wp-content/uploads/2026/10/katsu-site-ikonu-512.png"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Katsu Ankara Aikido ve Yoga",
@@ -42051,7 +42069,7 @@
   "osm_url": "https://www.openstreetmap.org/relation/15262204",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Kavic Spor",
@@ -42620,7 +42638,7 @@
   "osm_url": "https://www.openstreetmap.org/way/430296541",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "KEÇİÖREN TENİS KOMPLEKSİ",
@@ -42978,7 +42996,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13772872519",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Kıyıkışla Köyü Yardımlaşma Dayanışma ve Kültür Derneği",
@@ -44200,7 +44218,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14196835388",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Kutluyogam",
@@ -45503,7 +45521,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13683020420",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Line Pilates Studio",
@@ -45722,7 +45740,7 @@
   "osm_url": "https://www.openstreetmap.org/way/229013172",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Loop Pilates Equipments",
@@ -46439,7 +46457,7 @@
   "osm_url": "https://www.openstreetmap.org/node/5213720545",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MACFit",
@@ -46463,7 +46481,7 @@
   "osm_url": "https://www.openstreetmap.org/node/10220325081",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MACFit",
@@ -46487,7 +46505,7 @@
   "osm_url": "https://www.openstreetmap.org/node/11104883606",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MACFit",
@@ -46514,7 +46532,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12075008075",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MACFit",
@@ -46538,7 +46556,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12318364722",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MACFit",
@@ -46562,7 +46580,7 @@
   "osm_url": "https://www.openstreetmap.org/way/220177215",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MACFit",
@@ -46993,7 +47011,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13059147417",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Mafight Kıckboks",
@@ -47510,7 +47528,7 @@
   "osm_url": "https://www.openstreetmap.org/way/836910611",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Mamak Belediyesi Spor Salonu",
@@ -47534,7 +47552,7 @@
   "osm_url": "https://www.openstreetmap.org/way/422644609",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Mamak Shm",
@@ -47645,7 +47663,7 @@
   "osm_url": "https://www.openstreetmap.org/way/429870603",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Mamba",
@@ -47669,7 +47687,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12358882901",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Mamba Gym",
@@ -47857,7 +47875,7 @@
   "osm_url": "https://www.openstreetmap.org/node/824367628",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Masatenisikortu",
@@ -47935,7 +47953,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14430069484",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MASSFit Cebeci",
@@ -48733,7 +48751,7 @@
   "osm_url": "https://www.openstreetmap.org/way/404107248",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Medifit",
@@ -49111,7 +49129,7 @@
   "osm_url": "https://www.openstreetmap.org/way/194726815",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Merkezkent Tennis Court",
@@ -49421,7 +49439,7 @@
   "osm_url": "https://www.openstreetmap.org/way/385166922",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Mevlana Spor Kompleksi",
@@ -50396,7 +50414,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13990139201",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Montes Pilates",
@@ -50884,7 +50902,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12994406745",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MoveOn Ankara Gop",
@@ -50931,7 +50949,7 @@
   "telefon": null,
   "web": null,
   "sosyal": [],
-  "calisma_saatleri": "Mo-Fr 07:00-22:00, Sa-So 09:00-21:00",
+  "calisma_saatleri": "Mo-Fr 07:00-22:00, Sa-Su 09:00-21:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.8954313,
@@ -50941,7 +50959,7 @@
   "osm_url": "https://www.openstreetmap.org/node/594544592",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "MoveOn Fitness Club",
@@ -50998,7 +51016,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4660747268",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Mr. Gym",
@@ -52149,7 +52167,7 @@
   "osm_url": "https://www.openstreetmap.org/way/553139303",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Nazo Life Club",
@@ -52937,7 +52955,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1573849812",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "No1 Tenis Padel",
@@ -53812,7 +53830,7 @@
   "osm_url": "https://www.openstreetmap.org/way/423686054",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "ODTÜ Teknokent Spor Merkezi",
@@ -54604,7 +54622,7 @@
   "osm_url": "https://www.openstreetmap.org/node/8093317746",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "One Sports Center",
@@ -56660,7 +56678,7 @@
   "osm_url": "https://www.openstreetmap.org/node/10308587625",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Park Spor Salonu",
@@ -56792,7 +56810,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13782790674",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "PARS SPOR Kulübü",
@@ -59907,7 +59925,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13808605641",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Private Gym",
@@ -60043,7 +60061,7 @@
   "osm_url": "https://www.openstreetmap.org/node/10292121242",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Prof. Dr. Ahmet Taner Kışlalı Spor Salonu",
@@ -60067,7 +60085,7 @@
   "osm_url": "https://www.openstreetmap.org/node/9163084907",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Prof. Dr. Mehmet Haberal Yüzme Havuzu Ve Sosyal Tesisi",
@@ -60094,7 +60112,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1212820816",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Prof.Dr.Rüştü Yüce Spor Salonu",
@@ -61252,7 +61270,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13811129012",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Redfit Etimesgut",
@@ -61306,7 +61324,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13980591980",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Reformer Pilates Eryaman",
@@ -62799,7 +62817,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1124300862",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Sakarya Balo Salonu",
@@ -63105,7 +63123,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13727058248",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Santra Roxx Sports",
@@ -63214,7 +63232,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1304769140",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Saraykoy",
@@ -63802,14 +63820,19 @@
   "ad": "Selim Sırrı Tarcan Spor Salonu",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
-  "adres": "Talatpaşa Blv No:36, Çankaya",
+  "hizmet_ipuclari": [
+   "basketball"
+  ],
+  "adres": null,
   "il": "Ankara",
   "ilce": "Altındağ",
   "mahalle": null,
-  "telefon": "(0312) 312 48 10",
-  "web": "http://en.wikipedia.org/wiki/Selim_S1rr1_Tarcan_Sport_Hall",
+  "telefon": null,
+  "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
   "lat": 39.9346705,
   "lng": 32.8489244,
   "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9346705%2C32.8489244",
@@ -63817,9 +63840,7 @@
   "osm_url": "https://www.openstreetmap.org/way/28470451",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-26",
-  "overture_id": "c4269f33-b6b7-4c5d-ba9d-d19abfd2c0a9",
-  "alt": "fitness"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Selim Sırrı Tarcan Spor Salonu",
@@ -64871,7 +64892,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14121372327",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Sincan Spor Salonu",
@@ -65291,7 +65312,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14092080607",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Smart Spor Salonu",
@@ -66236,7 +66257,7 @@
   "osm_url": "https://www.openstreetmap.org/node/11795527519",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Spor Fit",
@@ -66395,7 +66416,7 @@
   "osm_url": "https://www.openstreetmap.org/relation/6296522",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Spor Merkezi",
@@ -66500,7 +66521,7 @@
   "osm_url": "https://www.openstreetmap.org/way/422805236",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Spor Salonu",
@@ -66854,7 +66875,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13727018700",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Sporfit",
@@ -66907,7 +66928,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14359210681",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Sporfit 3 Spor Merkezi",
@@ -67638,7 +67659,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4398906393",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Sportif Yaşam Kulübü",
@@ -67997,7 +68018,7 @@
   "osm_url": "https://www.openstreetmap.org/way/422952789",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Sports International Çankaya Vadi",
@@ -68279,7 +68300,7 @@
   "osm_url": "https://www.openstreetmap.org/node/10286231794",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "SportsA Academy Basketball",
@@ -70301,7 +70322,7 @@
   "osm_url": "https://www.openstreetmap.org/way/444597112",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Şehit Hakan Kabil Ortaokulu Spor Salonu",
@@ -70329,6 +70350,30 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Şehit Kubilay Spor Salonu",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Keçiören",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.0030862,
+  "lng": 32.7984603,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.0030862%2C32.7984603",
+  "yandex_url": "https://yandex.com/maps/?text=%C5%9Eehit%20Kubilay%20Spor%20Salonu%20Ankara&ll=32.7984603%2C40.0030862&z=17",
+  "osm_url": "https://www.openstreetmap.org/way/1592993164",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-12-14",
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Şehit Osman Avcı Mahallesi Tenis Kortları",
@@ -70547,7 +70592,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13918216869",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "TA Wingtsun Spor Akademisi",
@@ -70799,7 +70844,7 @@
   "osm_url": "https://www.openstreetmap.org/way/881259303",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Tara GYM",
@@ -72193,7 +72238,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12751868611",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "TEV Eğitim Danışmanlık",
@@ -73721,7 +73766,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14046099755",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "TSK Spor Okulu Spor Salonu",
@@ -74427,7 +74472,7 @@
   "osm_url": "https://www.openstreetmap.org/way/398730473",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Turgut Özakman Yüzme Havuzu ve Spor Tesisi",
@@ -75266,7 +75311,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1389835460",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Türkiye Tae-Bo Fit Federasyonu",
@@ -75350,7 +75395,7 @@
   "osm_url": "https://www.openstreetmap.org/way/436347124",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Türkiye Vücut Geliştirme Fitness Ve Bilek Güreşi Federasyonu",
@@ -76352,10 +76397,10 @@
    "volleyball",
    "soccer"
   ],
-  "adres": "Malazgirt 1071 Caddesi Şehit Osman Avcı Mh.",
-  "il": "Etimesgut/Ankara",
+  "adres": "Malazgirt 1071 Caddesi Şehit Osman Avcı",
+  "il": "Ankara",
   "ilce": "Etimesgut",
-  "mahalle": "Şehit Osman Avcı Mh.",
+  "mahalle": "Şehit Osman Avcı",
   "telefon": null,
   "web": null,
   "sosyal": [],
@@ -76369,7 +76414,7 @@
   "osm_url": "https://www.openstreetmap.org/way/739541941",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ülkü Spor Tesisleri Tenis Courts",
@@ -76420,7 +76465,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1573840987",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Ümitköy spor okulu",
@@ -76720,7 +76765,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1124678725",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Vamos! Sports Complex",
@@ -76744,7 +76789,7 @@
   "osm_url": "https://www.openstreetmap.org/way/471117642",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Vatansever Sen Eğitim Zonguldak İl Başkanlığı",
@@ -76994,7 +77039,7 @@
   "osm_url": "https://www.openstreetmap.org/node/10286155811",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "VenusSirius",
@@ -77298,7 +77343,7 @@
   "osm_url": "https://www.openstreetmap.org/way/497971748",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Vision Fit Body",
@@ -77322,7 +77367,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13543462160",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Visnelik Tenis Akademisi",
@@ -78183,7 +78228,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4751779749",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Winner Club",
@@ -79189,6 +79234,7 @@
   "ad": "X Fitness",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
+  "hizmet_ipuclari": [],
   "adres": null,
   "il": "Ankara",
   "ilce": "Altındağ",
@@ -79197,6 +79243,8 @@
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
   "lat": 39.9703189,
   "lng": 32.8961877,
   "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9703189%2C32.8961877",
@@ -79204,7 +79252,7 @@
   "osm_url": "https://www.openstreetmap.org/node/11592590111",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-03"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "X FİTNESS",
@@ -79431,7 +79479,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13811129084",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "XFİT",
@@ -79545,7 +79593,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13015277601",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "XFİT Gölbaşı",
@@ -79684,7 +79732,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12365117622",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "XFİT Spor salonu",
@@ -80189,7 +80237,7 @@
   "osm_url": "https://www.openstreetmap.org/way/1396105558",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Yasamkent Spor Salonu",
@@ -80327,7 +80375,7 @@
   "osm_url": "https://www.openstreetmap.org/relation/20377205",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Yaşamkent Açık Spor Kompleksi",
@@ -81162,7 +81210,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4073318304",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Yılmaz Sportif Gelişim Spor Kulübü",
@@ -81298,7 +81346,7 @@
   "osm_url": "https://www.openstreetmap.org/node/11105528566",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Yoga Academy",
@@ -82496,7 +82544,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4263059090",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Yogoyogo",
@@ -82709,7 +82757,7 @@
   "osm_url": "https://www.openstreetmap.org/way/194709271",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Yuzuncu Yil Sakli Bahce Hali Saha",
@@ -83075,7 +83123,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12777133872",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Zep Pilates",
@@ -83160,7 +83208,7 @@
   "osm_url": "https://www.openstreetmap.org/node/8093317747",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-07"
+  "son_gorulme": "2026-12-14"
  },
  {
   "ad": "Zerdali İzcilik Gençlik ve Spor Kulübü",
