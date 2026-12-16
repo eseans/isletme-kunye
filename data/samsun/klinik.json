@@ -13152,7 +13152,12 @@
   "mahalle": null,
   "telefon": "(0850) 474 26 70",
   "web": "https://www.doktorsitesi.com/doktor-omer-faruk-yolcu/gastroenteroloji/samsun",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13165,7 +13170,8 @@
   "overture_id": "4f8139c6-8714-4068-bc4b-1873bd326b90",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Gato Hospital",

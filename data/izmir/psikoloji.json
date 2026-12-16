@@ -3218,7 +3218,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/uzm-kl-psk-gozde-unluer/psikoloji/izmir#tab=degerlendirmeler",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3231,7 +3236,8 @@
   "overture_id": "5f319509-2b0f-413a-b4cb-91c80e847303",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Koena",

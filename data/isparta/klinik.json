@@ -4269,7 +4269,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/gul-narin-keskin/dis-hekimi/isparta",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -4282,7 +4287,8 @@
   "overture_id": "86dc644b-74c1-46f5-8915-9c0e34b156bc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Diş Hekimi Gültekin Köklü 'nün muayanehanesi",

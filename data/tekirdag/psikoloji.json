@@ -157,7 +157,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/psk-bihter-mihrace-aygoren/psikoloji/tekirdag",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -170,7 +175,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "d9a4d1b6-1413-496c-a021-79ae7c38ab9d"
+  "overture_id": "d9a4d1b6-1413-496c-a021-79ae7c38ab9d",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Anka Psikolojik Destek Merkezi",

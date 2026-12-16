@@ -11235,7 +11235,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/serhan-muhammet-oz/diyetisyen/zonguldak",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11248,7 +11253,8 @@
   "overture_id": "d79357f9-09a3-4613-a719-1246aa91ed31",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Süleymanbeyler ASM",

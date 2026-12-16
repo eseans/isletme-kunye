@@ -1492,7 +1492,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/dt-cansunay-karaman/dis-hekimi/manisa",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1505,7 +1510,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "6c5d2005-c940-4f3f-9630-2dc2573faedd"
+  "overture_id": "6c5d2005-c940-4f3f-9630-2dc2573faedd",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Diş Hekimi Cem Akçalı",

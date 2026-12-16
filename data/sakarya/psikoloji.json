@@ -158,7 +158,12 @@
   "mahalle": null,
   "telefon": "(0850) 474 79 53",
   "web": "https://www.doktorsitesi.com/klinik-psikolog-elif-ozgur-onal/psikoloji-klinik-psikolog/sakarya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -171,7 +176,8 @@
   "overture_id": "db528924-89f4-4ade-9ffc-223301c49a0e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Eylul Psikolojik Danismanlik ve Egitim Merkezi",

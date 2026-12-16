@@ -526,7 +526,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/uzm-kl-psk-aylin-sanver-aydin/psikoloji/kocael",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -539,7 +544,8 @@
   "overture_id": "1b801e55-8a80-45d9-876a-70b9e027c638",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "AK İŞİTME CİHAZLARI SATIŞ VE UYGULAMA MERKEZİ",

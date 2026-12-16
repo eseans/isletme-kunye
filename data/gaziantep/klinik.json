@@ -11405,7 +11405,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/doc-dr-mustafa-ufuk-uylas/genel-cerrahi-gastroenteroloji-cerrahisi/gaziantep",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11418,7 +11423,8 @@
   "overture_id": "92f4830b-0a76-4334-b55b-a9e1820413bf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Doç.Dr. Fatih Erdur",

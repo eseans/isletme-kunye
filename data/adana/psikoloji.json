@@ -553,7 +553,12 @@
   "mahalle": null,
   "telefon": "(0850) 811 95 99",
   "web": "https://www.doktorsitesi.com/basak-gizem-yuksel/klinik-psikolog-psikoloji/adana",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -566,7 +571,8 @@
   "overture_id": "5518d69a-5498-4e98-9051-ddc38a693f65",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Klinik Psikolog Dila Naz Balun",

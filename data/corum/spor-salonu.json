@@ -922,7 +922,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/caglar-deveci/fizyoterapi/corum",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -935,7 +940,8 @@
   "overture_id": "6877df8f-09e5-46a9-a6aa-9fdf5ac1d4f6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Gümüşhacıköy Spor Salonu",

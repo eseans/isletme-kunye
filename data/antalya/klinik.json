@@ -30514,8 +30514,13 @@
   "mahalle": null,
   "telefon": "(0242) 342 00 03",
   "web": "http://www.hurayhugul.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/docdrhurayhugul"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-20:00; Tu 09:00-20:00; We 09:00-20:00; Th 09:00-20:00; Fr 09:00-20:00; Sa 09:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.84928158620328,
@@ -30528,7 +30533,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "b6e31db7-2251-4f20-8485-f440cf9358ed",
-  "alt": "muayenehane"
+  "alt": "muayenehane",
+  "logo": "https://www.hurayhugul.com/favicon-512.png"
  },
  {
   "ad": "Dermatoloji",
@@ -35859,13 +35865,18 @@
   "ad": "Dr. A. Aziz Deniz",
   "sektor": "klinik",
   "kategori": "general",
-  "adres": null,
+  "adres": "Maslak Mah. Ahi Evran Cd. A.O.S 55 Sokak No:2 Aksoy Plaza Giriş Kat Kolektif House",
   "il": "Antalya",
   "ilce": "Kepez",
   "mahalle": null,
   "telefon": "+90 850 474 2334",
   "web": "https://www.doktorsitesi.com/dr-a-aziz-deniz/geleneksel-ve-tamamlayici-tip/antalya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "lat": 36.9182015,
   "lng": 30.6753482,
@@ -35874,7 +35885,8 @@
   "osm_url": "https://www.openstreetmap.org/node/9742933318",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-03"
+  "son_gorulme": "2026-11-03",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Dr. A. Recep Akay",
@@ -37918,13 +37930,18 @@
   "ad": "Dr. Murat Dinç",
   "sektor": "klinik",
   "kategori": "general",
-  "adres": null,
+  "adres": "Maslak Mah. Ahi Evran Cd. A.O.S 55 Sokak No:2 Aksoy Plaza Giriş Kat Kolektif House",
   "il": "Antalya",
   "ilce": "Kepez",
   "mahalle": null,
   "telefon": "+90 850 474 1912",
   "web": "https://www.doktorsitesi.com/uzm-dr-murat-dinc/medikal-estetik-sertifikali-tip-doktoru/antalya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "lat": 36.9181751,
   "lng": 30.6754087,
@@ -37933,7 +37950,8 @@
   "osm_url": "https://www.openstreetmap.org/node/9742933317",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-11-03"
+  "son_gorulme": "2026-11-03",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Dr. Mustafa Bulgur",

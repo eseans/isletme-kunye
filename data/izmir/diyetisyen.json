@@ -1558,7 +1558,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/rumeysa-bektas/diyetisyen/izmir",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1571,7 +1576,8 @@
   "overture_id": "b6568a16-57ad-4eb6-b87b-cdd8ef3f02a2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Diyetisyen Safiye Taş Beslenme Danışmanlık Merkezi",

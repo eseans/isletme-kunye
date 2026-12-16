@@ -16497,7 +16497,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/aykut-kablan/dis-hekimi/mugla",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -16510,7 +16515,8 @@
   "overture_id": "4bfb1be4-50b5-43ea-92f5-4e650e8d96e0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Muğla Devlet Hastanesi",
@@ -21049,7 +21055,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "6508e8f8-176d-4b0c-8961-acae21c84d69"
+  "overture_id": "6508e8f8-176d-4b0c-8961-acae21c84d69",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Pure Estetik ve Dermokozmetik Merkezi",

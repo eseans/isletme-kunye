@@ -19192,7 +19192,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.instegram.com/istanbul_fener_68karakuy",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/blog"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -19205,7 +19210,8 @@
   "overture_id": "08d3b5b5-0517-4039-b099-b38c50a8327a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://static.cdninstagram.com/rsrc.php/yj/r/f01UdNyJjJj.webp"
  },
  {
   "ad": "Karaoğlan Köyü Spor Kulübü Derneği",

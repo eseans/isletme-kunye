@@ -213568,9 +213568,14 @@
   "il": null,
   "ilce": "Beylikdüzü",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "08507111100",
   "web": "http://www.birincisaglikgrubu.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/birincigoz"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -213583,7 +213588,8 @@
   "overture_id": "4db7c626-6c35-4d3e-aa76-0134db1facc2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "http://www.birincisaglikgrubu.com/assets/images/birincigoz-logo.svg"
  },
  {
   "ad": "Istanbul Kadıköy Mest Clinic Güzellik Salonu",

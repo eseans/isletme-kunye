@@ -11288,7 +11288,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/ugur-bozkaya/dis-hekimi/aydin#",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11301,7 +11306,8 @@
   "overture_id": "937fc556-0d17-4209-a935-43e168b42f1f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Vista Smile Studio",

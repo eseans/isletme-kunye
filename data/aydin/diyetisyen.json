@@ -1307,7 +1307,12 @@
   "mahalle": null,
   "telefon": "(0850) 474 11 77",
   "web": "https://www.doktorsitesi.com/uzm-dyt-sevde-esra-sert/diyetisyen/aydin",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1320,7 +1325,8 @@
   "overture_id": "4e8d0279-5036-4238-8305-52d7457269d6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Uzman Diyetisyen İrem Çağatay",

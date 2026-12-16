@@ -1106,7 +1106,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/dt-rumeysa-atli/dis-hekimi/zonguldak",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1119,7 +1124,8 @@
   "overture_id": "662ee6a4-93da-4eeb-8132-e2b48531183d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Diş Hekimi Saim Kütükçü",

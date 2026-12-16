@@ -533,7 +533,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/ahmet-agolday/dis-hekimi/sanliurfa",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -546,7 +551,8 @@
   "overture_id": "51c47dde-29ea-4990-8df0-2081c46e00d7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Diş Hekimi Bozan Yücel",

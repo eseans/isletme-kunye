@@ -2864,7 +2864,12 @@
   "mahalle": null,
   "telefon": "(0850) 811 41 21",
   "web": "https://www.doktorsitesi.com/uzm-dyt-cenk-yigit-gunes/diyetisyen/antalya",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2877,7 +2882,8 @@
   "overture_id": "3803aee3-6a41-4e00-a217-c2663d55258e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Uzman Diyetisyen Sinemnur Tufan",

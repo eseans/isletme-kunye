@@ -7175,7 +7175,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.doktorsitesi.com/uzm-kl-psk-sena-kandas/psikoloji/ankara",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktorsitesi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7188,7 +7193,8 @@
   "overture_id": "405808e2-4d71-4a73-9cfe-4813267aec68",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-11-26",
+  "logo": "https://www.doktorsitesi.com/assets/logo-tr.webp"
  },
  {
   "ad": "Uzman Yanında Dil Konuşma ve Ergoterapi Merkezi",
