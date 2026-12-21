@@ -1,16 +1,19 @@
 {
   "sehir": "Izmir",
-  "tarih": "2026-12-14",
+  "tarih": "2026-12-21",
   "kaynak": "© OpenStreetMap katkıcıları (ODbL)",
   "parca_sayisi": 30,
   "hatali_parca": [
+    "Çiğli: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Karşıyaka: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Menemen: Overpass uc noktalarinin hepsi bos/gedikli dondu",
+    "Torbalı: Overpass uc noktalarinin hepsi bos/gedikli dondu",
     "Kemalpaşa: Overpass uc noktalarinin hepsi bos/gedikli dondu",
-    "Kınık: Overpass uc noktalarinin hepsi bos/gedikli dondu",
     "Kiraz: Overpass uc noktalarinin hepsi bos/gedikli dondu"
   ],
   "sektorler": {
-    "dis-klinigi": 2322,
-    "klinik": 8284,
+    "dis-klinigi": 2323,
+    "klinik": 8285,
     "guzellik-salonu": 5742,
     "kuafor": 11758,
     "spor-salonu": 3110,
@@ -25,5 +28,5 @@
     "optik": 410,
     "fotografci": 127
   },
-  "toplam": 35709
+  "toplam": 35711
 }
