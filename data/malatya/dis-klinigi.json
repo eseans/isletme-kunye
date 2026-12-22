@@ -134,7 +134,7 @@
   "overture_id": "40165534-bd59-41a2-bc47-2f54b0d51d4f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aydent Malatya Ağız ve Diş Sağlığı Polikliniği",
@@ -149,7 +149,7 @@
   "ilce": "Yeşilyurt",
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "http://malatyaaydent.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -163,7 +163,7 @@
   "overture_id": "0e1c0ec3-4ad5-4d55-b279-87d3a680c6fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ağız ve Diş Hastalıkları Fırat Semt Polikliniği",
@@ -276,7 +276,7 @@
   "fsq_id": "5a54e5b9a35dce5caa10bea1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9b4a85a6-068d-458f-a953-41659b4a1ba8"
  },
  {
@@ -304,7 +304,7 @@
   "fsq_id": "5368e244498ea0cb80cc3b3d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "78f1def1-658c-4e04-a466-fe9080fffd3d"
  },
  {
@@ -315,11 +315,11 @@
    "4bf58dd8d48988d130941735",
    "4bf58dd8d48988d178941735"
   ],
-  "adres": "Kanalboyu",
+  "adres": "Dervişler Sokak 16, Battalgazi",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0422) 325 03 29",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -333,7 +333,8 @@
   "fsq_id": "514c5133e4b0b8a721d9a4fa",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "da17a49b-f06e-4bb2-b28e-d28a31c7bee9"
  },
  {
   "ad": "DR. ERSAN BOZTEPE",
@@ -394,7 +395,7 @@
   "overture_id": "49f2ff0d-ca88-4524-98b8-cb04eba2ea57",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.dentaadress.com/wp-content/themes/dentaadress/assets/img/logo.png"
  },
  {
@@ -476,7 +477,7 @@
   "fsq_id": "65a4c913db92f76277f093e0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0f25176a-7536-4a3c-b109-45381107cf02"
  },
  {
@@ -545,7 +546,7 @@
   "il": null,
   "ilce": "Yeşilyurt",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0422) 212 99 99",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -560,7 +561,7 @@
   "overture_id": "91e510a6-aabf-4604-b957-0e033c591aaf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dentamalatya Ağız Ve Diş Sağlığı Polikliniği Çilesiz",
@@ -589,7 +590,36 @@
   "overture_id": "eb3e30b5-d6a1-43b4-ab91-9ac30e6bdc76",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dentamalatya Ağız Ve Diş Sağlığı Polikliniği Çilesiz",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Fahri Kayahan Bulvarı 15/1, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://dentamalatya.net/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.33953857421875,
+  "lng": 38.26585388183594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.33953857421875,38.26585388183594",
+  "yandex_url": "https://yandex.com/maps/?text=Dentamalatya Ağız Ve Diş Sağlığı Polikliniği Çilesiz&ll=38.26585388183594%2C38.33953857421875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ba1c0274-9aad-4683-8aac-5c27f3dfa5f0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dentapark",
@@ -616,7 +646,7 @@
   "fsq_id": "52207e4411d21d8bc109db39",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e33827a1-3ed8-4749-816c-ff34a90c9c75"
  },
  {
@@ -1213,7 +1243,7 @@
   "overture_id": "0eb13e77-60a2-4826-9bd6-7402661bdca8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Ercan Erdogan",
@@ -1353,7 +1383,7 @@
   "fsq_id": "531adf60498e84795fcee1ce",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "21e45056-ef2b-4860-a6a1-3f82acc6d8f2",
   "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
@@ -1415,7 +1445,7 @@
   "fsq_id": "69e56cd46e1fd203e2f0724c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e61db415-c21a-4326-8d52-3cb5b7a0842f"
  },
  {
@@ -1443,7 +1473,8 @@
   "fsq_id": "69172130a14b1c2a90b971cc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "8ff39442-7a13-4b0b-a0da-afc78c0f3a70"
  },
  {
   "ad": "Diş Hekimi Gözde İremBakırcıoğlu Diş Kliniği - Fahri Kayahan Malatya",
@@ -1581,7 +1612,7 @@
   "overture_id": "01c4cd6c-90a8-4a1f-a8c8-e0779c4e9620",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Mehmet İnal",
@@ -1774,7 +1805,7 @@
   "overture_id": "6bc5a78c-0f1c-4755-9f7b-c5f9fc68a394",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Nida Taş",
@@ -1963,7 +1994,7 @@
   "fsq_id": "523ac00e11d2aeac70bf3932",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a976baa6-901f-4dc4-85e6-18e382f6ce7e"
  },
  {
@@ -2100,6 +2131,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Diş Hekimi İrem Yılmaz",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Fahri Kayahan Blv. No:82, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.332820892333984,
+  "lng": 38.283817291259766,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.332820892333984,38.283817291259766",
+  "yandex_url": "https://yandex.com/maps/?text=Diş Hekimi İrem Yılmaz&ll=38.283817291259766%2C38.332820892333984&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3ce167df-2f8a-4f61-b26e-c49044c21ac2",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi İrfan Demirtaş",
@@ -2480,7 +2540,7 @@
   "overture_id": "947b701c-48b7-4aa6-81fd-162e38a11b8e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dişçi Gökmen Özdal Muayenehanesi",
@@ -2993,7 +3053,7 @@
   "fsq_id": "66a7ab884d05870502ac0e0f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a6270162-d749-4776-8853-d014350c20ac"
  },
  {
@@ -3266,7 +3326,7 @@
   "overture_id": "8ee40cd4-cf5a-452f-b30b-f31dbbd8c720",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eyüp Kaya Diş Kliniği",
@@ -3648,7 +3708,7 @@
   "overture_id": "1075e88a-4d8b-4d14-952c-0e1eba5d6c6d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lumına Dental",
@@ -3675,7 +3735,7 @@
   "fsq_id": "665f307882bf0d3cd2684db9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9916a4b2-5879-43af-9b8c-18cd85691ce8"
  },
  {
@@ -3703,7 +3763,8 @@
   "fsq_id": "58abd25754386d5bb52a3b0a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "88a87242-b5d6-46ff-87ff-a0e3eba98207"
  },
  {
   "ad": "Mahmut Bakan Dişci",
@@ -3839,7 +3900,7 @@
   "fsq_id": "51c13f8d498e1ae3dcfe1811",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "dd4f0216-bad9-4657-98af-02096b9fce2b"
  },
  {
@@ -3923,7 +3984,7 @@
   "overture_id": "8cc97e1c-ee19-4d46-a3bd-1b3f71477c89",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Malatya Uzman Diş Hekimi",
@@ -3952,7 +4013,7 @@
   "overture_id": "4e4b6cec-5a21-4a6a-88c6-b0bc49dac876",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mehmet Efe Bayrak",
@@ -4035,7 +4096,7 @@
   "overture_id": "f51d04bb-7193-4242-afda-a13233af42ec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Murat CANBEK Diş Kliniği",
@@ -4251,7 +4312,7 @@
   "fsq_id": "5ba23ea4b399f7002c92575a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "340e19a1-2eb8-4e9f-8717-d91f93be8062"
  },
  {
@@ -4338,8 +4399,8 @@
   "fsq_id": "653a7e04a2e0926f08568923",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "48276e8b-9b48-4505-8551-82c709249bc2",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "22f14026-4650-4697-86af-30c4e55e5ef2",
   "logo": "https://malatyaroyaldental.com/wp-content/uploads/2019/12/cropped-512x512-1-180x180.png"
  },
  {
@@ -4367,7 +4428,7 @@
   "fsq_id": "54e882f8498e2ce914716a0a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8f877ecd-c4d6-485d-9b26-0263c9d19434"
  },
  {
@@ -4422,7 +4483,7 @@
   "fsq_id": "67d9606655688c4d917db8aa",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d27df4eb-43b6-43b6-85a1-a65e4b63cf67"
  },
  {
@@ -4482,8 +4543,8 @@
   "fsq_id": "5dd3a44849c75a00084334a0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "664a88e5-cb53-4593-9e7c-b54d00b43717"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "f517a3c0-d8af-4c1b-8f0b-3fc67399727f"
  },
  {
   "ad": "Sıtmapınarı Dentapark Şubesi",
@@ -4593,7 +4654,7 @@
   "overture_id": "79ea401d-b72a-40e8-a1b6-a6e0cd61b188",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Villadent",
@@ -4703,7 +4764,7 @@
   "overture_id": "b86ae1c6-e700-415a-9efb-95499815d3bb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Zümer Dent Ağız ve Diş Sağlığı Polikliniği",
@@ -4732,7 +4793,7 @@
   "overture_id": "c693ef4f-79d0-4f47-8437-54ef6134f8ed",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "active diş sagligi merkezi",
@@ -4975,7 +5036,7 @@
   "fsq_id": "5679472b498ed9939ed7e455",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6ce1028e-a724-4ba4-b758-a3ca88f3c00d"
  },
  {
@@ -5084,7 +5145,7 @@
   "fsq_id": "54478330498e6f6f9972c219",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9f2e687e-b029-40ec-8cd4-e53931e40dc8"
  },
  {
@@ -5463,7 +5524,7 @@
   "fsq_id": "5e0727a253f5420008a1df7e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f2fd9b11-fbf9-408e-8d32-62f9727b03c1"
  },
  {
@@ -5493,7 +5554,7 @@
   "overture_id": "634671a2-d36f-40ec-b95a-5c506e159874",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Yaşam Ağız ve Diş Sağlığı Merkezi",

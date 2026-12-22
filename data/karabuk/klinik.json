@@ -404,7 +404,7 @@
   "overture_id": "1e65a9a0-f4dd-4314-9dc8-c26b9e273d25",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ALKAN MEDÎKAL",
@@ -460,7 +460,7 @@
   "overture_id": "e5f62d82-ff31-415e-9158-1c16a61fdeb6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Abant Izzet Baysal Ruh Hastalıkları Hastanesi",
@@ -1786,6 +1786,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Devlet hastanesi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "çarşı asuman eczanesinden merdiven çıkın, Safranbolu",
+  "il": null,
+  "ilce": "Safranbolu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://devlethastanesi.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.1960563659668,
+  "lng": 32.622467041015625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.1960563659668,32.622467041015625",
+  "yandex_url": "https://yandex.com/maps/?text=Devlet hastanesi&ll=32.622467041015625%2C41.1960563659668&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9efd0e94-5dfc-4195-8bd4-b512140af9a7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Dikiş Tutmaz # M&U 06",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -1974,7 +2003,7 @@
   "overture_id": "e334b494-13ac-4066-8101-741fc415d180",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eflani Aile Sağlığı Merkezi",
@@ -2354,7 +2383,7 @@
   "overture_id": "53fca50b-354b-4d99-9f7f-8e2b56a498cc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eskipazar İlçe Devlet Hastanesi",
@@ -2410,7 +2439,7 @@
   "overture_id": "67c0fa54-e54f-4cc9-ad36-4b73d580e96d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eğitim Ve Araştırma Hastanesi Beyin Cerrahi",
@@ -2466,7 +2495,7 @@
   "overture_id": "7ef6a5a9-220f-4c45-b4f5-e7d482efc24f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyosafran",
@@ -2603,7 +2632,36 @@
   "overture_id": "21010fc8-e90b-4574-8720-7f504161bca2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Gtos Terapi Karabük-Safranbolu",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Adnan Menderes Bulvarı 10, Safranbolu",
+  "il": null,
+  "ilce": "Safranbolu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.fizyosafran.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.25510025024414,
+  "lng": 32.676109313964844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.25510025024414,32.676109313964844",
+  "yandex_url": "https://yandex.com/maps/?text=Gtos Terapi Karabük-Safranbolu&ll=32.676109313964844%2C41.25510025024414&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "63168023-edff-488c-b860-c144a69e4a1a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gündüz Köymen Çocuk Kliniği",
@@ -2659,7 +2717,7 @@
   "overture_id": "f7e960f4-282b-4591-8013-0c8edc969ce0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Güney Sağlık Evi",
@@ -3445,7 +3503,7 @@
   "overture_id": "097ae69e-ad9e-4f0b-b9c1-581b27fae428",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karabuk Egtm Araştırma Hast Yatis Servisi",
@@ -3636,7 +3694,36 @@
   "overture_id": "018a1e83-2cbc-42e6-aeaa-67654d3493ad",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Karabuk Universitesi Karabuk Egitim Arastırma Hastanesi Hematoloji Servisi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Şirinevler",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.20317077636719,
+  "lng": 32.62709045410156,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.20317077636719,32.62709045410156",
+  "yandex_url": "https://yandex.com/maps/?text=Karabuk Universitesi Karabuk Egitim Arastırma Hastanesi Hematoloji Servisi&ll=32.62709045410156%2C41.20317077636719&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d48f8402-00dd-4965-bf8f-ab5a2612b0cc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karabük",
@@ -3907,7 +3994,7 @@
   "fsq_id": "57e63104498e4eeaa66c5625",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e58c437d-efbd-43f8-bea0-96a40f88ad40"
  },
  {
@@ -4610,7 +4697,9 @@
   "fsq_id": "56c43df6498ef9778a49a04d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "63fc02b7-bd10-4805-8316-ddefb771d6c8",
+  "alt": "muayenehane"
  },
  {
   "ad": "Karabük Üniversitesi Eğitim ve Araştırma Hastanesi",
@@ -4893,7 +4982,7 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0370) 418 20 01",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -4907,7 +4996,9 @@
   "fsq_id": "565fe290498ed654afcddc8b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "04a1f13d-b61d-4686-badf-045bc761445f",
+  "alt": "muayenehane"
  },
  {
   "ad": "Kardental Ağız ve Diş Sağlığı Polikliniği",
@@ -4936,7 +5027,7 @@
   "overture_id": "635dc48f-9e58-4068-82bb-74b8f5490906",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kardeş room's 416",
@@ -5505,7 +5596,7 @@
   "overture_id": "bbc59306-7540-4c40-a961-400a95fd6d5c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medies Klinik",
@@ -5810,7 +5901,7 @@
   "overture_id": "7c44e597-38cf-4915-a0bf-dc68dadd915a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mete Medikal",
@@ -5945,7 +6036,7 @@
   "fsq_id": "5649ed55498e1b8471e4516d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a085c2f2-c7df-4045-9937-eb8f693aaae0",
   "alt": "muayenehane"
  },
@@ -6001,7 +6092,7 @@
   "fsq_id": "50b4bce0e4b0f65a375531f5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5fccd9b8-8dde-4523-8b58-7209c55f7ede",
   "alt": "muayenehane"
  },
@@ -7306,6 +7397,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "T C Saglık Bakanlıgı Karabuk Universitesi Egitim ve Arastırma Hastanesi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Şirinevler Mh. Alparslan Cd. Merkez/Karabük",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.20901107788086,
+  "lng": 32.618858337402344,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.20901107788086,32.618858337402344",
+  "yandex_url": "https://yandex.com/maps/?text=T C Saglık Bakanlıgı Karabuk Universitesi Egitim ve Arastırma Hastanesi&ll=32.618858337402344%2C41.20901107788086&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "78d162b9-e48e-4092-9071-17ff50e5fa8b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "T.C. Sağlık Bakanlığı KBÜ Eğitim ve Araştırma Hastanesi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -7602,7 +7722,7 @@
   "overture_id": "743fe238-eb29-420b-9361-da1af6256ea2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yazıcı Eczanesi",
@@ -7955,7 +8075,7 @@
   "overture_id": "04a4ce54-193f-458a-b174-eb5507ab1620",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yüksel Eczanesi",
@@ -8252,7 +8372,7 @@
   "fsq_id": "52de2a08498e16f6cb28f887",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d5919a9f-3e76-422c-afe4-94e80b73185f",
   "alt": "muayenehane"
  },

@@ -78,7 +78,8 @@
   "fsq_id": "512f19dbe4b00f42920cfb99",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "df3ceef5-1942-4367-ae5c-61f058d9c4d3"
  },
  {
   "ad": "Ahu cezayirli cetin dis doktoru i",
@@ -133,7 +134,7 @@
   "fsq_id": "51dadffb498e40b217892854",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "32a3c872-6840-4d2e-9cf3-0e8afc0f15f5"
  },
  {
@@ -242,7 +243,7 @@
   "fsq_id": "517e8e0de4b0a1998957dc1b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "755e6965-0fe2-4b75-96d5-f0248ae6bad7"
  },
  {
@@ -515,7 +516,8 @@
   "fsq_id": "631c6b575a504b67434b3dd9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "fe8ce3ea-b0db-4854-81d7-8f7f63451560"
  },
  {
   "ad": "Beyaz Işık Marmaris",
@@ -596,7 +598,8 @@
   "fsq_id": "6900a47fc39bf260ddd1eb00",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ddd9d31b-f8b6-4643-bbf0-ad3313cb5730"
  },
  {
   "ad": "Bülent Gençer Dış Hekimi",
@@ -650,7 +653,7 @@
   "fsq_id": "62f959003c32182f5341cf60",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ca76007c-0502-4951-b6fe-c6f013513c9f"
  },
  {
@@ -705,7 +708,7 @@
   "fsq_id": "680fbb8e171d2b5aeeaf5326",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6763beb5-fcb8-4693-a9f3-77af553802c1"
  },
  {
@@ -733,7 +736,7 @@
   "fsq_id": "6adcb5c41b5c5834f967ef5c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2bbc9b44-e934-407e-b652-db0864215202"
  },
  {
@@ -898,7 +901,7 @@
   "overture_id": "b86351e4-37a2-41cf-af43-f56e758ac50c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dc Dental Clinic",
@@ -925,7 +928,7 @@
   "fsq_id": "667e8a858d7ad73d61f1643b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b603b7b4-5971-4853-98f9-e3df97b0ff8a"
  },
  {
@@ -1064,6 +1067,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "DentMarmaris",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Kemal Seyfettin Elgin Bulvarı 20, Marmaris",
+  "il": null,
+  "ilce": "Marmaris",
+  "mahalle": null,
+  "telefon": "(0252) 413 51 28",
+  "web": "http://dentmarmaris.com.tr/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.85393524169922,
+  "lng": 28.274024963378906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.85393524169922,28.274024963378906",
+  "yandex_url": "https://yandex.com/maps/?text=DentMarmaris&ll=28.274024963378906%2C36.85393524169922&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "aec3d756-81d5-46c4-b4c9-4bafe7b3f982",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Denta Alfa Marmaris",
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
@@ -1090,7 +1122,7 @@
   "overture_id": "fe63140f-b3cc-4aff-a9c1-8f4b796e66ab",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denta Maris Giray Çerezcioglu",
@@ -1227,7 +1259,7 @@
   "overture_id": "6290e2a2-cfdd-4cdb-bfa2-a653d85352fa",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dental Center Turkey",
@@ -1281,7 +1313,7 @@
   "fsq_id": "64d770ccecdb35583b523ff6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fed514b1-b316-4a77-9ba9-8075151eee04"
  },
  {
@@ -1311,7 +1343,7 @@
   "overture_id": "e9c1fa57-066a-44e2-9f50-1bee9456758b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dental Clinic Diş Doktoru Attila Göçer",
@@ -1475,7 +1507,7 @@
   "overture_id": "35326ca5-72ba-49a7-82aa-6b8d269d8f7e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dentamaris",
@@ -1502,7 +1534,7 @@
   "fsq_id": "50631181e4b0df36bf69be2c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1d4efe72-d459-49aa-89aa-c23c9e313e2b"
  },
  {
@@ -1586,7 +1618,7 @@
   "overture_id": "5ab5354c-34c9-4af7-9b8c-7a4c35685690",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dentist Basak",
@@ -1669,7 +1701,7 @@
   "overture_id": "bcb46e22-ae30-4e73-bf2f-a5d1fcf5800e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dentist Erkim Eroğlu",
@@ -1725,7 +1757,7 @@
   "overture_id": "c113866d-9e55-4e11-b75e-ebe07ca4c02d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dentist Marmaris Dental Clinic Necip Albayrak",
@@ -1835,7 +1867,7 @@
   "fsq_id": "59565f129ec399621885caa3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "078d2355-29f3-43ab-a034-40db4615b20f"
  },
  {
@@ -2052,7 +2084,7 @@
   "fsq_id": "5034b419e4b098e3f989ee7c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "999d61fb-83ac-4923-8896-0e0e024d1381"
  },
  {
@@ -2296,7 +2328,7 @@
   "fsq_id": "5885b500b792070fe860bf7c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "886010b0-03ed-4216-8165-e3ccae431bf1"
  },
  {
@@ -2324,7 +2356,7 @@
   "fsq_id": "65f6169f03b19e4a67298166",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "444094f2-bcc8-4859-a647-63c30aeb9c5b"
  },
  {
@@ -2649,7 +2681,7 @@
   "fsq_id": "60e591142b1e106f83695432",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fd4dd431-e596-4e68-a5be-782fc285beee"
  },
  {
@@ -2902,7 +2934,7 @@
   "overture_id": "8230647c-2eaf-4d07-b9a4-a5c0c3025d72",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Eda Saraçoğlu Parmaksız",
@@ -2956,7 +2988,8 @@
   "fsq_id": "5554bd85498e1668bc61486e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4c7e7bfc-56c1-42f4-ba09-80080f6878e3"
  },
  {
   "ad": "Diş Hekimi Erdal Özsoy",
@@ -3118,7 +3151,7 @@
   "fsq_id": "54706f6f498e557cbf63a4a4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "59c3b7d5-9b4b-43a9-9580-82a773f6e16e"
  },
  {
@@ -3227,7 +3260,8 @@
   "fsq_id": "5040d07ae4b09fb67a57dc27",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a337670c-5636-4d55-9df1-eca7d43e3622"
  },
  {
   "ad": "Diş Hekimi Halis Baloğlu - Zehra Asude Baloğlu",
@@ -3259,7 +3293,7 @@
   "fsq_id": "67c573d2b599fb24f6dedc17",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f01a8299-1881-430a-95ba-1fbb340e6ff0"
  },
  {
@@ -3451,7 +3485,7 @@
   "overture_id": "a8f625b4-5f58-4b0e-9261-214ab9bb51eb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Meltem Hazarhun",
@@ -3532,7 +3566,7 @@
   "fsq_id": "51f250d1498e8b82343eb892",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3992695f-d661-4570-a438-6d5e571038fd"
  },
  {
@@ -3560,7 +3594,7 @@
   "fsq_id": "528f5e7f498e10da644de7c1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f57eeea7-01a9-4b6e-8f44-25823fa1437b"
  },
  {
@@ -3590,7 +3624,7 @@
   "overture_id": "11690d34-6101-4ef2-b982-c21658b6bdce",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Safile Çakır Keskin",
@@ -3617,7 +3651,7 @@
   "fsq_id": "6516c3875cadfe515260d47c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "624777a0-8e88-4ae7-ab98-21220c75037c"
  },
  {
@@ -3647,7 +3681,7 @@
   "overture_id": "d4af6e28-d6a4-4122-9770-5d48e1552500",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Selçuk Kamacı",
@@ -3782,7 +3816,8 @@
   "fsq_id": "63d52636d17b996407ea903e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "59711318-fb33-465d-91b7-924736bb9ec1"
  },
  {
   "ad": "Diş Hekimi Tansel Güven – Diş Eti Hastalıkları Uzmanı",
@@ -3838,7 +3873,7 @@
   "overture_id": "14e6e8c8-0ccf-4bfa-afb4-ae78c2a646cd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Özgür Yıldırımoğlu",
@@ -3905,7 +3940,7 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0850) 811 82 56",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -3919,7 +3954,8 @@
   "fsq_id": "566c120f498ed1938a1102bf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a52759c6-531c-4443-8f30-51b0f61aad00"
  },
  {
   "ad": "Diş Hekimi İlkay Ayhan",
@@ -4164,7 +4200,7 @@
   "overture_id": "b26f3ec7-0f69-4135-b17a-abfe69253020",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş hekimi Serkan Çelebi-Dentist",
@@ -4191,7 +4227,7 @@
   "fsq_id": "4dd2c77dfa7611af69e52c4a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5cf16422-582a-42e3-9605-fdf6238b6b83"
  },
  {
@@ -4437,7 +4473,7 @@
   "overture_id": "e04cda43-af9a-47cb-9f13-6ef4bebca8f9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dişçi Erinç",
@@ -4656,6 +4692,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Dr. Barış Gireniz",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Emirbeyazıt mah. Stadyum sok. Erhan apt, No:18/3, Menteşe",
+  "il": null,
+  "ilce": "Menteşe",
+  "mahalle": null,
+  "telefon": "(0252) 212 77 78",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.21018600463867,
+  "lng": 28.361068725585938,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.21018600463867,28.361068725585938",
+  "yandex_url": "https://yandex.com/maps/?text=Dr. Barış Gireniz&ll=28.361068725585938%2C37.21018600463867&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "adb3b0f6-3e36-4296-93be-afa42a364473",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Dr. Cengiz Alkur",
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
@@ -4709,7 +4774,36 @@
   "overture_id": "81699605-c0a2-40a2-bbdd-5dfd955ed92b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dr. Erdem Sonmez",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Atatürk Cad. No:1, Dalaman",
+  "il": null,
+  "ilce": "Dalaman",
+  "mahalle": null,
+  "telefon": "(0252) 692 11 00",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.76655578613281,
+  "lng": 28.801774978637695,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.76655578613281,28.801774978637695",
+  "yandex_url": "https://yandex.com/maps/?text=Dr. Erdem Sonmez&ll=28.801774978637695%2C36.76655578613281&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ae2e9582-4be5-441c-a7ec-ffad3fd651f3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Kemal Baycan",
@@ -4738,7 +4832,7 @@
   "overture_id": "51ab0b67-af6c-43d5-9046-3eb33e066d97",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Merih Ozyer",
@@ -4767,7 +4861,7 @@
   "overture_id": "1ceb329a-9fbf-4b03-ae4d-31db4e2fbcb3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Tunç Akman",
@@ -4794,7 +4888,8 @@
   "fsq_id": "4f914f84e4b02081d11742e0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "86b607ce-e182-4552-97cc-883a2c2f129f"
  },
  {
   "ad": "Dr. Umut Baris Baykara",
@@ -4823,7 +4918,7 @@
   "overture_id": "8706b25c-519b-42a5-b794-7a94971056dc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Yilmaz Ozbek",
@@ -4852,7 +4947,7 @@
   "overture_id": "52d73b0f-389e-4280-b047-9552a6cfecef",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Özge Kolkesen Şahin",
@@ -4881,7 +4976,7 @@
   "overture_id": "99b1a963-d8c4-4f41-80e8-b79634cee952",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Özgür Çetiner Güzellik Polikniliği",
@@ -5018,7 +5113,36 @@
   "overture_id": "94a61018-0e95-4096-91a1-216ddc55290c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dt Furkan Sülün",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Menteşe",
+  "il": null,
+  "ilce": "Menteşe",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://dtfurkansulun.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.2151985168457,
+  "lng": 28.363697052001953,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.2151985168457,28.363697052001953",
+  "yandex_url": "https://yandex.com/maps/?text=Dt Furkan Sülün&ll=28.363697052001953%2C37.2151985168457&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f8519626-da39-406c-a440-10b14d6f7f3c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt. Akif Şener Diş Kliniği",
@@ -5101,7 +5225,7 @@
   "overture_id": "c10e243f-baaf-422b-928a-40541d693507",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt. Didem Fidan Diş Hekimi",
@@ -5184,7 +5308,7 @@
   "overture_id": "cbf07b44-5d6a-4618-8ab2-efeeb34c75c5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt. Sevket Cankurt",
@@ -5213,7 +5337,7 @@
   "overture_id": "374a27e6-b7a9-4886-b2cc-f6d5e8a7341b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt. Sinem Uçar",
@@ -5242,7 +5366,7 @@
   "overture_id": "b37b6526-bfdc-4d7b-a673-2085283839df",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt. Şule Dülger",
@@ -5271,7 +5395,7 @@
   "overture_id": "1dd3ecc9-afe8-4949-957f-51bbc3b78931",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt.Burcu Pilavcı Unat",
@@ -5300,7 +5424,7 @@
   "overture_id": "3a6470dd-f757-4a4d-98e1-cd44daabb343",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt.Umut Barış Baykara",
@@ -5442,7 +5566,7 @@
   "overture_id": "0bffb49f-6d6a-452e-9bba-078e5f2f5586",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dış Hekimi Fahri Maral",
@@ -5606,7 +5730,7 @@
   "overture_id": "f9c1717c-1da7-4d5c-94f2-8533e33c70e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fethiye Ağız ve Diş Sağlığı Merkezi",
@@ -5716,7 +5840,7 @@
   "overture_id": "cfda7ba7-6414-4d85-ad2f-a38da45e4002",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Halil Kizikli Dis Hekimi",
@@ -5826,7 +5950,7 @@
   "overture_id": "afb02afa-9636-44d0-a46e-fe00dad0482e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hesi̇re Di̇ş Poli̇kli̇ni̇ği̇",
@@ -6232,7 +6356,7 @@
   "fsq_id": "5d57b488127e2f0008da6163",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c357e2e7-842c-4811-bced-290a834fd73a"
  },
  {
@@ -6262,7 +6386,7 @@
   "overture_id": "21ac4f84-368b-4aab-a1dd-886b252ccc3a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Marmaris Dental Clinic",
@@ -6291,7 +6415,7 @@
   "overture_id": "b7ef9698-b5ab-46ee-91e7-975544dc1bfc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Marmaris Dental Clinic - Dt. Ece Gökçe",
@@ -6320,7 +6444,7 @@
   "overture_id": "78914b16-72ba-4115-88e2-e6f1f2bfd981",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Marmaris Dental Clinic Dt. Ece Gökçe",
@@ -6383,12 +6507,12 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d178941735"
   ],
-  "adres": null,
+  "adres": "Tepe mah 61sok 21/1 21. Sokak No:61, D:1, Marmaris",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0252) 412 23 92",
+  "web": "http://www.marmarismasor.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -6401,7 +6525,8 @@
   "fsq_id": "504718f7e4b0568f6878f280",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "6c5ed935-3e58-4d7d-a311-4ac3a411a29d"
  },
  {
   "ad": "Marmaris Devlet Hastanesi Ağız ve Diş Sağlığı Merkezi",
@@ -6544,7 +6669,7 @@
   "overture_id": "6f9ec009-ae4d-4284-b6fe-8b3762d08c93",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mustafa Gökten Diş Kliniği",
@@ -6625,7 +6750,7 @@
   "fsq_id": "5146b85be4b02de952cd5b8a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1a35986d-fbcc-4a02-bb95-0c299aa418ae"
  },
  {
@@ -6901,7 +7026,7 @@
   "overture_id": "bb323a38-dad6-4726-a2cd-221e25b28056",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Perfect Smile Norway",
@@ -6933,6 +7058,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Perfect Smile Norway",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "marmaris Turkey , Marmaris, Turkey, 48700, Marmaris",
+  "il": null,
+  "ilce": "Marmaris",
+  "mahalle": null,
+  "telefon": "(0479) 700 98 35",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.85432052612305,
+  "lng": 28.251976013183594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.85432052612305,28.251976013183594",
+  "yandex_url": "https://yandex.com/maps/?text=Perfect Smile Norway&ll=28.251976013183594%2C36.85432052612305&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "abce9328-b1d0-42fa-829e-421a32ebc537",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Perla Ağız ve Diş Sağlığı Polikliniği",
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
@@ -6957,7 +7111,8 @@
   "fsq_id": "658558e2d17ec76777423d83",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "cdb10e4b-840b-4f5b-a914-c895e87c9cd4"
  },
  {
   "ad": "Sedat Ertürk Diş Polikiliniği",
@@ -7154,6 +7309,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Tacdent Dis Hekimi Tugce Aydin Cignakli",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Atatürk Cad. 3.Sokak, Dalaman",
+  "il": null,
+  "ilce": "Dalaman",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.76687240600586,
+  "lng": 28.803813934326172,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.76687240600586,28.803813934326172",
+  "yandex_url": "https://yandex.com/maps/?text=Tacdent Dis Hekimi Tugce Aydin Cignakli&ll=28.803813934326172%2C36.76687240600586&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c49e1397-a947-492c-8188-8cb0259ac3ad",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Tandlæge i Marmaris Tyrkiet -  Dentist Marmaris Albayrak",
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
@@ -7180,7 +7364,36 @@
   "overture_id": "3e8867a1-e316-400b-afc7-6bda5714e806",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Tandlæge i Marmaris Tyrkiet - Dentist Marmaris",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Marmaris",
+  "il": null,
+  "ilce": "Marmaris",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.dentistinturkey.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.85579299926758,
+  "lng": 28.278358459472656,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.85579299926758,28.278358459472656",
+  "yandex_url": "https://yandex.com/maps/?text=Tandlæge i Marmaris Tyrkiet - Dentist Marmaris&ll=28.278358459472656%2C36.85579299926758&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "af38e31e-170f-4555-856f-f9301f1ca550",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "The Dentist",
@@ -7317,7 +7530,7 @@
   "overture_id": "6fb8ed4a-7470-4704-a27a-177ccedb179e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uğur Başeğmez Diş Polikliniği",
@@ -7373,7 +7586,7 @@
   "overture_id": "718b8d61-4dec-4673-94fd-e655ce0456ad",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yatağan Devlet Hastahanesi Diş Polikliniği",
@@ -7456,7 +7669,7 @@
   "overture_id": "da9c3500-d464-40c0-8018-a695d40fdf10",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yiğit Özel Diş Polikliniği",
@@ -7539,7 +7752,7 @@
   "overture_id": "7408f600-dbc2-4708-894d-fa929fce7386",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yılmaz ÖZBEK Diş Kliniği",
@@ -7622,7 +7835,7 @@
   "overture_id": "26f2c300-cb14-4cea-bcaa-5123bcb14d6a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "a.gezer ofis",
@@ -8002,7 +8215,7 @@
   "overture_id": "e26b8d20-749f-4669-9eff-bcff89f856ff",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "diş hekimi hakan özden",
@@ -8056,7 +8269,7 @@
   "fsq_id": "53cfdc72498e46dec2e34899",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fee45fb5-f742-42fa-96e3-4baaf069ac9a"
  },
  {
@@ -8168,6 +8381,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "dtscemerdogan",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "19/1. Sokak, Marmaris",
+  "il": null,
+  "ilce": "Marmaris",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://dtcemerdogandental.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.85231399536133,
+  "lng": 28.259342193603516,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.85231399536133,28.259342193603516",
+  "yandex_url": "https://yandex.com/maps/?text=dtscemerdogan&ll=28.259342193603516%2C36.85231399536133&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "aae72127-8403-43ee-8ccc-e162b9203e5f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "melek çaçaron diş hekimi",
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
@@ -8201,7 +8443,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d178941735"
   ],
-  "adres": null,
+  "adres": "59. Sokak 26, Marmaris",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -8219,8 +8461,8 @@
   "fsq_id": "58820c8b51d19e79a1a6655f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "f4610b8a-875b-4016-b891-90007f8527fa"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "bc8df8fa-afde-4406-82ec-13e84c7ae370"
  },
  {
   "ad": "seher sayın ortodonti",
@@ -8520,6 +8762,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Özel Kariadent Ağız Ve Diş Sağliği Polikliniği",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Zübeyde Hanım Caddesi 10, Menteşe",
+  "il": null,
+  "ilce": "Menteşe",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://kariadent.net/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.21170425415039,
+  "lng": 28.36125946044922,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.21170425415039,28.36125946044922",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Kariadent Ağız Ve Diş Sağliği Polikliniği&ll=28.36125946044922%2C37.21170425415039&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f10e6d78-a9cc-45bc-8214-2167f3239dc3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Özel Marmaris Ağız Ve Diş Sağlığı Polikliniği",
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
@@ -8544,7 +8815,7 @@
   "fsq_id": "54e599d8498e63425a7fe2cb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "52fb30d2-bdca-4c46-80a9-dbecce21f838"
  },
  {
@@ -8628,7 +8899,7 @@
   "overture_id": "662db9d2-f0c7-422f-b11f-8bcbe63053b5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Perinur Çelerkaya Diş Polikliniği",
@@ -8792,7 +9063,7 @@
   "overture_id": "57149bfa-50d0-4905-8bdf-577394fe3af4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İkizler Diş Polikliniği",

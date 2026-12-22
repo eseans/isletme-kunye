@@ -107,7 +107,7 @@
   "overture_id": "4a7bae72-1a9b-4fc0-9994-ee8cc8f35be8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Andrea ile Güzellik",
@@ -195,7 +195,7 @@
   "overture_id": "1ce3ef33-8b0c-4860-abd8-874398d783bb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Av Bayii",
@@ -250,7 +250,7 @@
   "fsq_id": "63d7e9766dfb2147ac0176a0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "27c5e7cb-e9cd-4363-ae0a-dbe1f33fc3df",
   "alt": "spa"
  },
@@ -308,7 +308,7 @@
   "overture_id": "f72f3a6e-484a-4326-9951-c536d5d0ccf8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Be Wellness Masaj Salonu",
@@ -334,10 +334,10 @@
   "yandex_url": "https://yandex.com/maps/?text=Be Wellness Masaj Salonu&ll=27.828636169433594%2C41.154048919677734&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "c2d539df-a1a7-484c-983b-cb35408d0982",
+  "overture_id": "c90859b1-1193-4339-93fb-cd17334d8c77",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bebem Baby Spa",
@@ -369,7 +369,7 @@
   "fsq_id": "5d024db13fcee8002cff69eb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1bc1b242-1415-4975-995b-48224790f8bd",
   "alt": "spa"
  },
@@ -398,7 +398,7 @@
   "fsq_id": "5de617485f21c100078feb1e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "62d5ba06-4ee8-42c0-b592-8e30c43e39b3",
   "alt": "spa"
  },
@@ -429,7 +429,7 @@
   "overture_id": "a817142b-96ed-4957-84ca-ba0c0bcee067",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Belediye Durağı",
@@ -514,7 +514,7 @@
   "overture_id": "f02d8870-0b83-4b89-879a-23308f145f45",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Burcu Çilek Masaj Salonu",
@@ -546,6 +546,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Cerkezkoy Royal Spa ve Masaj",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "G.M.K.P. Mahallesi İzbul Sokak No:5, Çerkezköy",
+  "il": null,
+  "ilce": "Çerkezköy",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.28535842895508,
+  "lng": 28.002099990844727,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.28535842895508,28.002099990844727",
+  "yandex_url": "https://yandex.com/maps/?text=Cerkezkoy Royal Spa ve Masaj&ll=28.002099990844727%2C41.28535842895508&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f63fe309-9e12-41f6-810d-d25e31d96b5e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Corlu Spa Center",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -570,7 +599,7 @@
   "fsq_id": "66af71708a227a1ae56e7480",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a1152701-239d-422f-ba0b-5b3f2f6f5b91",
   "alt": "masaj"
  },
@@ -601,7 +630,7 @@
   "overture_id": "47632a42-655c-4432-bc52-cee387cd1f37",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diva Masaj ve Spa Salonu",
@@ -630,7 +659,7 @@
   "overture_id": "a68bf413-a042-4257-bc7e-866378560016",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Divan Otel Sauna",
@@ -768,7 +797,7 @@
   "overture_id": "4196c058-1626-41b5-85bc-687cdf3ebce1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Element Masaj & Spa",
@@ -797,7 +826,7 @@
   "overture_id": "9fd24abb-ff1b-4495-b4ef-d2180787b189",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Emira Spa and Massage Center",
@@ -826,7 +855,7 @@
   "overture_id": "8c057a0c-704d-4a9e-91a8-86ba5e387612",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erdem Yumurta Tavuk Cifliği",
@@ -935,6 +964,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Feeling Spa Masaj Terapi Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "GAZİ OSMAN PAŞA MAH. UĞUR MUMCU CAD ERNA CENTER NO: 1, İÇ KAPI NO: 207, 59500 Çerkezköy/Tekirdağ",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.28281021118164,
+  "lng": 27.999853134155273,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.28281021118164,27.999853134155273",
+  "yandex_url": "https://yandex.com/maps/?text=Feeling Spa Masaj Terapi Salonu&ll=27.999853134155273%2C41.28281021118164&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5a7a7520-f1e8-4c88-b4f9-3e1fee32b434",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Görkem's Resort Hotel",
@@ -1050,7 +1108,7 @@
   "overture_id": "6676a677-7676-458a-a6f4-264b76913e39",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Huzur - Spa Sauna & Masaj Salonu",
@@ -1079,7 +1137,7 @@
   "overture_id": "6ffe19bd-8946-46be-955e-5acdf17654cc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lotus SPA & Sağlıklı Yaşam Merkezi",
@@ -1108,7 +1166,7 @@
   "overture_id": "83d8327f-d0f3-4dc7-bce0-37de1b75d954",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Maximum Sport Hamam",
@@ -1164,7 +1222,7 @@
   "overture_id": "63a20f0e-0fe7-4ab1-8531-3494ba3a87e6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Muratlı Belediye Hamamı",
@@ -1193,7 +1251,36 @@
   "overture_id": "fba494a3-a3c1-4d51-9288-a437479c5318",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Muratlı Belediye Hamamı",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Muratlı, Muratlı",
+  "il": null,
+  "ilce": "Muratlı",
+  "mahalle": null,
+  "telefon": "(0282) 361 65 61",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.173797607421875,
+  "lng": 27.49459457397461,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.173797607421875,27.49459457397461",
+  "yandex_url": "https://yandex.com/maps/?text=Muratlı Belediye Hamamı&ll=27.49459457397461%2C41.173797607421875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b453ed64-f5a1-49c6-9f31-045b0dbadd2a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Muratlı Hamamı",
@@ -1249,7 +1336,7 @@
   "overture_id": "0d43eade-3fb4-4963-8bde-cff5f6ab4917",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Novaluxe Spa&Masaj Silivri",
@@ -1278,7 +1365,7 @@
   "overture_id": "313c5a1d-1604-465a-8c77-5c0f42e389a5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Osmanlı Hamamı",
@@ -1388,7 +1475,7 @@
   "overture_id": "e87da956-f4c0-41ed-a8a7-f3a31b4ada8d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Relax Masaj Salonu Çorlu",
@@ -1417,7 +1504,7 @@
   "overture_id": "df3ccd0c-8bac-404b-89ab-3edbd3626c93",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Relaxtime Sauna&Masaj",
@@ -1446,7 +1533,7 @@
   "overture_id": "5ef221ec-fc13-4a8f-aba4-f05aa9bea55c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rodosto Hamam Spa",
@@ -1503,7 +1590,7 @@
   "overture_id": "d5337062-2cd3-4c28-b24e-d57aba2b6cc2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Royal Spa Merkezi",
@@ -1532,7 +1619,7 @@
   "overture_id": "fabafc03-0dfd-4856-a5f2-1b7e6ea0c13c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Royal masaj salonu",
@@ -1561,7 +1648,7 @@
   "overture_id": "6b5669f8-7939-477d-88da-0985edfa12a7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rüya Masaj ve Spa Salonu",
@@ -1590,7 +1677,7 @@
   "overture_id": "c4834971-0f42-4a70-9fce-72a6af320b57",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Saloon Mehmet Uludoğan",
@@ -1648,6 +1735,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Spaland Masaj Ve Terapi Merkezi",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "gündoğdu turgut mah. derya apt selam ağa sok.",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.97930145263672,
+  "lng": 27.522899627685547,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.97930145263672,27.522899627685547",
+  "yandex_url": "https://yandex.com/maps/?text=Spaland Masaj Ve Terapi Merkezi&ll=27.522899627685547%2C40.97930145263672&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ddb416ea-8766-40a9-8abc-974e08c75159",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Su Terapi Ve Masaj Merkezi",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Cumhuriyet mahallesi filiz Sokak no 7A",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.33109664916992,
+  "lng": 27.979143142700195,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.33109664916992,27.979143142700195",
+  "yandex_url": "https://yandex.com/maps/?text=Su Terapi Ve Masaj Merkezi&ll=27.979143142700195%2C41.33109664916992&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ca4b7890-5a4b-48f2-911b-d453bf007ed7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Taksi Durağı",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -1701,7 +1846,7 @@
   "overture_id": "cc73a01f-2f57-44c0-af07-5b3f9c038449",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tepe Spa Sauna ve Masaj Salonu",
@@ -1730,7 +1875,36 @@
   "overture_id": "e3635d82-cd82-471d-a69b-abff23f869fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Touch Spa Çorlu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Kumyol Caddesi 55, Çorlu",
+  "il": null,
+  "ilce": "Çorlu",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.15998077392578,
+  "lng": 27.798828125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15998077392578,27.798828125",
+  "yandex_url": "https://yandex.com/maps/?text=Touch Spa Çorlu&ll=27.798828125%2C41.15998077392578&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e9ffb7e9-a900-4a6b-a511-46477fb14a3e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trakya Hamamı",
@@ -1758,7 +1932,7 @@
   "fsq_id": "56f84153cd10d68663cd6672",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "be1a577b-2143-499f-8348-0a2c2bf90c11",
   "alt": "spa"
  },
@@ -1791,6 +1965,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "floria masaj salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "reşadiye mah.",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.15910339355469,
+  "lng": 27.801677703857422,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15910339355469,27.801677703857422",
+  "yandex_url": "https://yandex.com/maps/?text=floria masaj salonu&ll=27.801677703857422%2C41.15910339355469&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "87c9a0ed-de7a-484b-8e4a-f776c74f7d52",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "hamam",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -1815,7 +2018,7 @@
   "fsq_id": "50ec4bd7e4b02d45143bc811",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3a225b4f-5e6c-4d64-9e40-7ba6eb7078f6",
   "alt": "spa"
  },
@@ -1844,7 +2047,9 @@
   "fsq_id": "59e2692d4928145bf7e479f6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b3c1aa5d-7a0d-4670-9ace-c248fc9387c5",
+  "alt": "spa"
  },
  {
   "ad": "masör aydin",
@@ -1901,6 +2106,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Çorlu Nur Bayanlara Özel Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Danış Center, Alipaşa Cd. No:2 Kat 5 62, Çorlu",
+  "il": null,
+  "ilce": "Çorlu",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.15847396850586,
+  "lng": 27.807390213012695,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15847396850586,27.807390213012695",
+  "yandex_url": "https://yandex.com/maps/?text=Çorlu Nur Bayanlara Özel Masaj Salonu&ll=27.807390213012695%2C41.15847396850586&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "559525ba-2a03-460d-b0e9-39b21d37800a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Çorlu Relax Masaj Salonu",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -1927,7 +2161,7 @@
   "overture_id": "a5efcff1-bc66-49ac-ad60-17219b4d1839",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Öz Çınar Çorlu Masaj Salonu",
@@ -1956,7 +2190,7 @@
   "overture_id": "b2d44343-473b-4387-941b-477830397c60",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özgür Erkek Kuaförü",
@@ -2039,6 +2273,6 @@
   "overture_id": "5a7faca3-4fe6-41ac-b387-10cbb2ced596",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  }
 ]

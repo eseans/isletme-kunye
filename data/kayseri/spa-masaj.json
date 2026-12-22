@@ -26,7 +26,7 @@
   "overture_id": "2322ae4c-3b6f-4350-beac-4b5bf2bcc266",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Alya Baby Spa Kayseri",
@@ -53,7 +53,7 @@
   "fsq_id": "60e86ae8c9a54619598faacf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c2a9f1e0-0f26-4d06-b94c-73397cdbbf52",
   "alt": "spa"
  },
@@ -114,7 +114,7 @@
   "fsq_id": "5f10c20ef554670e3dff9c28",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d4d414e8-332b-47ce-97cd-07319460586b",
   "alt": "spa"
  },
@@ -202,7 +202,9 @@
   "fsq_id": "6151d946e47b95506413f273",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "877da39c-f0ba-4914-afff-bbb6dd7d3bfb",
+  "alt": "spa"
  },
  {
   "ad": "Clean Spa Masaj",
@@ -236,7 +238,7 @@
   "overture_id": "d27b15e9-e117-4deb-8295-41d031326f99",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Clean Spa • Kayseri",
@@ -304,7 +306,7 @@
   "overture_id": "243b596f-8827-457b-aac0-a1fea048f1e3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dermiss Güzelik Salonu",
@@ -360,7 +362,7 @@
   "overture_id": "5839dfa5-fd5f-4d77-9230-d997fd3dd846",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Duj'da",
@@ -417,6 +419,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Eva Spa & Sport - Kayseri",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Tekin Sk. No:2, Kocasinan",
+  "il": null,
+  "ilce": "Kocasinan",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://evaspamerkezleri.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.723228454589844,
+  "lng": 35.485374450683594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.723228454589844,35.485374450683594",
+  "yandex_url": "https://yandex.com/maps/?text=Eva Spa & Sport - Kayseri&ll=35.485374450683594%2C38.723228454589844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "71f5147a-80d3-415c-9db7-7af70408d788",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Flora Massage & Spa",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -441,7 +472,7 @@
   "fsq_id": "674b6d396c8bf420fcfa1cb5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a2177d65-eac9-427c-86bd-892fe030efe7",
   "alt": "masaj"
  },
@@ -499,7 +530,7 @@
   "overture_id": "f38508e2-0b48-4c9d-92d1-a9746bf7c7ef",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hamamcı Yavuz",
@@ -580,7 +611,7 @@
   "fsq_id": "520dc37611d2faba0a6e4f34",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ceb9f350-179c-496a-9380-014c3216a81e",
   "alt": "spa"
  },
@@ -611,7 +642,36 @@
   "overture_id": "cddfbbca-0ede-4dde-aedc-a09b8d54b206",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "KRAL Termal Kayseri",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "DÜVENÖNÜ MEYDANİ YAZCI APT., Kocasinan",
+  "il": null,
+  "ilce": "Kocasinan",
+  "mahalle": null,
+  "telefon": "(0352) 232 36 56",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.793514251708984,
+  "lng": 35.44855880737305,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.793514251708984,35.44855880737305",
+  "yandex_url": "https://yandex.com/maps/?text=KRAL Termal Kayseri&ll=35.44855880737305%2C38.793514251708984&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c1257314-2649-4a35-86f5-d4ef95665a55",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kardesler Hamami",
@@ -640,7 +700,36 @@
   "overture_id": "54e1873c-da8b-4903-84db-8b55f54785fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Kayseri Escort Aydan",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Fevzi Çakmak, Kocasinan",
+  "il": null,
+  "ilce": "Kocasinan",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.72871398925781,
+  "lng": 35.505916595458984,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.72871398925781,35.505916595458984",
+  "yandex_url": "https://yandex.com/maps/?text=Kayseri Escort Aydan&ll=35.505916595458984%2C38.72871398925781&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "93b2b098-89fb-4ebc-b0c8-d6ca2c16ee74",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kayseri Masaj Salonu",
@@ -669,7 +758,36 @@
   "overture_id": "240d8c03-40b8-4608-9642-47031112b5ff",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Kayseri Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "gömeç iş merkezi Kayseri masaj salonu, Cumhuriyet Mahallesi Millet caddesi, Tennuri Cd. no:29, Melikgazi",
+  "il": null,
+  "ilce": "Melikgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.masajsalonu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.71883010864258,
+  "lng": 35.4899787902832,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.71883010864258,35.4899787902832",
+  "yandex_url": "https://yandex.com/maps/?text=Kayseri Masaj Salonu&ll=35.4899787902832%2C38.71883010864258&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "95f5c497-98ce-451d-a161-abec4cc08a1b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaför Hayal",
@@ -725,7 +843,7 @@
   "overture_id": "ff3f5cc9-3a2c-4cd8-9878-7662abae69f5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "KÖSE SPA&SAUNA CLUB",
@@ -808,7 +926,7 @@
   "overture_id": "578e9ef6-5b93-4918-8ac0-a8d41d8234e4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lavanda Luxury Spa and Beauty",
@@ -866,7 +984,7 @@
   "overture_id": "a6c11697-9332-4906-9464-8d5c2e336089",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mavi Işık",
@@ -922,7 +1040,7 @@
   "overture_id": "3a0c497d-9006-4786-be4a-6b54ae2e1d70",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "NormWay Sağlıklı Yaşam Merkezi",
@@ -1005,7 +1123,36 @@
   "overture_id": "28df3d61-6863-4900-abaa-e60ba1b3401e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Paris Spa ve Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "3854. Cd. 18/A, Kocasinan",
+  "il": null,
+  "ilce": "Kocasinan",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.74577713012695,
+  "lng": 35.50215148925781,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.74577713012695,35.50215148925781",
+  "yandex_url": "https://yandex.com/maps/?text=Paris Spa ve Masaj Salonu&ll=35.50215148925781%2C38.74577713012695&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6b1bbd59-1ee7-4285-b6e6-6c76c6d72859",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sanitas Spa",
@@ -1034,7 +1181,7 @@
   "overture_id": "f4b9ef33-dca7-4ca3-a58b-82b9e6270ea1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Selçuk Hotel Spa",
@@ -1061,7 +1208,7 @@
   "fsq_id": "5150bb84e4b07af15dc3b6a6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4e741660-71d3-461f-ae99-5817555edfd4",
   "alt": "spa"
  },
@@ -1230,7 +1377,7 @@
   "overture_id": "bfac4868-659a-43ed-ad74-81069c88742c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Swan Hotel",
@@ -1486,7 +1633,7 @@
   "overture_id": "053f6da4-eb99-4e45-93f9-f223bd266bb9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ekinciler hamamı",
@@ -1515,7 +1662,7 @@
   "overture_id": "5ad61b20-8163-4867-b968-ecc085463adb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "message",

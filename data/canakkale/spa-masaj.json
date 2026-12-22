@@ -29,7 +29,7 @@
   "fsq_id": "60ab80753c89944566d43adb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9adc45a8-e212-4553-b822-f3a0b52e795e",
   "alt": "spa"
  },
@@ -60,7 +60,7 @@
   "overture_id": "1a09ae7e-274a-4748-9147-fe33e0ad5c24",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Armoni Life Spa & Wellness",
@@ -70,7 +70,7 @@
   "hizmet_ipuclari": [
    "spa"
   ],
-  "adres": "boğaz sokak  eski müze arkasi aktur step altında ",
+  "adres": "Boğaz Sokak 2",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -89,7 +89,7 @@
   "overture_id": "86ea3f58-f1ab-4c6f-8ecc-d4f4f45d647c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Armoni Life Spa & Wellness",
@@ -145,7 +145,9 @@
   "fsq_id": "5fa897bc7f269169037f4bce",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "3b2d0909-1e5d-464a-b743-41bdc1e2b6ee",
+  "alt": "spa"
  },
  {
   "ad": "Artemis Sağlıklı Yaşam Merkezi",
@@ -258,7 +260,7 @@
   "overture_id": "0649e3e9-279e-40b4-8a70-2e65f1dde079",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Berna'nın Yeri",
@@ -314,7 +316,7 @@
   "overture_id": "bbb1c140-9ccf-42f3-9af2-9aa937886f71",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Biga Belediye Hamamı",
@@ -370,7 +372,7 @@
   "overture_id": "c2f4de21-6d10-404e-8270-d268daf67751",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Derin Spa Biga",
@@ -455,7 +457,7 @@
   "overture_id": "c4e57df4-0b53-435c-93b1-55161fe9ef6d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ezine Seferşah Hamamı",
@@ -565,7 +567,7 @@
   "overture_id": "0158bbc5-f9f0-436e-a374-696d83eb5872",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hattuşa Fitness Center",
@@ -675,7 +677,36 @@
   "overture_id": "04b434b1-2d38-4955-b488-142014e10ed7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Kolin Hotel SPA",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Çanakkale Kolin Hotel",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0286) 218 08 08",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.113487243652344,
+  "lng": 26.406557083129883,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.113487243652344,26.406557083129883",
+  "yandex_url": "https://yandex.com/maps/?text=Kolin Hotel SPA&ll=26.406557083129883%2C40.113487243652344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6049f371-3ab8-4540-9a5e-1f74fba88596",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "La Luz Spa Bozcaada",
@@ -704,7 +735,7 @@
   "overture_id": "2e222de1-8d30-4b6e-ac0b-90d048259ecf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Life Spa Center",
@@ -815,7 +846,7 @@
   "overture_id": "685c62d7-19ee-474b-9b5b-71d0f302fbb7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mel Bebek Spa",
@@ -953,7 +984,7 @@
   "overture_id": "cfa2b66a-f0c3-4f24-8100-6adfccd678bf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pure Baby Spa&Care Biga",
@@ -982,7 +1013,7 @@
   "overture_id": "bc1e9bd8-430e-4dcf-b5ed-6ae059e84d5c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rezone Health & Oxygen Hotel",
@@ -1151,7 +1182,7 @@
   "fsq_id": "5f4537eeea57343a3ecb2325",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "654d2ef9-a39f-4a5e-87dd-6898245dcbf7",
   "alt": "spa"
  },
@@ -1235,7 +1266,7 @@
   "fsq_id": "537757b8498e50bda366cbb1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c05d7cd4-c7da-4fd1-b01c-d4d0a25f18b3",
   "alt": "spa"
  },
@@ -1294,7 +1325,36 @@
   "overture_id": "7c7b9c43-3e98-4d60-b62c-e5de1438c8fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "VIP Zena Spa (Masaj) Salonu - Çanakkale Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Mehmet Çavuş Sk. No:47",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.141944885253906,
+  "lng": 26.404184341430664,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.141944885253906,26.404184341430664",
+  "yandex_url": "https://yandex.com/maps/?text=VIP Zena Spa (Masaj) Salonu - Çanakkale Masaj Salonu&ll=26.404184341430664%2C40.141944885253906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6065d84c-062d-4be4-b277-1d3b03199315",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Venüs Spa Ve Masaj",
@@ -1321,7 +1381,7 @@
   "fsq_id": "5f5bded74c32fa05fc640a8c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "48bad41b-5d1e-4ee9-9e7a-322da2cc8cfd",
   "alt": "spa"
  },
@@ -1352,7 +1412,7 @@
   "overture_id": "8edb3857-af6b-4f01-bcfd-2af79cb72a5d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "hantekin spa",
@@ -1405,10 +1465,10 @@
   "yandex_url": "https://yandex.com/maps/?text=lapseki Hamamı&ll=26.685914993286133%2C40.3454475402832&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "a4923602-8cb9-4958-9112-8c23bd21a561",
+  "overture_id": "f394ed81-aedd-4fe5-86ad-94729f7760f3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "newlife",
@@ -1520,7 +1580,7 @@
   "overture_id": "84c4b255-7c36-4a01-9723-1c66ac8339b9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çan termal",
@@ -1549,7 +1609,7 @@
   "overture_id": "21f1a2df-8d6b-487e-9580-0368cacbd928",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çan termal",
@@ -1579,6 +1639,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "Çan termal",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "çan, Çan",
+  "il": null,
+  "ilce": "Çan",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.gazeteas.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.025150299072266,
+  "lng": 27.04435920715332,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.025150299072266,27.04435920715332",
+  "yandex_url": "https://yandex.com/maps/?text=Çan termal&ll=27.04435920715332%2C40.025150299072266&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "42b95126-acee-4fb9-836c-0acc83005c8d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çanakkale Anka Spa Ve Masaj Salonu",
@@ -1641,7 +1730,7 @@
   "overture_id": "03e6f2dc-688a-44a8-bb63-e3e3cf0593fd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çanakkale Lotus Spa & Wellness",
@@ -1670,7 +1759,7 @@
   "overture_id": "5455e877-f507-44e4-88e1-4948149d8e46",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çanakkale Lotus Spa & Wellness",
@@ -1699,7 +1788,36 @@
   "overture_id": "8fa556df-2413-41d6-882e-32325319c924",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Çanakkale Lotus Spa & Wellness",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Kutlu Sokak 8",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.canakkaleankagroup.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.14788818359375,
+  "lng": 26.40372657775879,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.14788818359375,26.40372657775879",
+  "yandex_url": "https://yandex.com/maps/?text=Çanakkale Lotus Spa & Wellness&ll=26.40372657775879%2C40.14788818359375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f2afdafc-c71a-4e10-ba3f-d72d9ba8d3fc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çanakkale Nefes Yoga Masaj Merkezi",
@@ -1728,7 +1846,7 @@
   "overture_id": "72447e7b-2008-4f81-a7d7-1ae6a26552ec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çayırlı Motel",

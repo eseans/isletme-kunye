@@ -136,7 +136,7 @@
   "overture_id": "580162c0-21ae-4903-9b75-469bd4711d1f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ayancık Öğretmen Evi",
@@ -192,7 +192,7 @@
   "overture_id": "4fb121c9-75cc-4b6a-9700-c8d9e84702b7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ekizoğlu Sürücü Kursu",
@@ -248,7 +248,7 @@
   "overture_id": "d4db68f3-b94f-4080-9396-8df68f3de319",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gerze Bilgin Sürücü Kursu",
@@ -331,7 +331,7 @@
   "overture_id": "eef00d34-a920-4e8f-9244-0bb2fc50ca08",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sinop Amerikanca Kültür Yabancı Dil Kursu",
@@ -358,7 +358,7 @@
   "fsq_id": "6323025811d53362784780db",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "70dca514-437e-4feb-8771-6e5f6d138534",
   "alt": "dil-kursu"
  },
@@ -416,7 +416,7 @@
   "overture_id": "18ae6bde-b5a4-4030-8e19-bc64cb605dec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sinop Spastik Çocuklar Derneği Özel İlk Evim Rehabilitasyon Merkezi",
@@ -445,7 +445,7 @@
   "overture_id": "97fad275-fa79-4c76-a43e-4df690e57ce8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sinop Sürücü Kursu",
@@ -473,7 +473,7 @@
   "fsq_id": "51beeb62498e541eb11d6fd4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "de3d7a45-2379-49ba-9ec8-b67dd01a2f7b",
   "alt": "surucu-kursu"
  },
@@ -504,7 +504,7 @@
   "overture_id": "f2d98c81-bb33-4ed7-b5af-8ce02f6e523c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yakakent Müzik Atölyesi",
@@ -533,7 +533,7 @@
   "overture_id": "438ccbf2-78e8-42b1-90fc-8cf894bfa8ef",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Rota Sürücü Kursu",
@@ -562,7 +562,7 @@
   "overture_id": "6feb4ab5-0330-4eff-bf71-f19a5953d47a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "fine arts classical music practice rooms",
@@ -621,6 +621,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "sinop damla etüt merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Batur Caddesi 2",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0368) 260 28 00",
+  "web": "http://www.sinopdamlaetut.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 42.0256233215332,
+  "lng": 35.14881134033203,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=42.0256233215332,35.14881134033203",
+  "yandex_url": "https://yandex.com/maps/?text=sinop damla etüt merkezi&ll=35.14881134033203%2C42.0256233215332&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "4d0cf08c-84a2-4efa-a575-16320e0984c8",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "sinop sürücü kursu 0532 376 47 07 Şerafettin TÜTÜNCÜ",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -674,6 +703,6 @@
   "overture_id": "5ce90754-e6ee-467c-8495-fe5191069fca",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  }
 ]

@@ -134,7 +134,7 @@
   "overture_id": "806fe736-c6f1-48ea-80a5-e961309d5f99",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "D&D Güzellik Merkezi",
@@ -215,7 +215,9 @@
   "fsq_id": "599d94b88194fc5c6dd4a4cd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "00062b67-b3ec-4a22-a453-dc08066d8af6",
+  "alt": "tirnak"
  },
  {
   "ad": "Ecem Kuaför ve Güzellik Merkezi",
@@ -490,8 +492,9 @@
   "fsq_id": "5c6187b8061b51002caa1ac1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "ce8b5569-7d39-4929-8093-e8ca1c32e8be"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ce8b5569-7d39-4929-8093-e8ca1c32e8be",
+  "alt": "tirnak"
  },
  {
   "ad": "Hilss Group",
@@ -630,6 +633,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "M.Y Profesyonel Güzellik",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Borsa Sk. Özbarış Apt Kat:1 Daire:7",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.59973907470703,
+  "lng": 43.09465408325195,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.59973907470703,43.09465408325195",
+  "yandex_url": "https://yandex.com/maps/?text=M.Y Profesyonel Güzellik&ll=43.09465408325195%2C40.59973907470703&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "413d0df5-96d9-4620-833c-f7eefa06b61d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Mira Güzellik salonu",
   "sektor": "guzellik-salonu",
   "kategori": "guzellik-salonu",
@@ -682,7 +714,7 @@
   "fsq_id": "54e0727b498e1f5a17cc741c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "736079ce-a732-4b71-af45-eaaa412e0160"
  },
  {

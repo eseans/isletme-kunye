@@ -53,7 +53,7 @@
   "overture_id": "dfecfcdf-ccc8-4fd9-8b76-0d0db5e0d38e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Anatolia Sport & Spa Center",
@@ -107,7 +107,7 @@
   "fsq_id": "4f886c11be77b15e3a5ea1a1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "40ed4eca-b578-473f-860e-7d8efbb20b69",
   "alt": "spa"
  },
@@ -302,7 +302,7 @@
   "overture_id": "2ca9d7a3-5430-4f5b-8fcc-68f70a38886f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bulut Erkek Kuaförü",
@@ -358,7 +358,7 @@
   "overture_id": "efc65c57-f339-4686-b88c-65fbd0347012",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "EKG",
@@ -478,7 +478,9 @@
   "fsq_id": "65156424a50e3201ad8fb7fb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "3727c679-6a40-4a3c-8bcc-ef8e8db7280e",
+  "alt": "spa"
  },
  {
   "ad": "Fındık Masaj Salonu",
@@ -505,7 +507,7 @@
   "fsq_id": "625191de63cf257a892a9bc9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cdc75c89-fdeb-4f04-b0f8-7b602a88db4f",
   "alt": "masaj"
  },
@@ -536,7 +538,7 @@
   "overture_id": "7da517a8-627a-4f87-a702-202b33fcedb9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hipokrat Aktif Yaşam Merkezi",
@@ -565,7 +567,7 @@
   "overture_id": "f0979c19-5cc8-4753-912c-4dc7a5972ed9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kardeşler Hamam Sauna Hamam",
@@ -594,7 +596,7 @@
   "overture_id": "64466d11-e6f9-4e9d-a473-5a1b320dac18",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Level Spa",
@@ -623,7 +625,7 @@
   "overture_id": "c95d30ae-3711-4df1-aeec-a486647d4d79",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Livelife Spa Masaj",
@@ -650,7 +652,38 @@
   "fsq_id": "5ef4a9ea8ad2500008fdc1a8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b10e9971-054e-4d2a-ac82-75ad6882c8d4",
+  "alt": "spa"
+ },
+ {
+  "ad": "Ordu Lotus Masaj Salonu Spa",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Adalet Cd. no:1/A, Altınordu",
+  "il": null,
+  "ilce": "Altınordu",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.972923278808594,
+  "lng": 37.91168975830078,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.972923278808594,37.91168975830078",
+  "yandex_url": "https://yandex.com/maps/?text=Ordu Lotus Masaj Salonu Spa&ll=37.91168975830078%2C40.972923278808594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "31e3a715-4cbb-4bb6-b05c-92e41fdec7ff",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ordu Masaj Salonu",
@@ -679,7 +712,7 @@
   "overture_id": "c4cd024c-66b8-43f2-b4b0-94c96a0d94fe",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ordu Yalı Hamamı",
@@ -707,7 +740,7 @@
   "fsq_id": "52f10d3b498ee02734cc14af",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "64dd2550-6ef0-4b8a-9f42-e8716c43bbc8",
   "alt": "spa"
  },
@@ -738,7 +771,7 @@
   "overture_id": "8ea489ab-e291-4b47-b67d-e7dd66da5b4b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ProMass Masaj ve Manuel Terapi Merkezi",
@@ -767,7 +800,7 @@
   "overture_id": "ab5ec325-c514-405b-81b2-62e9d4724dc3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rio Spa Merkezi",
@@ -796,7 +829,36 @@
   "overture_id": "fd0ec7cf-ef59-4b43-89b5-f35910e691ed",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Rosalinda masaj salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Anadolu Sk. No:11, Fatsa",
+  "il": null,
+  "ilce": "Fatsa",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.rosalindaspa.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.033294677734375,
+  "lng": 37.49451446533203,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.033294677734375,37.49451446533203",
+  "yandex_url": "https://yandex.com/maps/?text=Rosalinda masaj salonu&ll=37.49451446533203%2C41.033294677734375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c2696e88-4d82-4760-ae6a-a162720bfbf8",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Royal Spa",
@@ -830,7 +892,7 @@
   "fsq_id": "5dac36764c402d000765c7e6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "772253cc-cb3c-4617-91bd-2f95a6d2a8d1",
   "alt": "spa"
  },
@@ -940,7 +1002,7 @@
   "fsq_id": "5bb5c9c8666116002ca717d4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2894ce4f-e6f7-43ce-8262-bd19252b062c",
   "alt": "spa"
  },
@@ -1027,6 +1089,6 @@
   "overture_id": "8fcc06ae-c8de-4a92-9240-dbec4de56355",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  }
 ]

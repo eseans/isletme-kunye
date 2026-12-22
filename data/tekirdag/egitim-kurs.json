@@ -55,7 +55,7 @@
   "overture_id": "64dfb61b-16c8-42ce-a6fe-99a559d9cbac",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Academix Yurtdisi Egitim Danismanlik",
@@ -84,7 +84,7 @@
   "overture_id": "a1a40095-cbde-4d8f-b63a-6284b657b722",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Academix Çorlu",
@@ -112,7 +112,7 @@
   "fsq_id": "58fb3fc49ec3990cbc6a46e3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d1eb3026-52e5-4c4a-bb05-98c7a3e90e05",
   "alt": "dil-kursu"
  },
@@ -175,7 +175,7 @@
   "overture_id": "04a5fd65-0378-4639-b5d2-fecf15b5d1d2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
@@ -205,7 +205,7 @@
   "overture_id": "d633dcaf-c373-4920-bed9-d604050ffb0f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Amerikan Kültür Yabancı Dil Kursu",
@@ -214,12 +214,12 @@
   "hizmet_ipuclari": [
    "52e81612bcbc57f1066b7a48"
   ],
-  "adres": null,
+  "adres": "Kızılay Cd. No:7, Süleymanpaşa",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0282) 260 02 01",
+  "web": "http://www.akdtekirdag.com/bursluluk-sinavi-basvurusu",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -232,7 +232,9 @@
   "fsq_id": "59b1044095da0c6a44b92491",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "c3cfbba5-f6cb-4c7b-88a0-9c7a35e99a79",
+  "alt": "dil-kursu"
  },
  {
   "ad": "Arda Production&Zafer Music",
@@ -315,7 +317,7 @@
   "overture_id": "58cd6c70-f1df-43f9-819d-07130490e6c5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Artı Sanat Dans Ve Müzik Kursu",
@@ -372,7 +374,7 @@
   "overture_id": "e48b06a3-7eaa-4063-80f6-95bbde33af8e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aydoğan Sürücü Kursu",
@@ -457,6 +459,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Başarı Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Saray Ayaspaşa Mahallesi Çerkezköy Caddesi No:116/A, Saray",
+  "il": null,
+  "ilce": "Saray",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.43867492675781,
+  "lng": 27.917943954467773,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.43867492675781,27.917943954467773",
+  "yandex_url": "https://yandex.com/maps/?text=Başarı Sürücü Kursu&ll=27.917943954467773%2C41.43867492675781&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "33e72e2a-fc51-4b70-9541-1cf769705649",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Bilse Akademi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -535,7 +566,7 @@
   "fsq_id": "5b2baf105f68b9002ca1adc4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "59018417-6d11-46eb-b71c-a91cffbd50ab",
   "alt": "dil-kursu"
  },
@@ -566,7 +597,7 @@
   "overture_id": "31df9564-978d-4944-bfcd-7ccffa7ded65",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Britishline Dil Okulları",
@@ -622,7 +653,7 @@
   "overture_id": "d74b4adb-c99a-451f-a2f2-538aa8f5ebb5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Büyükkarıştıran Dans Stüdyosu",
@@ -705,7 +736,7 @@
   "overture_id": "610d62e3-3c64-4113-99b3-a0f01edf9b33",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Cambridge Yabancı Dil Kursu",
@@ -761,7 +792,7 @@
   "overture_id": "9a0d0d16-7dbd-4be3-9a16-2e3735210198",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Corlu Ozel Onder Surucu Kursu",
@@ -790,7 +821,7 @@
   "overture_id": "334b33ac-e1c4-4afd-be72-ccb5cc14725d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Crazy lesson",
@@ -845,7 +876,7 @@
   "fsq_id": "603754f0f90ecb573653acc7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "77271865-9ac9-47ae-9ec0-476849ded9a7",
   "alt": "surucu-kursu"
  },
@@ -957,7 +988,7 @@
   "overture_id": "36fee37d-ec7f-4cb3-9df4-a5315b47daca",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Department of Foreign Languages ",
@@ -1011,7 +1042,7 @@
   "fsq_id": "534f4d9b11d25222f2b020f1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "90d10564-2a09-45a1-927b-7cc84b56185f",
   "alt": "surucu-kursu"
  },
@@ -1043,6 +1074,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Duyguda Koçluk",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Orta, Eski Cami, Hükümet Cd. Kat:5 No:512, Süleymanpaşa",
+  "il": null,
+  "ilce": "Süleymanpaşa",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://duygudakocluk.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.97842025756836,
+  "lng": 27.513479232788086,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.97842025756836,27.513479232788086",
+  "yandex_url": "https://yandex.com/maps/?text=Duyguda Koçluk&ll=27.513479232788086%2C40.97842025756836&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "85d0b3b8-17ac-476f-8159-7d305616a221",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Dünya Müzik Etüd Merkezi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -1067,7 +1127,9 @@
   "fsq_id": "52e92e8d498ee0d5050109bd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "bf22abf9-fea4-48b8-8ed2-318328e4c06d",
+  "alt": "muzik"
  },
  {
   "ad": "Efsane Dans ve Sahne Sanatları Akademisi",
@@ -1150,7 +1212,7 @@
   "overture_id": "90dc7c9d-8d84-484e-90a2-25a4ea65a524",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "English Station",
@@ -1263,7 +1325,7 @@
   "fsq_id": "5579ca3b498e467ddf81d333",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e7493c23-b10b-4491-bc3d-aa030cc22083",
   "alt": "dil-kursu",
   "logo": "https://www.englishtime.com/svg/logorenkli.svg"
@@ -1322,7 +1384,7 @@
   "overture_id": "aa33c971-1e56-4579-9240-50dbf3cc31bf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ertan Surucu Kursu",
@@ -1351,7 +1413,7 @@
   "overture_id": "2e90c0f3-5219-4ee1-9817-3f8d4be611ac",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fark Sürücü Kursu Kapaklı",
@@ -1380,7 +1442,7 @@
   "overture_id": "a76c78a9-5d93-44b8-ad34-689579a8582a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "GRL - Recording Studio",
@@ -1465,7 +1527,7 @@
   "overture_id": "ae7def3a-d993-4038-a898-a70b6271051c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Güzel Sanatlar Lisesi",
@@ -1493,6 +1555,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Hicran Demir Eğitim Danışmanlık",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Muhittin mahallesi fikir sokak no 25 kat 2 ofis 11, Çorlu",
+  "il": null,
+  "ilce": "Çorlu",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.155303955078125,
+  "lng": 27.812883377075195,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.155303955078125,27.812883377075195",
+  "yandex_url": "https://yandex.com/maps/?text=Hicran Demir Eğitim Danışmanlık&ll=27.812883377075195%2C41.155303955078125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d25b0d73-e0c4-4f02-b651-57037f10f6f4",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hüseyin Ercan Src Kursu",
@@ -1575,7 +1666,7 @@
   "overture_id": "eb86412c-1af4-4086-a0ae-7c97e718008f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "KAAN SÜRÜCÜ KURSU Motorsiklet Eğitim Parkuru",
@@ -1629,7 +1720,7 @@
   "fsq_id": "59f846e88c812a14a8744a1c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "dbb72041-2455-459b-974d-0eae19f41711",
   "alt": "surucu-kursu"
  },
@@ -1687,7 +1778,7 @@
   "overture_id": "3b24512b-ec35-4cf2-a84d-a992ce9d924c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kaan Sürücü Kursu Motorsiklet Eğitim Alanı",
@@ -1741,7 +1832,7 @@
   "fsq_id": "54953ad6498e3b3acb9efdf2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "50b0d6ce-1e22-441f-80bc-eff84c3cb83d",
   "alt": "dil-kursu"
  },
@@ -1772,7 +1863,7 @@
   "overture_id": "e6f7b03e-4d86-441e-a534-b03c2cebf3c7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kapaklı Yavuz SRC Kursu",
@@ -1801,7 +1892,7 @@
   "overture_id": "e0c1f758-4d50-4592-ae37-139a342e9d3d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karanfil Müzik&Organizasyon",
@@ -1857,7 +1948,7 @@
   "overture_id": "bc00c6c7-ac58-47aa-9525-27f61ded5725",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kırmızı İngilizce Dil Okulu",
@@ -1884,7 +1975,7 @@
   "fsq_id": "5aafe118c47cf90b3d055ca3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e6be7ba2-646c-4c8e-b95b-dd9dd5df1c99",
   "alt": "dil-kursu"
  },
@@ -2078,7 +2169,7 @@
   "overture_id": "c7ed094a-6c55-419b-a433-04ff98747e4f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mavi Nota Bale ve Dans Okulu",
@@ -2105,7 +2196,7 @@
   "fsq_id": "4fc78813e4b04e646d4e2426",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3245317b-36ed-4075-accf-a8eb4594005c",
   "alt": "dans"
  },
@@ -2136,7 +2227,7 @@
   "overture_id": "ea638e99-dbfc-4c44-8a0c-eedd9f24c315",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Meloğlu Müzik Merkezi",
@@ -2165,7 +2256,7 @@
   "overture_id": "c835a69d-1bc2-4420-a4e9-aedc94b2e8a2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mera Club",
@@ -2221,7 +2312,7 @@
   "overture_id": "d23c61ff-8235-442e-9608-bd35c9e1ed90",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Modern Sanat Merkezi",
@@ -2250,7 +2341,7 @@
   "overture_id": "1e8cf7a9-67ef-4120-bcaa-138011875f1f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Motif Müzik",
@@ -2279,7 +2370,7 @@
   "overture_id": "51537dce-a388-4483-a598-057847074bc2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mt Öz Kapaklı Sürücü Kursu",
@@ -2308,7 +2399,7 @@
   "overture_id": "9d34c96d-a238-4064-bfdf-da46a10b2212",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mt Öz Kapaklı Sürücü Kursu",
@@ -2337,7 +2428,7 @@
   "overture_id": "8de33368-d661-4dfd-b9ce-e97bf52d50e3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Murat Src & Sürücü Kursu",
@@ -2366,7 +2457,7 @@
   "overture_id": "b6dc27f0-4379-4607-89e2-1db67b5a7f1f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Murat Surucu and Psikoteknik",
@@ -2395,7 +2486,7 @@
   "overture_id": "1e532bb3-0c09-492b-8b8c-458548458360",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mürefte Düğün Sarayı",
@@ -2507,7 +2598,7 @@
   "overture_id": "2e490232-a2c0-419e-94c5-794f716c297f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Niggalar",
@@ -2563,7 +2654,7 @@
   "overture_id": "0ae42e77-d4a5-4f40-8e46-a6ab5fb9823c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Niralist Sanat Akademi",
@@ -2592,7 +2683,7 @@
   "overture_id": "a92f1e13-4294-488b-a7ba-d5d9235a78e8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Odak Dil Kursu Çorlu",
@@ -2602,7 +2693,7 @@
   "hizmet_ipuclari": [
    "language_school"
   ],
-  "adres": "Eski Bağlar Cd., Çorlu",
+  "adres": "Eski Bağlar Cd. 13A, Çorlu",
   "il": null,
   "ilce": "Çorlu",
   "mahalle": null,
@@ -2621,7 +2712,36 @@
   "overture_id": "2ff78dd8-03b2-4446-a1eb-d2dc2d62999d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Oxford Language Course",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "İsmetpaşa Mahallesi Levent Caddesi Tekzen Üstü Kat:1, Kapaklı Tekirdağ",
+  "il": null,
+  "ilce": "Kapaklı Tekirdağ",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.31928253173828,
+  "lng": 27.97748374938965,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.31928253173828,27.97748374938965",
+  "yandex_url": "https://yandex.com/maps/?text=Oxford Language Course&ll=27.97748374938965%2C41.31928253173828&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1accecf8-92f4-4b48-b845-5d8aaf9f74c9",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel Corlu Ugur Ve Deniz Kisisel Gelisim Kursu",
@@ -2650,7 +2770,7 @@
   "overture_id": "3270caf6-c0b4-44d1-9e54-a6ceee6b5992",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel Masalaci Sulun Egitim",
@@ -2665,7 +2785,7 @@
   "ilce": "Silivri",
   "mahalle": null,
   "telefon": "(0212) 727 18 09",
-  "web": null,
+  "web": "http://www.masalacianaokulu.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -2679,7 +2799,7 @@
   "overture_id": "6c86bfac-c736-4398-93c1-9710d91547ba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pera Akademi",
@@ -2855,7 +2975,7 @@
   "overture_id": "8eb6fb6e-981b-418d-9a40-63dfd961f955",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Silivri Başarı Etüt Merkezi",
@@ -2884,7 +3004,36 @@
   "overture_id": "d4f4904c-7c26-4dcd-913a-6978a6863059",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Silivri Müzik Akademi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Silivri Eski sanayinin bulunduğu bölgede, Süleyman Özer Sk., Silivri",
+  "il": null,
+  "ilce": "Silivri",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.muzisyenakademi.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.07685852050781,
+  "lng": 28.24481201171875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.07685852050781,28.24481201171875",
+  "yandex_url": "https://yandex.com/maps/?text=Silivri Müzik Akademi&ll=28.24481201171875%2C41.07685852050781&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1c408651-e687-44ad-81f7-7f4c50897dbf",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sormageç Sürücü Kursları",
@@ -2913,7 +3062,7 @@
   "overture_id": "e8eecf90-39f7-457b-8111-d66a751c021c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Special Course Driver Uras",
@@ -2942,7 +3091,7 @@
   "overture_id": "0647eeff-cc7b-4f5a-a1c6-d207eaa2cf88",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "SİLİVrİ PsİKoteknİK",
@@ -2971,7 +3120,7 @@
   "overture_id": "5ac6c2dd-931c-43f1-a154-fcca6fa3a5de",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "TEKIRDAĞ PSIKOTEKNİK MERKEZİ",
@@ -2998,7 +3147,38 @@
   "fsq_id": "694cd6f4bdd7ef52a080310a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "07a846ab-296f-489e-9b2e-bca3e8272e5a",
+  "alt": "surucu-kursu"
+ },
+ {
+  "ad": "Tangotekirdağ",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Süleymanpaşa",
+  "il": null,
+  "ilce": "Süleymanpaşa",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.986209869384766,
+  "lng": 27.548742294311523,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.986209869384766,27.548742294311523",
+  "yandex_url": "https://yandex.com/maps/?text=Tangotekirdağ&ll=27.548742294311523%2C40.986209869384766&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9ea545f9-8704-4ff6-a7e9-542cbe0e676e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tekirdağ English Time",
@@ -3027,7 +3207,36 @@
   "overture_id": "c5cdb0fe-2509-4cb3-8e8a-08b219dd4e14",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Tekirdağ English Time",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "ilkbahar sokak No:1/3, Süleymanpaşa",
+  "il": null,
+  "ilce": "Süleymanpaşa",
+  "mahalle": null,
+  "telefon": "(0282) 261 06 99",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.98386001586914,
+  "lng": 27.56101417541504,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.98386001586914,27.56101417541504",
+  "yandex_url": "https://yandex.com/maps/?text=Tekirdağ English Time&ll=27.56101417541504%2C40.98386001586914&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9e9779e0-9df7-4191-a271-61deaf8fffab",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tekirdağ Erdoğanlar Sürücü Kursu",
@@ -3056,7 +3265,7 @@
   "overture_id": "e0feef73-7943-4bc3-8797-acdc255c2b75",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tekirdağ Olimpik Yüzme Havuzu, Fitness Center & Sauna",
@@ -3146,7 +3355,7 @@
   "fsq_id": "64c3b9a09148bd4bef1e44eb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4dde193a-afea-47ca-b4c9-1963034d3582",
   "alt": "dil-kursu"
  },
@@ -3231,7 +3440,36 @@
   "overture_id": "05511bfc-4a7c-4bc1-bee7-0e765bf753e3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Trakya Folklor Kulübü",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Karakılıç Sokak 2, Çerkezköy",
+  "il": null,
+  "ilce": "Çerkezköy",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://trakyafolklorkulubu.org/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.97709655761719,
+  "lng": 27.503896713256836,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.97709655761719,27.503896713256836",
+  "yandex_url": "https://yandex.com/maps/?text=Trakya Folklor Kulübü&ll=27.503896713256836%2C40.97709655761719&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d8d60628-a587-4cfa-ab89-05ef292bea1a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trakya Sanat Akademisi",
@@ -3259,7 +3497,7 @@
   "fsq_id": "5245b77d11d2bb4e5dd65fa0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e2759005-9267-41f0-9941-a102c74aa862",
   "alt": "dans"
  },
@@ -3345,7 +3583,7 @@
   "overture_id": "9b6a0241-d6ae-4f4a-8bb0-36f68b5087cb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uyar SRC Psikoteknik",
@@ -3374,7 +3612,36 @@
   "overture_id": "c464144e-1221-4899-9421-666276df38b5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Uzm. Deniz Güneş",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Hüsmen Kalfa Sokak 5, Çorlu",
+  "il": null,
+  "ilce": "Çorlu",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.161128997802734,
+  "lng": 27.798036575317383,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.161128997802734,27.798036575317383",
+  "yandex_url": "https://yandex.com/maps/?text=Uzm. Deniz Güneş&ll=27.798036575317383%2C41.161128997802734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7b9704f9-325d-40b2-90eb-ccc004ecdb5e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Whıte Castle",
@@ -3486,7 +3753,7 @@
   "overture_id": "7d945ecb-a8ee-4c13-81e1-c6a1e23de078",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yargı Akademi",
@@ -3542,7 +3809,7 @@
   "overture_id": "79a0c7c2-d2bf-4ddc-95d6-bf3ec89ee628",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yavuz Ehliyet Çerkezköy",
@@ -3571,7 +3838,7 @@
   "overture_id": "5ecf1d66-295f-449f-9a59-dd6eb620aa65",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yavuz Ehliyet Çerkezköy",
@@ -3600,7 +3867,7 @@
   "overture_id": "cec4c6c0-9c13-4b90-858f-b6cc391c897d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yavuz Sürücü Kursu",
@@ -3629,7 +3896,7 @@
   "overture_id": "e5a21d98-610c-4a0c-8924-413c49a7339b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Avrupa Ergene Sürücü Kursu",
@@ -3658,7 +3925,7 @@
   "overture_id": "996b5b30-de8e-4eb5-99d7-bcbfd9fad3a1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Avrupa Çorlu Sürücü Kursu",
@@ -3687,7 +3954,7 @@
   "overture_id": "9cba5c90-7b67-49c6-8279-96caf571b536",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yörünge Satranç Spor Kulübü",
@@ -3745,7 +4012,36 @@
   "overture_id": "3077c1f4-261e-4826-baaa-452f846fc2ae",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Yükselen Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Şeref Paşa Sk. no:73, Süleymanpaşa",
+  "il": null,
+  "ilce": "Süleymanpaşa",
+  "mahalle": null,
+  "telefon": "(0282) 260 27 77",
+  "web": "http://yukselis.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.97737503051758,
+  "lng": 27.50432586669922,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.97737503051758,27.50432586669922",
+  "yandex_url": "https://yandex.com/maps/?text=Yükselen Sürücü Kursu&ll=27.50432586669922%2C40.97737503051758&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "794c5638-579f-43a7-8106-4ff1d79a16df",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yılmaz İş Makineleri Operatörlük Kursu",
@@ -3774,7 +4070,7 @@
   "overture_id": "2a1a4bf4-79c7-4ae5-b32b-6995be873ed5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Zirve Dans Akdemi",
@@ -3801,8 +4097,8 @@
   "fsq_id": "50fd4660e4b03e4eb4589f25",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "c00525ce-e42d-4bbf-a7f5-367470f119ea",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4dc557f8-6af2-4de7-b0c4-6f0f95528800",
   "alt": "dans"
  },
  {
@@ -3940,7 +4236,7 @@
   "overture_id": "9aabf6dd-10ea-40f1-ad07-86191ce3ff39",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://nilegitimkurumlari.com/wp-content/uploads/2022/05/cropped-nilegitim-logo.png"
  },
  {
@@ -3970,7 +4266,7 @@
   "overture_id": "a62efbcf-1a72-4aed-9537-e51583bf5e9d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çorlu American Vip Dil Kursu",
@@ -4004,7 +4300,7 @@
   "overture_id": "66049143-cfda-4fc8-86a1-d05c9e36bc6f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://americanvip.com.tr/upload/settings/logo.webp"
  },
  {
@@ -4034,7 +4330,7 @@
   "overture_id": "89c22619-3043-4876-b766-5f1f77832a53",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çorlu Halk Eğitim Müdürlüğü - Almanca Dil Kursu",
@@ -4061,7 +4357,7 @@
   "fsq_id": "584977ec3e88356eebadd05c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "089e0172-a8df-46d3-a03b-a23c2889d934",
   "alt": "dil-kursu"
  },
@@ -4092,7 +4388,7 @@
   "overture_id": "c93471de-1be6-49e0-97f8-c077176590e6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çorlu Nil src 5 Kursu (ADR Kursu)",
@@ -4121,7 +4417,7 @@
   "overture_id": "cf741729-acf0-4fad-a63e-5f4a86a6c372",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çorlu Özel Direksiyon Dersi",
@@ -4150,7 +4446,7 @@
   "overture_id": "be203e87-7d90-4d05-b2a8-97af029f7282",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çorlu İngiliz Kültür",
@@ -4179,7 +4475,36 @@
   "overture_id": "23aae70a-2bb6-40c9-907e-6b10b988592c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Çorlu İngiliz Kültür",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Çamlıbel Caddesi 3, Çorlu",
+  "il": null,
+  "ilce": "Çorlu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://corluingilizkultur.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.15852355957031,
+  "lng": 27.830646514892578,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.15852355957031,27.830646514892578",
+  "yandex_url": "https://yandex.com/maps/?text=Çorlu İngiliz Kültür&ll=27.830646514892578%2C41.15852355957031&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "84595949-c122-4653-aedb-915a12b10302",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Öz Dilay Sürücü Kursu",
@@ -4208,7 +4533,7 @@
   "overture_id": "9471c75f-c404-47ee-813f-35d8280ad89f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Akademik Sürücü Kursu",
@@ -4237,7 +4562,7 @@
   "overture_id": "ff0b0aae-0952-4207-8727-f011f7e54e3f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Aktif Lisans Yabancı Dil Kursu",
@@ -4266,7 +4591,36 @@
   "overture_id": "40054142-c12c-4f14-9628-d4160268a8c4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Özel Beşinci Vites Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Kıbrıs Caddesi 25/1, Kapaklı",
+  "il": null,
+  "ilce": "Kapaklı",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.instagram.com/besincivites/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.33245086669922,
+  "lng": 27.976673126220703,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.33245086669922,27.976673126220703",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Beşinci Vites Sürücü Kursu&ll=27.976673126220703%2C41.33245086669922&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f06df9ba-e924-4a98-ba50-8eb995951884",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Damga Sürücü Kursu",
@@ -4349,7 +4703,7 @@
   "overture_id": "1638a3e4-8155-436c-a097-daf57e259524",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Lisan Dil Akademi",
@@ -4405,7 +4759,7 @@
   "overture_id": "e27d4fab-28a3-4689-8641-e52b96d18756",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Mete Sürücü Kursu",
@@ -4434,7 +4788,7 @@
   "overture_id": "fbb22d49-0b7a-409f-bc64-793d3d8fe246",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Namık Kemal Sürücü Kursu",
@@ -4490,7 +4844,7 @@
   "overture_id": "69f9fe5d-66de-4563-88e5-2931438597e1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Rota Sürücü Kursu",
@@ -4519,7 +4873,7 @@
   "overture_id": "c40e1d87-1dee-430c-a2e3-1c3daa2ff72f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Saray Başarı Sürücü Kursu",
@@ -4575,7 +4929,7 @@
   "overture_id": "d5a424e8-160d-45ca-8b73-cb182d9441e7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Sülün Sürücü Kursu",
@@ -4604,7 +4958,7 @@
   "overture_id": "01261418-08be-460f-be47-982a94dd4381",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Tekirdağ Ders Evi Kişisel Gelişim Kursu",
@@ -4633,7 +4987,7 @@
   "overture_id": "c8fe7371-01fa-4b81-a45c-ba572ea15818",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Tekirdağ Dersevi Etüt Eğitim Merkezi",
@@ -4660,7 +5014,7 @@
   "fsq_id": "5757e8bf498edf5c971f0d69",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "12eee2ed-ecaf-4723-a6e9-87df29f9c438",
   "alt": "dil-kursu"
  },
@@ -4748,10 +5102,10 @@
   "yandex_url": "https://yandex.com/maps/?text=Özel Çerkezköy İş Makineleri Kursu&ll=27.998889923095703%2C41.28850173950195&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "820788f2-5cb8-44d7-933e-9724302dabd9",
+  "overture_id": "a4badac8-a3d4-4150-a454-6f972a3958e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Öz Kapaklı Sürücü Kursu",
@@ -4807,7 +5161,7 @@
   "overture_id": "cbc08d61-0f9a-47d5-953b-c6749716434b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel İnci Sürücü Kursu",
@@ -4920,7 +5274,7 @@
   "overture_id": "03b6b45a-5188-4465-8a07-73ba9c3fa51f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İlk Trakya Sürücü Kursu",
@@ -4949,7 +5303,7 @@
   "overture_id": "2920b1bf-df32-4840-b98d-b467812e6854",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İnci Deniz Sürücü Kursu",
@@ -4978,7 +5332,7 @@
   "overture_id": "af615dce-4f42-4b47-93ee-e05493953159",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "şehit metin ilköğretim okulu",

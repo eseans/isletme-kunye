@@ -26,7 +26,7 @@
   "overture_id": "fa446e28-cacf-4b5c-b032-079086b28bfb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ada Firuze SPA - Hamam - Havuz",
@@ -55,7 +55,7 @@
   "overture_id": "b090b790-d131-44a0-9a21-7a23e2191b74",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ada Firuze SPA - Hamam - Havuz",
@@ -84,7 +84,7 @@
   "overture_id": "0dd971fe-ad31-4510-b202-6724421a5482",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ada masaj salonu",
@@ -169,7 +169,7 @@
   "overture_id": "e957ba28-6cee-4c3b-967b-21615be5bf15",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Anka Spa Hamam",
@@ -203,7 +203,7 @@
   "overture_id": "218932e3-b010-431b-8d19-69132016c95b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Anka Spa Hamam",
@@ -237,7 +237,7 @@
   "overture_id": "9dd875f3-5b04-4077-ab3f-e90453295b4f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aqua Fantas Spa&Wellness Center",
@@ -291,8 +291,8 @@
   "fsq_id": "535d045f498efe7e90cdf1f1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "91ee7fc1-5cd5-413c-bf45-fc324f85ce03",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ce49e49d-063b-4d44-b3d8-deb3bc8eca7a",
   "alt": "spa"
  },
  {
@@ -404,7 +404,7 @@
   "fsq_id": "5648abcb498e35cb1581ed4b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f3282e9e-a94d-4a62-bcf8-793d0a7e8038",
   "alt": "spa"
  },
@@ -435,7 +435,7 @@
   "overture_id": "3250769a-6c7b-40c8-ad10-6558b9429361",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aura Spa & Wellness",
@@ -464,7 +464,7 @@
   "overture_id": "ee8c7f9a-84c8-4adc-acb1-7b24cf2d6c5b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aura Spa & Wellness Charisma",
@@ -574,7 +574,7 @@
   "overture_id": "db2ee346-f1ac-42f9-bd76-e2fd273ac486",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aymira Hotel & Spa",
@@ -637,6 +637,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Baby Spa Tire",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "İnönü Blv. 10/c, Tire",
+  "il": null,
+  "ilce": "Tire",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://m.facebook.com/fizyotire/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.101234436035156,
+  "lng": 27.725645065307617,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.101234436035156,27.725645065307617",
+  "yandex_url": "https://yandex.com/maps/?text=Baby Spa Tire&ll=27.725645065307617%2C38.101234436035156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "2797f37c-11fd-42d8-aaf4-393dc43fcf52",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bella Merkez",
@@ -748,6 +777,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Blue spa",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Kuşadası soğucak , Kuşadası",
+  "il": null,
+  "ilce": "Kuşadası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.78202819824219,
+  "lng": 27.29621696472168,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.78202819824219,27.29621696472168",
+  "yandex_url": "https://yandex.com/maps/?text=Blue spa&ll=27.29621696472168%2C37.78202819824219&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8c22ac64-3932-4b05-ab8e-d4577e2b4919",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Botticelli Masaj Salonu",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -760,7 +818,7 @@
   "ilce": "Kuşadası",
   "mahalle": null,
   "telefon": "(0256) 614 43 79",
-  "web": null,
+  "web": "http://mavikelebekmasaj.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -774,7 +832,7 @@
   "overture_id": "9c8d159c-86d4-4fed-b1ad-b9aa45ef0292",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Caprice Spa",
@@ -918,6 +976,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "City’s hamam spa",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Turgut Özal Bulvarı 121, Kuşadası",
+  "il": null,
+  "ilce": "Kuşadası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.85717010498047,
+  "lng": 27.264202117919922,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.85717010498047,27.264202117919922",
+  "yandex_url": "https://yandex.com/maps/?text=City’s hamam spa&ll=27.264202117919922%2C37.85717010498047&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "bf1d174e-eb2d-4cf6-a4ff-d5b11469b934",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Clup Scala Nova Spa Masaj Salonu",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -944,7 +1031,7 @@
   "overture_id": "7e5ec9c9-7f6a-43c5-8b7d-ebbe3c6c171d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Davutlar hamami",
@@ -1000,7 +1087,7 @@
   "overture_id": "017b8090-dc90-4f84-b764-b8153ef89eea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Deniz Güzellik Salonu",
@@ -1084,7 +1171,7 @@
   "overture_id": "791f4575-fc3c-4864-87d7-f70422d07448",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Duru Spa",
@@ -1173,7 +1260,7 @@
   "overture_id": "efb5f6ca-5d2f-48ef-b2d5-1c19c1f40861",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://efesselcukhamam.com/wp-content/uploads/2020/09/efeselcukhamam.png"
  },
  {
@@ -1212,12 +1299,12 @@
    "52f2ab2ebcbc57f1066b8b3c",
    "58daa1558bbb0b01f18ec1ae"
   ],
-  "adres": null,
+  "adres": "Candan Tarhan Blv. No:31/A, Kuşadası",
   "il": null,
   "ilce": null,
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "https://www.kusadasielegancespa.com/index.html",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -1230,7 +1317,67 @@
   "fsq_id": "5f1437334c341b63bc86a070",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "75026d31-a890-459e-bc24-2467353e5e4a",
+  "alt": "spa"
+ },
+ {
+  "ad": "Elitte Spa & Masaj",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "İhsan Erguvan Sok Prestij Is Merkezi 3 Kat, Kuşadası",
+  "il": null,
+  "ilce": "Kuşadası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.85602951049805,
+  "lng": 27.260581970214844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.85602951049805,27.260581970214844",
+  "yandex_url": "https://yandex.com/maps/?text=Elitte Spa & Masaj&ll=27.260581970214844%2C37.85602951049805&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b1c2908c-f55e-4e21-941b-8d06c81d55df",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Ellite Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Kuşadası, Kuşadası",
+  "il": null,
+  "ilce": "Kuşadası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.85622787475586,
+  "lng": 27.260669708251953,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.85622787475586,27.260669708251953",
+  "yandex_url": "https://yandex.com/maps/?text=Ellite Masaj Salonu&ll=27.260669708251953%2C37.85622787475586&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "57e217f5-aba4-4fd9-aa9d-a483f73e3b39",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Enerji Vip Spa",
@@ -1259,7 +1406,7 @@
   "overture_id": "32c33c06-8e17-463e-baeb-a2090fa68232",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ephesia Resort  Spa&Wellness",
@@ -1286,7 +1433,7 @@
   "fsq_id": "5221fc8811d277a64c982af0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "63d4aaca-14e4-4f92-a175-8524685ff705",
   "alt": "spa"
  },
@@ -1315,7 +1462,7 @@
   "fsq_id": "57fa623f498e0ac33c28719a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "bf850a4f-8be3-469e-9900-609ce6a3133b",
   "alt": "spa"
  },
@@ -1344,7 +1491,7 @@
   "fsq_id": "5ac3b7832d2fd9761f66178b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3503fde4-c384-44ba-b300-9c12573cc655",
   "alt": "spa"
  },
@@ -1404,7 +1551,36 @@
   "overture_id": "95fb9fa4-e2e1-440c-abe5-f665a8ecfc54",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Eylül Gümüşsu Nail&Beauty",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Türkmen mahallesi Mustafa Veli Sokak No8/A",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.mayspa.com.tr",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.86368179321289,
+  "lng": 27.267105102539062,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.86368179321289,27.267105102539062",
+  "yandex_url": "https://yandex.com/maps/?text=Eylül Gümüşsu Nail&Beauty&ll=27.267105102539062%2C37.86368179321289&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "748a2ee1-e011-492a-9839-c29f264d7421",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fantasia Deluxe spa & Wellness",
@@ -1460,7 +1636,7 @@
   "overture_id": "074c9e11-41c7-448c-958d-578898112730",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Firuze Hamam Söke ve Kuşadası",
@@ -1489,7 +1665,7 @@
   "overture_id": "eb391dc7-cab8-49f6-965e-3601e75c6796",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyo Baby Spa",
@@ -1518,7 +1694,65 @@
   "overture_id": "18685268-64c0-4803-87c5-c3112ba10017",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Fizyo İlay",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Sandıklı Yolu, İncirliova",
+  "il": null,
+  "ilce": "İncirliova",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.850196838378906,
+  "lng": 27.730587005615234,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.850196838378906,27.730587005615234",
+  "yandex_url": "https://yandex.com/maps/?text=Fizyo İlay&ll=27.730587005615234%2C37.850196838378906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "2cd527fc-3ae9-4544-bb07-d831ed891f4b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Flora Garden Ephesus Spa Center",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Kuşadası",
+  "il": null,
+  "ilce": "Kuşadası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.75544738769531,
+  "lng": 27.258621215820312,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.75544738769531,27.258621215820312",
+  "yandex_url": "https://yandex.com/maps/?text=Flora Garden Ephesus Spa Center&ll=27.258621215820312%2C37.75544738769531&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "743aeb07-66ce-4bf5-a91b-4f07751e69d3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Form Kuaför&Güzellik Salonu",
@@ -1576,7 +1810,7 @@
   "overture_id": "7e4c970d-15c6-440b-865b-4a6ac5d602a9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gold Spa&Fitness",
@@ -1715,7 +1949,7 @@
   "overture_id": "cae2eeb3-2b5c-4795-8ac8-5fb98624dd56",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "GürdaL havuzcuLuk Ve su kimyasalları",
@@ -1771,7 +2005,7 @@
   "overture_id": "52e4cc40-50b9-4592-84af-c544b98b63ba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hamam Ottaman Kuşadası",
@@ -1800,7 +2034,36 @@
   "overture_id": "78ff713a-1ef8-45b7-8687-5f96f100295b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Happy babies spa",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Cumhuriyet mahallesi 187sokak no 35 k1, D:1, Nazilli",
+  "il": null,
+  "ilce": "Nazilli",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.912933349609375,
+  "lng": 28.326765060424805,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.912933349609375,28.326765060424805",
+  "yandex_url": "https://yandex.com/maps/?text=Happy babies spa&ll=28.326765060424805%2C37.912933349609375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "acedbbde-0178-4f22-a5db-1c3e2768b40f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hasta işi Özel Güvenlik",
@@ -1912,7 +2175,7 @@
   "overture_id": "5a62d8b4-809f-4aa6-a27d-98b5b193c8c2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hermosa Spa Aydın",
@@ -1940,7 +2203,7 @@
   "fsq_id": "6656cd290f2afb649c407633",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b87ee5cb-4ce7-4329-9afc-459a9ac2a605",
   "alt": "spa"
  },
@@ -1998,7 +2261,7 @@
   "overture_id": "37dafd7d-156d-4dee-95ad-97e4bf39e52b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Jadem Güzellik Merkezi",
@@ -2081,7 +2344,36 @@
   "overture_id": "877700cc-4ae8-4333-93ca-66b2b5e3fbfa",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Kapriss spa masaj salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Ödemiş",
+  "il": null,
+  "ilce": "Ödemiş",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.kaprismasajsalonu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.225765228271484,
+  "lng": 27.979368209838867,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.225765228271484,27.979368209838867",
+  "yandex_url": "https://yandex.com/maps/?text=Kapriss spa masaj salonu&ll=27.979368209838867%2C38.225765228271484&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "69de8083-5b0a-4ed0-b162-e1ff1316b8f4",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaför Aysel",
@@ -2139,7 +2431,7 @@
   "overture_id": "4dbfa76a-0f0e-4f39-b380-58bfac04c3e6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuşadası Altın Masaj Salonu 0552 568 2905 - Aydın Masaj Kuşadası Hamam Sauna Spa",
@@ -2173,7 +2465,7 @@
   "fsq_id": "5dd003e51f6a740008ccde0f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f88ba23b-94a0-45f2-b5bb-328642bee6b3",
   "alt": "masaj"
  },
@@ -2204,7 +2496,7 @@
   "overture_id": "e1de301d-156e-4dfd-a21f-0301451e5b7a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuşadası Sante Spa",
@@ -2233,7 +2525,7 @@
   "overture_id": "bdcde4c2-72a6-448b-a857-37876706269d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuşadası Suhan 360 Health Spa Lojmanları",
@@ -2262,7 +2554,7 @@
   "overture_id": "5e0b0856-7316-4f42-a413-c1e57fb53349",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuştur Turkish Bath & SPA",
@@ -2320,6 +2612,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "La Rose Spa ve Wellness",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "İstasyon Cd. No:83, Tire",
+  "il": null,
+  "ilce": "Tire",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.ramadatire.com/Spa",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.10245132446289,
+  "lng": 27.71608543395996,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.10245132446289,27.71608543395996",
+  "yandex_url": "https://yandex.com/maps/?text=La Rose Spa ve Wellness&ll=27.71608543395996%2C38.10245132446289&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e891ae9e-4e57-4de2-a5a0-be623c53a632",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Lipsos Spa",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -2371,7 +2692,7 @@
   "fsq_id": "553a5472498edaf4b03fa4f1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "58bf77e6-74eb-4067-aab4-b69a8b9accd9",
   "alt": "spa"
  },
@@ -2401,7 +2722,9 @@
   "fsq_id": "5f43bb5b8f2a463dff156d1d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "65cb8fba-de29-41c6-aee0-b8be10aaff57",
+  "alt": "spa"
  },
  {
   "ad": "Ma-Rina Spa & Wellness",
@@ -2415,8 +2738,8 @@
   "il": null,
   "ilce": "Kuşadası",
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0256) 614 49 50",
+  "web": "https://www.ma-rinahamamspa.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -2430,7 +2753,7 @@
   "overture_id": "81e95dcb-08d7-4989-a22d-c2cf5363a3f4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ma-Rina Spa & Wellness",
@@ -2652,7 +2975,9 @@
   "fsq_id": "5d51afd894130300084cd62e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a19e18e3-a324-46c9-8d03-4a4d3bd92316",
+  "alt": "spa"
  },
  {
   "ad": "Mensis Spa Turkish Bath Massage",
@@ -2681,7 +3006,7 @@
   "overture_id": "4522290b-9f87-42f0-9878-c6993b0c832a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Beach Club Spa - Hamam",
@@ -2771,7 +3096,7 @@
   "overture_id": "6957f1fd-24b7-455f-874f-a7bc77066ceb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "NEWDAY RESORT & SPA",
@@ -2798,7 +3123,9 @@
   "fsq_id": "665deabac368867f6c8a8654",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "258e68fe-43d4-4a25-a7a1-7a3fe9be80eb",
+  "alt": "spa"
  },
  {
   "ad": "Nazilli Happy Babies Anne ve Bebek Spa Merkezi",
@@ -2827,7 +3154,7 @@
   "overture_id": "714a22a8-f63b-47c9-a47b-5ec1560e5179",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nazilli Happy Babies Anne ve Bebek Spa Merkezi",
@@ -2856,7 +3183,7 @@
   "overture_id": "f99d157d-1910-4aeb-8606-510fe8193bdf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nazilli Relax Masaj Salonu",
@@ -2885,7 +3212,7 @@
   "overture_id": "cba7a72b-b23b-4037-8b2e-89a853fb5df8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "New Day",
@@ -3030,7 +3357,7 @@
   "overture_id": "f2f9eb50-c312-4503-bff1-ea4cbda607ec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Olala Baby Spa&Care",
@@ -3057,7 +3384,7 @@
   "fsq_id": "5de8eab1f569820008681a9f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cae1c2f5-639a-4198-9173-1ad8598edd2a",
   "alt": "spa"
  },
@@ -3143,7 +3470,7 @@
   "overture_id": "99178df1-1920-4ac7-8734-0915633b7f9e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Panorama Hill Spa Merkezi",
@@ -3200,7 +3527,7 @@
   "overture_id": "63bee03d-1670-46a1-b82e-1d4abc7f4bdd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Prenses Spa",
@@ -3283,7 +3610,7 @@
   "overture_id": "6c90df04-2ed2-4cbc-a554-d01673f40003",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Relais Thalasso Kuşadası",
@@ -3398,9 +3725,38 @@
   "fsq_id": "57fdedb6498eabc181502e14",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d7a1967a-d3bf-42c4-8cd1-bcabd4f5d69a",
   "alt": "spa"
+ },
+ {
+  "ad": "SARI SPA",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "KEMAL ARHAN Cd. PAŞAHAN İŞ MERKEZİ KAT:3 NO:309 DENİZBANK ÜSTÜ KUŞADASI, Kuşadası",
+  "il": null,
+  "ilce": "Kuşadası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.81117630004883,
+  "lng": 27.280086517333984,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.81117630004883,27.280086517333984",
+  "yandex_url": "https://yandex.com/maps/?text=SARI SPA&ll=27.280086517333984%2C37.81117630004883&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1bcdc9a6-31df-4963-9321-068c718451b7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Saadet Hatun Hamam",
@@ -3482,7 +3838,7 @@
   "fsq_id": "51536328e4b0bc53dcf74cb2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6933ebd2-bfdd-4ade-85d9-c5745d608b58",
   "alt": "spa"
  },
@@ -3513,7 +3869,7 @@
   "overture_id": "a15c248d-708b-4f64-968e-34273808bcea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Saray Hamamı",
@@ -3569,7 +3925,7 @@
   "overture_id": "deb8719b-1f3d-4044-8199-176f0d4601d6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Senemce Masaj",
@@ -3623,8 +3979,8 @@
   "fsq_id": "51e69593498e3c0d39efac30",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "09b85a11-e2df-449d-8700-cdd664274f89",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "93c105c0-625e-4b1a-a9e1-aafef81ba715",
   "alt": "spa"
  },
  {
@@ -3652,7 +4008,7 @@
   "fsq_id": "5969fe14a9e40229591524da",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "21045108-4703-4922-ab3f-ddb9d4205a02",
   "alt": "spa"
  },
@@ -3683,7 +4039,7 @@
   "overture_id": "6c1e788b-b2b5-492d-addb-7c90fcf7c565",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Spa",
@@ -3901,7 +4257,7 @@
   "overture_id": "25f02496-a490-4980-aadf-1ad5bfc48829",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Spawellness Aqua",
@@ -3930,7 +4286,7 @@
   "overture_id": "7ea23e52-86be-49f1-b126-b51d94b82106",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Suhan 360 Spa Center",
@@ -4015,7 +4371,7 @@
   "overture_id": "a91bfc08-d559-4a75-a050-d3037a63dca1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sultan Turkish Bath Hamam",
@@ -4071,7 +4427,7 @@
   "overture_id": "c0d7477e-25d9-4828-9c01-3e366768ca7d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sunrise spa&terapi",
@@ -4101,6 +4457,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Söke Şehir Hamamı",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Söke",
+  "il": null,
+  "ilce": "Söke",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.75283432006836,
+  "lng": 27.405073165893555,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.75283432006836,27.405073165893555",
+  "yandex_url": "https://yandex.com/maps/?text=Söke Şehir Hamamı&ll=27.405073165893555%2C37.75283432006836&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1945e6ce-3dfe-40c9-b7a1-5f5c3c6c630e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "TaLya Spa Hamam Sauna",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -4127,7 +4512,7 @@
   "overture_id": "7c77e2b8-f676-441b-8147-67efd9c40c3b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "TaLya Spa Hamam Sauna",
@@ -4156,7 +4541,7 @@
   "overture_id": "3bf951d5-f5e3-4027-8488-e9fb7f80955f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Talasso Terapi Kür Merkezi",
@@ -4239,7 +4624,7 @@
   "overture_id": "57ca64b1-fb10-4623-8a04-8531c455c007",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tarihi Nasuh Paşa Hamam",
@@ -4268,7 +4653,7 @@
   "overture_id": "1ea345fb-eaaf-4a8c-9bce-73e2ee57b18e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Taş Konak Butik Hotel",
@@ -4324,6 +4709,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Toprak Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Ziya Gökalp Cd. No:45, Nazilli",
+  "il": null,
+  "ilce": "Nazilli",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.91252517700195,
+  "lng": 28.33323097229004,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.91252517700195,28.33323097229004",
+  "yandex_url": "https://yandex.com/maps/?text=Toprak Masaj Salonu&ll=28.33323097229004%2C37.91252517700195&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "948ac536-7559-4875-84d0-f00f20638927",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Turkish Bath Garden",
@@ -4514,7 +4928,7 @@
   "fsq_id": "50ed69f9e4b0915f89ed3015",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f2f83d98-aff1-4a30-b706-e9eb18876b14",
   "alt": "spa"
  },
@@ -4545,7 +4959,7 @@
   "overture_id": "53879519-47fe-4eed-8b9b-01987dd71ad6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "athena 33 spa",
@@ -4627,6 +5041,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "belediye hamami",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "adresi Camiatik Mahallesi Yıldırım Caddesi No:2, Kuşadası",
+  "il": null,
+  "ilce": "Kuşadası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.85838317871094,
+  "lng": 27.268075942993164,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.85838317871094,27.268075942993164",
+  "yandex_url": "https://yandex.com/maps/?text=belediye hamami&ll=27.268075942993164%2C37.85838317871094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "a6c845dd-94ca-4829-93c5-555ea93dba36",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "caprice Massage",
@@ -4734,7 +5177,9 @@
   "fsq_id": "5c3478b9f4b525002cd625e1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ea91d0fd-d7e7-48e1-80da-a10b5d2269e7",
+  "alt": "spa"
  },
  {
   "ad": "kusadasi izmirli berber",
@@ -4817,7 +5262,7 @@
   "overture_id": "bf82fd37-121f-4426-a630-8cfe8db02ea4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İRA Spa & Wellness",
@@ -4846,7 +5291,7 @@
   "overture_id": "2debb362-c46a-42b3-81c2-43017b746210",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İRA Spa & Wellness",
@@ -4875,7 +5320,7 @@
   "overture_id": "d37f516c-7f02-4731-8d5f-9a45f416f126",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İra Spa & Wellness",
@@ -4938,7 +5383,7 @@
   "overture_id": "bb1b33ee-a342-48e4-92b8-f2b57aebff1b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İra Spa Wellness Pine Bay Holiday Resort",
@@ -4967,7 +5412,7 @@
   "overture_id": "0c8705aa-57d7-4b66-a372-c549e40d9c99",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şadiye güzellik salonu",

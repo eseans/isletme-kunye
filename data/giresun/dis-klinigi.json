@@ -429,7 +429,7 @@
   "fsq_id": "54c79329498e8105a78aab24",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "aef57f8b-4f1d-4a50-9355-8e2e5ed993c7"
  },
  {
@@ -513,7 +513,7 @@
   "overture_id": "7dfc29a3-6c37-452d-b9f2-c397c1bffdfc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Sema Güvem",
@@ -757,7 +757,7 @@
   "fsq_id": "53b79c7a498e8768028e29aa",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "76d41bb3-bf55-4f7a-bcd5-ec2271ce54fb"
  },
  {
@@ -950,7 +950,7 @@
   "overture_id": "b7464df5-38ad-406b-941d-fa52af648edc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr.Erol İskenderoğlu",
@@ -1087,7 +1087,7 @@
   "overture_id": "3163dd22-784f-4e0b-8673-675b8ac62995",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DİŞ HEKİMLİĞİ FAKÜLTESİ",
@@ -1251,7 +1251,8 @@
   "fsq_id": "4f0d792be4b045a5c32bcc88",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a62729e7-414b-4f14-81f7-3994270010c5"
  },
  {
   "ad": "Giresun DentaGross Ağız ve Diş Sağlığı Merkezi",
@@ -1852,7 +1853,7 @@
   "overture_id": "790722dd-9f60-4cb6-81d5-c91c04067b84",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "dişci kenan paltun",
@@ -1908,7 +1909,7 @@
   "overture_id": "cfe19d9d-78c7-4b3d-922f-00cb826e4737",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "dtsafaayarklinik",
@@ -1937,7 +1938,7 @@
   "overture_id": "67cc9f3f-62f4-48f3-9c10-619ef7f6fb5d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "eydentalclinic",
@@ -1966,7 +1967,7 @@
   "overture_id": "01486733-0669-4a48-9532-b284c9a55829",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "klinik 8",
@@ -2023,6 +2024,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Özel Dentarina Ağız ve Diş Sağlığı Polikliniği",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": "Cemal Gürsel Cd. No:4-10/2",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.916954040527344,
+  "lng": 38.386375427246094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.916954040527344,38.386375427246094",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Dentarina Ağız ve Diş Sağlığı Polikliniği&ll=38.386375427246094%2C40.916954040527344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7e60ccdc-9a50-4b77-8540-a06b847f78cc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Özel Giresun Ağız Ve Diş Sağlığı Polikliniği",
   "sektor": "dis-klinigi",
   "kategori": "dis-klinigi",
@@ -2047,7 +2077,7 @@
   "fsq_id": "55acc02b498e4517494b0e89",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5f20ce95-df2d-4ef6-9b35-70963626578b"
  },
  {

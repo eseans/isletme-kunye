@@ -295,7 +295,9 @@
   "fsq_id": "5c263b57a42362002c446d4d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e41684c1-028e-4df9-8900-47e0df6cc0c8",
+  "alt": "muayenehane"
  },
  {
   "ad": "Askeri Hastane",
@@ -1027,7 +1029,36 @@
   "overture_id": "ebcaf0fa-6ed0-437b-b6c3-29983a026485",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Ağrı Eğitim ve Araştırma Hastanesi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Ağrı Eğitim ve Araştırma Hastanesi",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0472) 215 10 58",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.715354919433594,
+  "lng": 43.003387451171875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.715354919433594,43.003387451171875",
+  "yandex_url": "https://yandex.com/maps/?text=Ağrı Eğitim ve Araştırma Hastanesi&ll=43.003387451171875%2C39.715354919433594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "090a7c5b-3080-44f5-b296-aea645716069",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ağrı Halk Sağlığı Laboratuvarı",
@@ -1353,7 +1384,7 @@
   "overture_id": "650145da-387b-448b-9bb9-212b51e2e6d5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ağrı#Devlet#Hastanesi#Kantin",
@@ -1733,7 +1764,7 @@
   "overture_id": "d91fa488-c934-49d7-b359-d0de22b5f9ed",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doktor Odası - Ağrı Devlet Hastanesi",
@@ -1814,7 +1845,7 @@
   "fsq_id": "587de268c7ec6b7a1ed10c1b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "10c80c5a-9413-4fe4-83c7-8c0484b82471",
   "alt": "muayenehane"
  },
@@ -1843,7 +1874,7 @@
   "fsq_id": "574d3d39498ec640885f5500",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fa4aff73-3501-465f-9a61-502b22b0b95b",
   "alt": "muayenehane"
  },
@@ -2552,7 +2583,7 @@
   "overture_id": "04b6bd1c-3aaf-47bd-ad4d-2323cae23606",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kadın Doğum Polklinik",
@@ -2743,7 +2774,7 @@
   "overture_id": "10b43103-9b65-40cf-96e2-e5a7c2e7cb2f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medicenter Tıp Merkezi",
@@ -3123,7 +3154,7 @@
   "overture_id": "cc156414-7cf5-477f-a8fe-238249f9a5d9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Patnos Toplum Sağlığı Merkezi",
@@ -3206,7 +3237,7 @@
   "overture_id": "80264395-7d3f-4c94-9d8e-373914de06a0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "SMH.UGRCN",
@@ -3370,7 +3401,7 @@
   "overture_id": "23f57a49-b467-4336-86a0-40389552b74c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Suçatağı Ağrı Devlet Hastahanesi",
@@ -3562,7 +3593,7 @@
   "overture_id": "a3d712aa-5e73-4516-93ba-8abd45f3a882",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Taşlıçay toplum sağlıgı merkezi",
@@ -3725,6 +3756,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Uzm. Dr. Ezgi Alptekin Çocuk Sağlığı ve Hastalıkları Kliniği",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Atalay Cd. Belediye karşısı A101 üstü",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.716983795166016,
+  "lng": 43.01601028442383,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.716983795166016,43.01601028442383",
+  "yandex_url": "https://yandex.com/maps/?text=Uzm. Dr. Ezgi Alptekin Çocuk Sağlığı ve Hastalıkları Kliniği&ll=43.01601028442383%2C39.716983795166016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "790a53e1-360c-4288-a553-88f9f4d58b7d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yaşamın Önünde",
@@ -4165,11 +4225,11 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d104941735"
   ],
-  "adres": null,
+  "adres": "Yeni Mh. 403. Sk. Pk:04700 Tutak/ağrı, Tutak",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0472) 411 35 86",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -4183,7 +4243,9 @@
   "fsq_id": "57283e21498eafe529eedaa5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1a5056e9-e407-4659-8f13-792cdc2443b5",
+  "alt": "muayenehane"
  },
  {
   "ad": "tutak tsm",

@@ -61,7 +61,7 @@
   "overture_id": "92951a06-55e8-4e74-93aa-82e28926f3a4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ankara 06 Psikoteknik",
@@ -95,7 +95,7 @@
   "overture_id": "6f5a6968-8592-4527-b115-a4353d7f8a45",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "http://ankara06psikoteknik.com/assets/icon/apple-touch-icon-158-precomposed.png"
  },
  {
@@ -125,34 +125,7 @@
   "overture_id": "7492b42f-9f88-474b-b1f7-74a0a74b2ef8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "brcare saglik",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "hizmet_ipuclari": [
-   "52e81612bcbc57f1066b7a3a"
-  ],
-  "adres": null,
-  "il": null,
-  "ilce": "Sincan",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9651985168457,
-  "lng": 32.58844757080078,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9651985168457,32.58844757080078",
-  "yandex_url": "https://yandex.com/maps/?text=brcare saglik&ll=32.58844757080078%2C39.9651985168457&z=17",
-  "osm_url": null,
-  "fsq_id": "53079452498e75e762675d80",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "C.A Clinic Sağlık & Yaşam",
@@ -181,7 +154,7 @@
   "overture_id": "b8f9cc14-34ac-43cb-9cf4-bdef01b1b711",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doç. Dr. Emel Sönmezer Fizik Tedavi",
@@ -210,7 +183,7 @@
   "overture_id": "0a23b44d-3704-4306-8143-99123651aa55",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Emin Eller Fizyoterapi Merkezi",
@@ -244,7 +217,7 @@
   "overture_id": "4f4f9d2c-27e1-48e0-bc41-f3461a5c3221",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://i0.wp.com/www.eminellerfizyoterapi.com/wp-content/uploads/2023/01/IMG_20220513_220609.jpg?fit=404%2C473&ssl=1"
  },
  {
@@ -274,7 +247,94 @@
   "overture_id": "d22ddca0-c606-4ab7-83e0-9a0c47d04a0c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "FizyoMita Saglikli Yasam Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "708. Sk. NO:18, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.fizyomita.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.87493133544922,
+  "lng": 32.86199188232422,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.87493133544922,32.86199188232422",
+  "yandex_url": "https://yandex.com/maps/?text=FizyoMita Saglikli Yasam Merkezi&ll=32.86199188232422%2C39.87493133544922&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "71676d89-e06d-4571-a6ef-dd8702dd0fce",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "FizyoZe Egzersiz Danışma Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Bağlıca Bulvarı 98, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.8978271484375,
+  "lng": 32.63929748535156,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8978271484375,32.63929748535156",
+  "yandex_url": "https://yandex.com/maps/?text=FizyoZe Egzersiz Danışma Merkezi&ll=32.63929748535156%2C39.8978271484375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5eff38aa-370a-4189-b610-214c9b8f98d3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "FizyoZe Egzersiz Danışma Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Bağlıca Bulvarı 98, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.89750671386719,
+  "lng": 32.6472053527832,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.89750671386719,32.6472053527832",
+  "yandex_url": "https://yandex.com/maps/?text=FizyoZe Egzersiz Danışma Merkezi&ll=32.6472053527832%2C39.89750671386719&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "61d67692-76ef-4fb3-81cd-67272a20e065",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyoaltay Clinic",
@@ -303,7 +363,7 @@
   "overture_id": "c8fdcb93-0c65-4f94-9aa6-167d2e45c314",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyobati",
@@ -332,7 +392,7 @@
   "overture_id": "04d09164-4d94-4500-8d0b-46854e6e925d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyomedic Fizyoterapi ve Egzersiz Merkezi",
@@ -366,37 +426,8 @@
   "overture_id": "645c42b9-6563-4ec3-9fe6-ae3e5c3e8a64",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cutt.ly/img/apple-icon-180x180.png"
- },
- {
-  "ad": "FizyoMita Saglikli Yasam Merkezi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "708. Sk. NO:18, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": "http://www.fizyomita.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.87493133544922,
-  "lng": 32.86199188232422,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.87493133544922,32.86199188232422",
-  "yandex_url": "https://yandex.com/maps/?text=FizyoMita Saglikli Yasam Merkezi&ll=32.86199188232422%2C39.87493133544922&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "71676d89-e06d-4571-a6ef-dd8702dd0fce",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
  },
  {
   "ad": "Fizyoritim Oran",
@@ -425,7 +456,7 @@
   "overture_id": "e74ca75d-5ff0-47e6-ba28-25c4dfc06d3f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyoterapist Elif AYDOĞDUOĞLU",
@@ -454,7 +485,7 @@
   "overture_id": "1f2a0638-215d-4734-b2fb-b2ec0c792287",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyoterapist Elif KIRAÇ CAN",
@@ -483,7 +514,7 @@
   "overture_id": "eef7332f-44ab-40aa-9690-c3fb0a8f80d4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyoterapist Erdal İÇÖZ",
@@ -512,7 +543,7 @@
   "overture_id": "c5feff73-91e3-4b57-b1c3-7ad7c6ab6e29",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyoterapist Neslihan Güven",
@@ -541,7 +572,7 @@
   "overture_id": "e91de8aa-ab47-47d4-8169-805a8bd6fdb4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyotez",
@@ -573,35 +604,6 @@
   "son_gorulme": "2026-11-26"
  },
  {
-  "ad": "FizyoZe Egzersiz Danışma Merkezi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "Bağlıca Bulvarı 98, Etimesgut",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.8978271484375,
-  "lng": 32.63929748535156,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8978271484375,32.63929748535156",
-  "yandex_url": "https://yandex.com/maps/?text=FizyoZe Egzersiz Danışma Merkezi&ll=32.63929748535156%2C39.8978271484375&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "5eff38aa-370a-4189-b610-214c9b8f98d3",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
   "ad": "Fzt. Aybala Sare",
   "sektor": "fizyoterapi",
   "kategori": "fizyoterapi",
@@ -628,19 +630,19 @@
   "overture_id": "ceccd4db-7156-40fb-8a5a-249399992a6b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "Gamze Şenbursa Keklik",
+  "ad": "Fzt. Rümeysa Verep Beydilli",
   "sektor": "fizyoterapi",
   "kategori": "fizyoterapi",
   "alt": null,
   "hizmet_ipuclari": [
    "physical_therapy"
   ],
-  "adres": "Gözümpark Yaşam Merkezi 3296. Cad. No:2/69 Yaşamkent, Çankaya",
+  "adres": "Yunus Emre Cd. 85/1-B, Pursaklar",
   "il": null,
-  "ilce": "Çankaya",
+  "ilce": "Pursaklar",
   "mahalle": null,
   "telefon": null,
   "web": null,
@@ -648,132 +650,16 @@
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.856895446777344,
-  "lng": 32.65092086791992,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.856895446777344,32.65092086791992",
-  "yandex_url": "https://yandex.com/maps/?text=Gamze Şenbursa Keklik&ll=32.65092086791992%2C39.856895446777344&z=17",
+  "lat": 40.034732818603516,
+  "lng": 32.89304733276367,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.034732818603516,32.89304733276367",
+  "yandex_url": "https://yandex.com/maps/?text=Fzt. Rümeysa Verep Beydilli&ll=32.89304733276367%2C40.034732818603516&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "27e1f975-9db6-4f15-a9bc-4e15d5236123",
+  "overture_id": "487c1962-b830-47db-8284-f47f033528e2",
   "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Geleneksel Terapi Merkezi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "Fatih Cd. 118/5, Keçiören",
-  "il": null,
-  "ilce": "Keçiören",
-  "mahalle": null,
-  "telefon": "(0312) 358 54 50",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.986270904541016,
-  "lng": 32.86488723754883,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.986270904541016,32.86488723754883",
-  "yandex_url": "https://yandex.com/maps/?text=Geleneksel Terapi Merkezi&ll=32.86488723754883%2C39.986270904541016&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "c1bf5218-da92-4826-ada6-f6eb2bb9df3b",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Golbasi Aurafiz Fizik Tedavi ve Aletli Pilates Klinigi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "Cumhuriyet Cd. No:86/A-B, Gölbaşı",
-  "il": null,
-  "ilce": "Gölbaşı",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.79270935058594,
-  "lng": 32.815914154052734,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.79270935058594,32.815914154052734",
-  "yandex_url": "https://yandex.com/maps/?text=Golbasi Aurafiz Fizik Tedavi ve Aletli Pilates Klinigi&ll=32.815914154052734%2C39.79270935058594&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "1a840e61-95d9-4316-a9fe-5d982d893021",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Gölbaşı Fizyobilite Sağlıklı Yaşam ve Fizik Tedavi Merkezi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "Cumhuriyet Cd. No:146/AA, Gölbaşı",
-  "il": null,
-  "ilce": "Gölbaşı",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.788307189941406,
-  "lng": 32.8317756652832,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.788307189941406,32.8317756652832",
-  "yandex_url": "https://yandex.com/maps/?text=Gölbaşı Fizyobilite Sağlıklı Yaşam ve Fizik Tedavi Merkezi&ll=32.8317756652832%2C39.788307189941406&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "1195dbf3-c77e-45c1-90ec-7fa932c25ac4",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Graston Ankara",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "Sukarno Cd. 39/1, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": "http://www.grastonankara.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.8720588684082,
-  "lng": 32.85501480102539,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8720588684082,32.85501480102539",
-  "yandex_url": "https://yandex.com/maps/?text=Graston Ankara&ll=32.85501480102539%2C39.8720588684082&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "e086fb9f-2a54-47f3-b97f-0ea730341559",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "GTOS Terapi Ankara Etlik",
@@ -802,7 +688,123 @@
   "overture_id": "f2d86a8b-b005-4113-b931-681434df53cd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Gamze Şenbursa Keklik",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Gözümpark Yaşam Merkezi 3296. Cad. No:2/69 Yaşamkent, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.animarapha.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.856895446777344,
+  "lng": 32.65092086791992,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.856895446777344,32.65092086791992",
+  "yandex_url": "https://yandex.com/maps/?text=Gamze Şenbursa Keklik&ll=32.65092086791992%2C39.856895446777344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "27e1f975-9db6-4f15-a9bc-4e15d5236123",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Geleneksel Terapi Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Fatih Cd. 118/5, Keçiören",
+  "il": null,
+  "ilce": "Keçiören",
+  "mahalle": null,
+  "telefon": "(0312) 358 54 50",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.986270904541016,
+  "lng": 32.86488723754883,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.986270904541016,32.86488723754883",
+  "yandex_url": "https://yandex.com/maps/?text=Geleneksel Terapi Merkezi&ll=32.86488723754883%2C39.986270904541016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c1bf5218-da92-4826-ada6-f6eb2bb9df3b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Golbasi Aurafiz Fizik Tedavi ve Aletli Pilates Klinigi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Cumhuriyet Cd. No:86/A-B, Gölbaşı",
+  "il": null,
+  "ilce": "Gölbaşı",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.79270935058594,
+  "lng": 32.815914154052734,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.79270935058594,32.815914154052734",
+  "yandex_url": "https://yandex.com/maps/?text=Golbasi Aurafiz Fizik Tedavi ve Aletli Pilates Klinigi&ll=32.815914154052734%2C39.79270935058594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1a840e61-95d9-4316-a9fe-5d982d893021",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Graston Ankara",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Sukarno Cd. 39/1, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.grastonankara.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.8720588684082,
+  "lng": 32.85501480102539,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8720588684082,32.85501480102539",
+  "yandex_url": "https://yandex.com/maps/?text=Graston Ankara&ll=32.85501480102539%2C39.8720588684082&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e086fb9f-2a54-47f3-b97f-0ea730341559",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gtos Terapi Çankaya",
@@ -831,7 +833,65 @@
   "overture_id": "989b0efd-51f9-462a-a618-641905e5e669",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Gtos Terapi Çankaya",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "714. Sokak 5, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.913124084472656,
+  "lng": 32.7723274230957,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.913124084472656,32.7723274230957",
+  "yandex_url": "https://yandex.com/maps/?text=Gtos Terapi Çankaya&ll=32.7723274230957%2C39.913124084472656&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c7d32308-4f69-41f0-8c39-4bafc2136a44",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Gölbaşı Fizyobilite Sağlıklı Yaşam ve Fizik Tedavi Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Cumhuriyet Cd. No:146/AA, Gölbaşı",
+  "il": null,
+  "ilce": "Gölbaşı",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.788307189941406,
+  "lng": 32.8317756652832,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.788307189941406,32.8317756652832",
+  "yandex_url": "https://yandex.com/maps/?text=Gölbaşı Fizyobilite Sağlıklı Yaşam ve Fizik Tedavi Merkezi&ll=32.8317756652832%2C39.788307189941406&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1195dbf3-c77e-45c1-90ec-7fa932c25ac4",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gürgan clinik",
@@ -887,7 +947,7 @@
   "overture_id": "1a420c84-8786-4f69-958a-24e24152ea07",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Korpus Fizyoterapi",
@@ -916,7 +976,7 @@
   "overture_id": "b2624009-8e1e-4ab5-99b4-6942f8a339b3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Life Manual Dr Levent Dolunay",
@@ -946,6 +1006,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "META Sağlıklı Yaşam Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Mestan Caddesi 28, Keçiören",
+  "il": null,
+  "ilce": "Keçiören",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.97251510620117,
+  "lng": 32.83510208129883,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.97251510620117,32.83510208129883",
+  "yandex_url": "https://yandex.com/maps/?text=META Sağlıklı Yaşam Merkezi&ll=32.83510208129883%2C39.97251510620117&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f34aa8c7-c444-4159-8e13-3a5320c1638a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Maia fit",
   "sektor": "fizyoterapi",
   "kategori": "fizyoterapi",
@@ -972,7 +1061,7 @@
   "overture_id": "a9d1d66b-8c37-45ad-87db-9f49e5e35ea0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Manuel Terapi",
@@ -1001,7 +1090,7 @@
   "overture_id": "c63ff106-b49d-4ece-b745-5d60060d3288",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Manuel Terapi Ankara",
@@ -1035,7 +1124,7 @@
   "overture_id": "e96aecdc-e662-48ac-97ff-1ec001609888",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://manuelterapiankara.net/wp-content/uploads/2022/11/1.png"
  },
  {
@@ -1070,37 +1159,8 @@
   "overture_id": "e76f4a53-f9d9-4988-b46d-4a262083fd37",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.maviyildizlarozelegitim.com/_tema/cms/images/logo.png"
- },
- {
-  "ad": "META Sağlıklı Yaşam Merkezi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "Mestan Caddesi 28, Keçiören",
-  "il": null,
-  "ilce": "Keçiören",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.97251510620117,
-  "lng": 32.83510208129883,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.97251510620117,32.83510208129883",
-  "yandex_url": "https://yandex.com/maps/?text=META Sağlıklı Yaşam Merkezi&ll=32.83510208129883%2C39.97251510620117&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "f34aa8c7-c444-4159-8e13-3a5320c1638a",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
  },
  {
   "ad": "Mor Kalp Özel Eğitim ve Rehabilitasyon Merkezi",
@@ -1129,7 +1189,36 @@
   "overture_id": "fa90d5ba-0063-46e0-81e4-073478426d43",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Murat Vehbi Gökçe",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.muratvehbigokce.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.97019958496094,
+  "lng": 32.79893112182617,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.97019958496094,32.79893112182617",
+  "yandex_url": "https://yandex.com/maps/?text=Murat Vehbi Gökçe&ll=32.79893112182617%2C39.97019958496094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "13c95ab4-6e30-4399-95fb-dc46897c2e0e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mutlucan Özel Öğrenme Güçlüğü Destek Eğitim Merkezi",
@@ -1163,7 +1252,7 @@
   "overture_id": "7ee74192-5950-42f3-9943-cc9db2e96233",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.mutlucanozelegitim.com.tr/wp-content/uploads/2023/03/mutlucanlogo.png"
  },
  {
@@ -1198,7 +1287,7 @@
   "overture_id": "c6358fc4-8366-4607-b223-6f1fe254ff7f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ortadoğu DamlaTıp Merkezi Fizik Tedavi ve Rehabilitasyon",
@@ -1227,70 +1316,36 @@
   "overture_id": "d0fd555d-d8b6-45a6-9e59-71e9da26c47e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "Özel Kaptan Doğuş Özel Eğitim ve Rehabilitasyon Merkezi",
+  "ad": "PTrust Academy",
   "sektor": "fizyoterapi",
   "kategori": "fizyoterapi",
   "alt": null,
   "hizmet_ipuclari": [
    "physical_therapy"
   ],
-  "adres": "Bayrak Sokak 3, Kahramankazan",
+  "adres": "2049. Sokak 12, Çankaya",
   "il": null,
-  "ilce": "Kahramankazan",
+  "ilce": "Çankaya",
   "mahalle": null,
-  "telefon": "(0312) 814 08 38",
+  "telefon": null,
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 40.207969665527344,
-  "lng": 32.67841339111328,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.207969665527344,32.67841339111328",
-  "yandex_url": "https://yandex.com/maps/?text=Özel Kaptan Doğuş Özel Eğitim ve Rehabilitasyon Merkezi&ll=32.67841339111328%2C40.207969665527344&z=17",
+  "lat": 39.89228057861328,
+  "lng": 32.723594665527344,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.89228057861328,32.723594665527344",
+  "yandex_url": "https://yandex.com/maps/?text=PTrust Academy&ll=32.723594665527344%2C39.89228057861328&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "91566469-1e10-4811-8fc8-1da54e712181",
+  "overture_id": "205dc06e-c699-48b8-915f-e742ffbf034b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Özel Parıltı Özel Eğitim ve Rehabilitasyon Merkezi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "physical_therapy"
-  ],
-  "adres": "Pursaklar",
-  "il": null,
-  "ilce": "Pursaklar",
-  "mahalle": null,
-  "telefon": null,
-  "web": "http://pariltirehabilitasyon.com/",
-  "sosyal": [
-   {
-    "tur": "instagram",
-    "deger": "https://instagram.com/parilti_ozel_egitim"
-   }
-  ],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 40.03826904296875,
-  "lng": 32.896339416503906,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.03826904296875,32.896339416503906",
-  "yandex_url": "https://yandex.com/maps/?text=Özel Parıltı Özel Eğitim ve Rehabilitasyon Merkezi&ll=32.896339416503906%2C40.03826904296875&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "4eb527a2-3c53-4060-8c20-acf10109a20a",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pelin Kişioğlu",
@@ -1354,35 +1409,7 @@
   "overture_id": "26488cf1-6d89-4d80-bef2-b2504c1b6dc8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Pınarsu Eczanesi",
-  "sektor": "fizyoterapi",
-  "kategori": "fizyoterapi",
-  "hizmet_ipuclari": [
-   "4bf58dd8d48988d10f951735",
-   "52e81612bcbc57f1066b7a3a"
-  ],
-  "adres": "Divrik Cad.49/B",
-  "il": null,
-  "ilce": "Keçiören",
-  "mahalle": null,
-  "telefon": "(0312) 340 51 61",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.98493311863548,
-  "lng": 32.88209650455666,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98493311863548,32.88209650455666",
-  "yandex_url": "https://yandex.com/maps/?text=Pınarsu Eczanesi&ll=32.88209650455666%2C39.98493311863548&z=17",
-  "osm_url": null,
-  "fsq_id": "557fd647498ebc97838ec04c",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Postür Akademi",
@@ -1411,7 +1438,7 @@
   "overture_id": "d822ec77-096e-484f-9ae5-f4732075ff93",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pros'Fit",
@@ -1440,36 +1467,35 @@
   "overture_id": "fe161852-c245-48b1-9f98-d2c62cf745d3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "PTrust Academy",
+  "ad": "Pınarsu Eczanesi",
   "sektor": "fizyoterapi",
   "kategori": "fizyoterapi",
-  "alt": null,
   "hizmet_ipuclari": [
-   "physical_therapy"
+   "4bf58dd8d48988d10f951735",
+   "52e81612bcbc57f1066b7a3a"
   ],
-  "adres": "2049. Sokak 12, Çankaya",
+  "adres": "Divrik Cad.49/B",
   "il": null,
-  "ilce": "Çankaya",
+  "ilce": "Keçiören",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0312) 340 51 61",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.89228057861328,
-  "lng": 32.723594665527344,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.89228057861328,32.723594665527344",
-  "yandex_url": "https://yandex.com/maps/?text=PTrust Academy&ll=32.723594665527344%2C39.89228057861328&z=17",
+  "lat": 39.98493311863548,
+  "lng": 32.88209650455666,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98493311863548,32.88209650455666",
+  "yandex_url": "https://yandex.com/maps/?text=Pınarsu Eczanesi&ll=32.88209650455666%2C39.98493311863548&z=17",
   "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "205dc06e-c699-48b8-915f-e742ffbf034b",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "fsq_id": "557fd647498ebc97838ec04c",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
  },
  {
   "ad": "RMS Klinik Fzt. Rümeysa Verep Beydilli",
@@ -1527,7 +1553,7 @@
   "overture_id": "502a120e-a7ad-444c-96b8-61670ec8dba8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "SAĞLIK MERKEZİ",
@@ -1588,7 +1614,7 @@
   "overture_id": "a58dd0a4-5fb5-4cb3-9fe1-d623a5cca05f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://skolyoterapi.com/wp-content/uploads/2021/08/favicon.png"
  },
  {
@@ -1618,7 +1644,7 @@
   "overture_id": "839822a6-b079-42aa-b319-9d9938c16152",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Skosteo Sağlıklı Yaşam Merkezi - Çayyolu Pilates Studio - Fizyoterapist Banu Yavuz",
@@ -1647,7 +1673,7 @@
   "overture_id": "184c0cd9-e60b-4dad-bb79-0c8f654a520a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trend Fizyoterapi",
@@ -1676,7 +1702,7 @@
   "overture_id": "680c9d5a-45fd-44c5-8217-3cda75a07eb7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzay Terapisi Sistemi",
@@ -1705,7 +1731,7 @@
   "overture_id": "44f0792b-2956-4249-84dd-7f23aa13feb2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Fzt. Demet Alkurt",
@@ -1739,7 +1765,7 @@
   "overture_id": "901f76d4-c6d4-4e8a-9659-d8c5c8c4d1e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
@@ -1809,7 +1835,7 @@
   "overture_id": "c345677c-0542-4fad-9244-1d661c457f42",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://aurasaglikliyasam.com/wp-content/uploads/2022/01/cropped-fav-180x180.jpg"
  },
  {
@@ -1839,7 +1865,7 @@
   "overture_id": "ed63ed60-12dc-4e79-bae7-5dcd63605f50",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Doğuş Özel Eğitim ve Rehabilitasyon Merkezi",
@@ -1873,6 +1899,96 @@
   "overture_id": "3cae3bfb-de8b-4e4a-893d-8042c65683c8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "brcare saglik",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "hizmet_ipuclari": [
+   "52e81612bcbc57f1066b7a3a"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": "Sincan",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9651985168457,
+  "lng": 32.58844757080078,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9651985168457,32.58844757080078",
+  "yandex_url": "https://yandex.com/maps/?text=brcare saglik&ll=32.58844757080078%2C39.9651985168457&z=17",
+  "osm_url": null,
+  "fsq_id": "53079452498e75e762675d80",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Özel Kaptan Doğuş Özel Eğitim ve Rehabilitasyon Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Bayrak Sokak 3, Kahramankazan",
+  "il": null,
+  "ilce": "Kahramankazan",
+  "mahalle": null,
+  "telefon": "(0312) 814 08 38",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.207969665527344,
+  "lng": 32.67841339111328,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.207969665527344,32.67841339111328",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Kaptan Doğuş Özel Eğitim ve Rehabilitasyon Merkezi&ll=32.67841339111328%2C40.207969665527344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "91566469-1e10-4811-8fc8-1da54e712181",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Özel Parıltı Özel Eğitim ve Rehabilitasyon Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Pursaklar",
+  "il": null,
+  "ilce": "Pursaklar",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://pariltirehabilitasyon.com/",
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/parilti_ozel_egitim"
+   }
+  ],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.03826904296875,
+  "lng": 32.896339416503906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.03826904296875,32.896339416503906",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Parıltı Özel Eğitim ve Rehabilitasyon Merkezi&ll=32.896339416503906%2C40.03826904296875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "4eb527a2-3c53-4060-8c20-acf10109a20a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  }
 ]

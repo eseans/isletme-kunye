@@ -1,5 +1,34 @@
 [
  {
+  "ad": "Akmanlar Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Esengin Cd., Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": "(0372) 615 88 00",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.42869567871094,
+  "lng": 32.073097229003906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.42869567871094,32.073097229003906",
+  "yandex_url": "https://yandex.com/maps/?text=Akmanlar Sürücü Kursu&ll=32.073097229003906%2C41.42869567871094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8dc3baa8-bed2-47f7-9f2d-5c49a5bf9696",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Antika Müzik Stüdyosu",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -53,7 +82,7 @@
   "overture_id": "1aec8579-3cbd-4c2a-9c22-3c8efc920232",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "As Çağlayan Sürücü Kursu",
@@ -80,7 +109,7 @@
   "fsq_id": "515fc127e4b0a4c0350aca8a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "953464b5-06bc-4a3c-a3cf-15d22b988c6a",
   "alt": "surucu-kursu"
  },
@@ -111,7 +140,7 @@
   "overture_id": "62dd3b44-e344-4b83-aad6-88522db2fe14",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bartin cilek festivali",
@@ -167,7 +196,7 @@
   "overture_id": "edb481fd-e703-45d3-ac84-5066f2e0f996",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bartın Amerikan Kültür Dil Kursu",
@@ -196,7 +225,7 @@
   "overture_id": "4316503e-5c3d-420c-a0e4-3eb8cd432f31",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bartın Belediyesi Kültür Merkezi Thm Salonu",
@@ -278,7 +307,7 @@
   "fsq_id": "56bf0d3fcd10c4e38ff6074a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5003888f-0231-4470-bdbf-96a2108fa39e",
   "alt": "surucu-kursu"
  },
@@ -309,7 +338,36 @@
   "overture_id": "915ef64c-6b01-4dd2-bab0-7eaa49038d84",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Cay-Dil Yabanci Dil Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Cay Mahallesı Inonu Meydanı Bayraklı Sokak, Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": "(0372) 615 00 62",
+  "web": "http://www.caydil.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.427581787109375,
+  "lng": 32.07137680053711,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.427581787109375,32.07137680053711",
+  "yandex_url": "https://yandex.com/maps/?text=Cay-Dil Yabanci Dil Kursu&ll=32.07137680053711%2C41.427581787109375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "51968e49-ff87-4da5-805b-5a9cbb2a2f07",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dört İşlem Kurs Bartın",
@@ -338,7 +396,7 @@
   "overture_id": "aecdfe90-65f0-435f-9d4d-3d4afa21e8b7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eyüp Şahin Sürücü Kursu",
@@ -367,7 +425,7 @@
   "overture_id": "5a96dc6c-64f0-43df-80c6-c62a397a15ce",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hem Endüstri Meslek Lisesi Halk Oyunları Salonu",
@@ -475,7 +533,9 @@
   "fsq_id": "67ed883002b46505d0d4a6d0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "85df22d0-8f67-40f3-9e7d-9aae13c968e7",
+  "alt": "muzik"
  },
  {
   "ad": "Ulus Sanat Akademi",
@@ -590,7 +650,7 @@
   "overture_id": "6878124c-1585-4d1c-9232-0a0147534b93",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Bartın Motorlu Taşıtlar Sürücü Kursu",
@@ -619,7 +679,7 @@
   "overture_id": "b59d0e0f-394a-46ed-b87f-8b170a3827f9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Bartın Sürücü Kursu",
@@ -729,7 +789,36 @@
   "overture_id": "37542f56-4b01-4d50-8f0b-83c56de34856",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Özel Çaycuma Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Cumhuriyet Myd. No:10 D:501, Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": "(0372) 615 39 73",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.42687225341797,
+  "lng": 32.07342529296875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.42687225341797,32.07342529296875",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Çaycuma Sürücü Kursu&ll=32.07342529296875%2C41.42687225341797&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d3baa41d-2cb2-49c0-bc20-d4d1a910e9c3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İstiklal İlkokulu Halkoyunları Salonu",

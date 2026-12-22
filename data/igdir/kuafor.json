@@ -53,7 +53,7 @@
   "overture_id": "da78db37-e682-4b24-9b1a-849a7f201fc6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Alfonso erkek kuaförü",
@@ -217,7 +217,7 @@
   "overture_id": "542834ce-1647-440e-9b75-ce16d8ea8332",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Asu'm Güzellik Merkezi",
@@ -487,7 +487,7 @@
   "fsq_id": "577e704e498e48e099fe9757",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "36df865c-3edf-4113-aa7f-9d7ce00a0dd6",
   "alt": "berber"
  },
@@ -818,7 +818,7 @@
   "overture_id": "535fcae0-5988-4d2e-8372-39f2de8921b5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Cemre bayan kuaför",
@@ -1063,7 +1063,7 @@
   "overture_id": "dee471c1-b95f-495a-a4e7-9d3e994834da",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doruk Kuaför",
@@ -1360,7 +1360,7 @@
   "fsq_id": "52a0793d498e22772cc8fbb6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c9e86d16-dd3c-45a3-9c5a-48ec9376a1a9",
   "alt": "berber"
  },
@@ -1389,7 +1389,7 @@
   "fsq_id": "556c7c0b498ef8e9d2849505",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5900d3c3-9837-48cc-a9e8-ac75f73c170d"
  },
  {
@@ -1552,7 +1552,7 @@
   "fsq_id": "505349b4e4b0e59cc73f07fb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1c698164-ae81-4faa-85c1-8b39661a54a1"
  },
  {
@@ -1661,7 +1661,7 @@
   "fsq_id": "566a9040498e5c54458f98b3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3d1c3ca4-5547-4a63-bf21-47076d0da274"
  },
  {
@@ -2094,7 +2094,8 @@
   "fsq_id": "55cdbaa5498e30e03676e258",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "3879dd3d-520b-442e-8bb9-c1f4cc48986c"
  },
  {
   "ad": "Kuzenler Hair Clap ( Igdir )",
@@ -2229,7 +2230,7 @@
   "fsq_id": "57ceae50498e011eb44458b7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f3e84eaa-032a-4e03-b37c-311b7ae1a6be"
  },
  {
@@ -2365,7 +2366,7 @@
   "fsq_id": "5114ba09e4b0f26e366661df",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0a237b2e-2514-4e01-b6bb-1b3c5c8986db",
   "alt": "berber"
  },
@@ -2611,6 +2612,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Nokta Saç Tasarım",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": "berber",
+  "hizmet_ipuclari": [
+   "barber"
+  ],
+  "adres": "Dr. Sadık Ahmet Cd. No:52",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.926021575927734,
+  "lng": 44.04483413696289,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.926021575927734,44.04483413696289",
+  "yandex_url": "https://yandex.com/maps/?text=Nokta Saç Tasarım&ll=44.04483413696289%2C39.926021575927734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "88e58801-ad0f-4fc5-a827-b30f35efae51",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nokta Saç Tasarım Salonu",
@@ -2964,6 +2994,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Rapunzel Bayan Kuaförü - Saç ve Türban Tasarım Merkezi",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Parlar Cd. Şevket Öztürk İş Merkezi Kat:1 No:1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.924224853515625,
+  "lng": 44.04669189453125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.924224853515625,44.04669189453125",
+  "yandex_url": "https://yandex.com/maps/?text=Rapunzel Bayan Kuaförü - Saç ve Türban Tasarım Merkezi&ll=44.04669189453125%2C39.924224853515625&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "34f97000-0af3-4c21-b70e-3f152684a183",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Rapunzel Kuaför",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -3044,7 +3103,7 @@
   "overture_id": "e7ff9b96-f3d2-47f8-9ecd-d907f0b38ebd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rüya Berber",
@@ -3100,7 +3159,7 @@
   "overture_id": "4fd72868-30c5-40ed-b27d-30069a74ddde",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Salon Aykut",
@@ -3127,7 +3186,7 @@
   "fsq_id": "53bd3dc0498ee4ed5fac4c2c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d9fdd309-e4c3-4d39-92e6-cb3090ad115b",
   "alt": "berber"
  },
@@ -3619,7 +3678,7 @@
   "overture_id": "3e1c618c-bfe2-4f3e-8de2-593183c582f0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Staff Erkek Kuaforu",
@@ -4268,7 +4327,7 @@
   "fsq_id": "5d73ae2678a8a900084925c7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8e876769-d6c5-4599-b93c-31f5e00d2276"
  },
  {
@@ -4711,7 +4770,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d110951735"
   ],
-  "adres": null,
+  "adres": "hacı macit güneş iş merkezi, Şamil Cd. no 10 Kat 1",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -4729,7 +4788,8 @@
   "fsq_id": "530f7f9b498e1d5513918ad5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4c33f535-1c38-4973-b8e3-5f6f523f5512"
  },
  {
   "ad": "konak pier erkek kuaförü",
@@ -5242,7 +5302,7 @@
   "fsq_id": "5210b3a311d266f80c2c4d6d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a56146fe-aa39-4594-8e95-1e8fabd97bb2",
   "alt": "berber"
  },
@@ -5271,7 +5331,7 @@
   "fsq_id": "534512ad498ecaa297c723e2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "29044f86-5a83-4816-b21f-abe646829048",
   "alt": "berber"
  },
@@ -5570,7 +5630,7 @@
   "fsq_id": "55ffb78d498ee9680d332b37",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "441a6f9f-64de-4d6a-a6f1-bfef846bad10",
   "alt": "berber"
  },

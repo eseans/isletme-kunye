@@ -24,7 +24,7 @@
   "fsq_id": "5fd4b336819cc348d46eb76a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c379ec28-3881-4488-84e2-fda7cc47842c",
   "alt": "surucu-kursu"
  },
@@ -55,7 +55,7 @@
   "overture_id": "7973cea4-a40b-475c-b42a-4eef7d9d6855",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akın Dil Malatya",
@@ -116,7 +116,7 @@
   "overture_id": "fc4aa02d-18cd-471e-8523-b6aae9cb8631",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
@@ -173,7 +173,7 @@
   "overture_id": "1a88ff20-3768-44b1-ba57-3954e7087d80",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Auras Müzik ve Ses Kayıt Stüdyosu Malatya",
@@ -202,7 +202,7 @@
   "overture_id": "5f34a723-a140-4d5d-9487-06cd8fe369a2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dans Toplulugu",
@@ -258,7 +258,7 @@
   "overture_id": "d111d1a5-2f74-438e-8306-b1a068bcb7b3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dilşehri Yabancı Dil Kursu",
@@ -314,7 +314,7 @@
   "overture_id": "14ce24d0-d4d9-4901-93d0-9ee9173f49c1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eyup Dilek Surucu Kursu",
@@ -343,7 +343,7 @@
   "overture_id": "0379b03b-a925-4aab-8767-fbbe92c5e743",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Final Besyo",
@@ -371,6 +371,64 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Güler Sürücü Kursu MALATYA-Battalgazi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Doğa Cadde Avm Yanı. Gloria Jeans Cafe Karşısı. Öğretmenevi Konteyner Çarşı No:8, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": "(0422) 323 14 40",
+  "web": "http://www.gulersurucukursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.34830856323242,
+  "lng": 38.307159423828125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.34830856323242,38.307159423828125",
+  "yandex_url": "https://yandex.com/maps/?text=Güler Sürücü Kursu MALATYA-Battalgazi&ll=38.307159423828125%2C38.34830856323242&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3e438656-1cfd-4f23-ad5b-5c67a814356c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Güler Sürücü Kursu MALATYA-Battalgazi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Doğa Cadde Avm Yanı. Gloria Jeans Cafe Karşısı. Öğretmenevi Konteyner Çarşı No:8, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": "(0422) 323 14 40",
+  "web": "http://www.gulersurucukursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.34801483154297,
+  "lng": 38.31987380981445,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.34801483154297,38.31987380981445",
+  "yandex_url": "https://yandex.com/maps/?text=Güler Sürücü Kursu MALATYA-Battalgazi&ll=38.31987380981445%2C38.34801483154297&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "91d0ff3f-242b-40e9-a0da-099e65ce2227",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Güven Sürücü Kursu",
@@ -426,7 +484,7 @@
   "overture_id": "81e8cfa6-9e0c-4c14-ada1-01ed84dc1aa8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Horata Düğün Salonu Ve Yüzme Havuzu",
@@ -482,7 +540,7 @@
   "overture_id": "e1815e57-9830-48cb-8508-4e7859027b67",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karademir Auto",
@@ -538,7 +596,7 @@
   "overture_id": "2ad7f7ec-7343-4516-a767-9db0e79f3f84",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kernek Külliyesi",
@@ -567,7 +625,7 @@
   "overture_id": "074c4ccc-1b7c-403f-9157-62b06ba8610d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Komsuoğlu Driving Course",
@@ -596,7 +654,7 @@
   "overture_id": "2717c835-6dba-4d6e-8974-f3c211fd6354",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Malatya Dans & Müzik",
@@ -680,7 +738,7 @@
   "overture_id": "d028f740-58e8-4279-b637-e3e5939a3181",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Malatya Ozel Arapgir Surucu Kursu",
@@ -709,7 +767,7 @@
   "overture_id": "5cb018af-6bd4-42b9-a57d-3abd3872fe3c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Malatya Sürücü Kursu",
@@ -738,7 +796,7 @@
   "overture_id": "5e65bcb2-b736-407c-a0cf-33ee111c05b7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Malatya Uzman Grup Etüt Merkezi",
@@ -795,7 +853,7 @@
   "overture_id": "d9cbd4ab-f5f7-4fa7-9e33-4fbc60806523",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Malatya özel direksiyon furkan demir",
@@ -824,7 +882,7 @@
   "overture_id": "72d5c2d7-6242-43df-84dc-61d5c24257da",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Metronom Müzi̇k Merkezi̇",
@@ -891,7 +949,7 @@
   "overture_id": "4416f13f-0d66-45b3-8fbe-8dc21e9f1045",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.modadil.com/assets/image/logo.png"
  },
  {
@@ -921,7 +979,7 @@
   "overture_id": "54a78941-ccc6-46a0-9756-8984bab08827",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Orkestra Salonu",
@@ -1058,7 +1116,7 @@
   "overture_id": "ea1db700-1dce-4b5c-ac7c-36a42a65df47",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tamsayı Kurs Merkezi",
@@ -1087,7 +1145,7 @@
   "overture_id": "848b544c-b7e4-4ad3-8d0c-3b5c156e0394",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tonik Müzik Merkezi",
@@ -1114,7 +1172,7 @@
   "fsq_id": "5cff9bdf0868a2002c6010d7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a933605f-e5c4-4afa-9b9f-1ba5c92aded0",
   "alt": "muzik"
  },
@@ -1172,7 +1230,7 @@
   "overture_id": "39269aea-dc19-4f8a-88de-2351ca366dc9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trafi̇k Sürücü Kursu Di̇reksi̇yon Eği̇ti̇m Alani",
@@ -1260,7 +1318,7 @@
   "overture_id": "772ea099-b6a7-4fad-8eab-ceae2cddeacf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Sürücü Kursu",
@@ -1289,7 +1347,7 @@
   "overture_id": "c5d108f4-1c58-456e-b7cb-63504f5eb028",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Vefa Sanat Akademi",
@@ -1318,7 +1376,7 @@
   "overture_id": "a655b210-09d3-465e-94c8-a1be24d8cbfd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yediiklim Yds Academy",
@@ -1543,7 +1601,7 @@
   "overture_id": "679d0997-c22c-421b-97f5-5ad419439eaf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Malatya Güven Src Ve Surucu Kursu",
@@ -1573,6 +1631,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Özel Malatya Güven Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://malatyaguvensurucukursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.346946716308594,
+  "lng": 38.30880355834961,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.346946716308594,38.30880355834961",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Malatya Güven Sürücü Kursu&ll=38.30880355834961%2C38.346946716308594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "701082c9-053c-4c32-b462-e00f59ab6c5b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "İlhan Sürücü Kursu",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -1599,7 +1686,7 @@
   "overture_id": "99e4cfa5-c5f3-4f0e-a97e-f7f0b47a37ac",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İnvincible",

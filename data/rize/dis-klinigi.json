@@ -80,7 +80,7 @@
   "overture_id": "8ebd1b9c-3fc0-431d-85a7-15f383e6d2e8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aydın Kara Diş Hekimi",
@@ -566,7 +566,8 @@
   "fsq_id": "5077ec38e4b0801687c3d580",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d13ceaf9-7244-43d7-a0b5-562c7900ed39"
  },
  {
   "ad": "Diş Hekimi Sami Bilsel",
@@ -702,7 +703,7 @@
   "fsq_id": "50e52c23e4b0aaa2b1750a7b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1c2120d9-f850-4a78-a40e-2824e8c9cbf6"
  },
  {
@@ -1029,7 +1030,7 @@
   "overture_id": "3b147570-8bdd-4e5c-9fa7-081ab3e1a2bc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Ayşen Mollaoğlu Diş Kliniği",
@@ -1085,7 +1086,7 @@
   "overture_id": "ef524bb9-2116-4b17-ae96-ec6a23526b04",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Murat Kağanoğlu Dental Clinic",
@@ -1276,7 +1277,7 @@
   "overture_id": "7e335b8f-67d2-4619-9579-6ea982d2a3dc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt. Selma Parlak Ağız ve Diş Sağlığı Kliniği",
@@ -1305,7 +1306,7 @@
   "overture_id": "5038f9c2-aa37-4d11-8932-0cc9347a5298",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Güven Dental Clinic",
@@ -1361,7 +1362,7 @@
   "fsq_id": "500549f4e4b04fe7aa98bd74",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6d9303dd-6a3d-45b8-b00e-dd65dc33b884"
  },
  {
@@ -1389,8 +1390,37 @@
   "fsq_id": "54d0af70498e7a6fe0c58ae3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2fe3d473-68e8-43f9-b7e6-479438d77af6"
+ },
+ {
+  "ad": "Lazer Diş Hekimliği",
+  "sektor": "dis-klinigi",
+  "kategori": "dis-klinigi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "dental_clinic"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.0255241394043,
+  "lng": 40.538455963134766,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.0255241394043,40.538455963134766",
+  "yandex_url": "https://yandex.com/maps/?text=Lazer Diş Hekimliği&ll=40.538455963134766%2C41.0255241394043&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "14953bcc-47f2-4e4e-a616-b8768fb7cd92",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mahir Güven Ağız ve Diş Sağlığı Merkezi",
@@ -1527,7 +1557,7 @@
   "overture_id": "57eda29a-a0cf-45e0-844e-2af32960d57c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Platın Muayenehanesı",
@@ -1581,7 +1611,7 @@
   "fsq_id": "6102afd3325b2f57fc1d9d3a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9c509200-ba45-448e-957d-d5634e75b8ce"
  },
  {
@@ -1664,7 +1694,7 @@
   "fsq_id": "5396b9e5498eae4bad9c74d5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "48965bcb-7ba1-4ae8-bf8c-102bd6f2c92d"
  },
  {
@@ -1694,7 +1724,7 @@
   "overture_id": "bfd333a0-09fe-4140-abfb-b14fbeb23b02",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rize Yeni Doktorlar Sitesi",
@@ -2261,7 +2291,7 @@
   "fsq_id": "5c7fb046cad1b6002c756338",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c4c01e66-4f5d-44bf-9580-72736f1e096e"
  },
  {

@@ -108,7 +108,7 @@
   "overture_id": "667e2386-d98e-4bcc-bcd3-ed40f2353888",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Armin Kuaför",
@@ -218,7 +218,7 @@
   "overture_id": "1cf221d5-ffd6-45d0-ad0a-a6aad70269e4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ayışığı Güzellik Merkezi",
@@ -489,7 +489,9 @@
   "fsq_id": "63ea33cbb021112a3092ba9e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a0691260-075f-496a-ad41-5a235eef9383",
+  "alt": "tirnak"
  },
  {
   "ad": "EleNora Estetik Güzellik Ve Yaşam Dünyası",
@@ -788,7 +790,7 @@
   "fsq_id": "5b7a6eed5455b2002c2d0591",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b988ea08-0b1c-47cd-8dc7-813339b6725d"
  },
  {
@@ -903,7 +905,7 @@
   "fsq_id": "69ccfa8e7effd77866170969",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e3317e87-7533-48e1-8f73-f2ee5a6a939e",
   "alt": "tirnak"
  },
@@ -934,7 +936,7 @@
   "overture_id": "be03353a-eb04-4154-8bd1-42b94d014c8b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ladyy Bayan Kuaförü",
@@ -1015,7 +1017,7 @@
   "fsq_id": "50323deae4b06486390063fc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2d1abbbd-0539-41c0-aba9-80a6a697dd67"
  },
  {
@@ -1075,6 +1077,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "MAKARRONN Güzellik Salonu",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Gazi Cd. YİMPAŞ TOKİ İş Merkezi Tk9/6",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://makarronnguzelliksalonu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.82687759399414,
+  "lng": 34.823143005371094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.82687759399414,34.823143005371094",
+  "yandex_url": "https://yandex.com/maps/?text=MAKARRONN Güzellik Salonu&ll=34.823143005371094%2C39.82687759399414&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6c0d3cce-d609-4c79-973e-32df5390d206",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Makkas Hair Beauty Saloon",
   "sektor": "guzellik-salonu",
   "kategori": "guzellik-salonu",
@@ -1099,7 +1130,7 @@
   "fsq_id": "6304be7c7b270c58903204a0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2bb26777-ebeb-47b0-bb3f-7510152b5231"
  },
  {
@@ -1346,7 +1377,7 @@
   "overture_id": "a729adab-2c25-48d2-8793-2efc6c429e31",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Riva Bayan Kuaförü",
@@ -1374,6 +1405,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Rönesans Yozgat",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Lise Cd. Tonos Apt No:9 Kat:1 Daire:1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.82283401489258,
+  "lng": 34.810298919677734,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.82283401489258,34.810298919677734",
+  "yandex_url": "https://yandex.com/maps/?text=Rönesans Yozgat&ll=34.810298919677734%2C39.82283401489258&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "686f5f73-a1da-4f4e-853f-2a2ba5f31930",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Salon Misa",
@@ -1428,7 +1488,8 @@
   "fsq_id": "641178010c075a48d3c0e690",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "83fba74f-b512-4bc8-bf73-ea10ccb41586"
  },
  {
   "ad": "Sementa Kuaför",
@@ -1510,7 +1571,8 @@
   "fsq_id": "52610479498ee14d94fa6ce2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "49b33d4c-8569-40bb-a12b-c752a312145c"
  },
  {
   "ad": "Simge Kuaför Ve Güzellik Merkezi",
@@ -1538,7 +1600,7 @@
   "fsq_id": "51b890a3498ebccca748476c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b102abdd-1ebb-4e42-ae4a-20d0473c50c2"
  },
  {
@@ -1568,7 +1630,7 @@
   "overture_id": "b61fb14e-055c-49d4-a376-4f930d735168",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tarzim 66 Erkek kuaförü",
@@ -1651,7 +1713,7 @@
   "overture_id": "d14eaab1-9389-48df-870b-6b44f21f75ab",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Venüs Kuaför",
@@ -1734,7 +1796,7 @@
   "overture_id": "06e29666-302c-4ce9-8dd1-056d24f766a3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "cihan kuaför",
@@ -1842,7 +1904,7 @@
   "fsq_id": "527b75e411d2dd225cce5f19",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "60bd0671-c924-4821-9b08-db31b1da1621"
  },
  {

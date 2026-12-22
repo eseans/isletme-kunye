@@ -348,7 +348,8 @@
   "fsq_id": "52e3b388498e28069627813d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "82eaaaa8-47e3-4aed-a59c-788359522a83"
  },
  {
   "ad": "Defne Kuaför",
@@ -483,7 +484,7 @@
   "fsq_id": "576d1c46498e585a64896ec9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "979980c0-6421-464d-a9c1-8af14d8d074b"
  },
  {
@@ -808,7 +809,7 @@
   "fsq_id": "50f69321e4b0e957472ff3f4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "564e918e-85f8-450b-bfc8-7972948b17a7"
  },
  {
@@ -890,7 +891,7 @@
   "fsq_id": "58a708e9d702826172b5dbe7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fb84ec3a-ef49-43c0-a1df-b0a8d38b999c"
  },
  {
@@ -1109,7 +1110,7 @@
   "overture_id": "2d475874-a69b-47a6-bd76-d214d7354ef7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karam Kuaför",
@@ -1165,7 +1166,7 @@
   "overture_id": "8f81dcdc-9c08-41fa-8a6c-4d8d7895166e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kardeşler Kuaför  Salonu",
@@ -1221,7 +1222,7 @@
   "overture_id": "b148135f-ef30-473a-b2d9-d90bb3576c3b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaför",
@@ -1437,9 +1438,38 @@
   "fsq_id": "555f74af498e9927bc6c4b6b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cbea6479-83e5-4dd0-819e-2c1349ed49e8",
   "alt": "berber"
+ },
+ {
+  "ad": "KÜBra AteŞ Makeup StudİO",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Daltaban Cad No:18/D",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.462154388427734,
+  "lng": 39.46702575683594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.462154388427734,39.46702575683594",
+  "yandex_url": "https://yandex.com/maps/?text=KÜBra AteŞ Makeup StudİO&ll=39.46702575683594%2C40.462154388427734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "18b13480-904e-4f81-88b5-c2e545e5bcb9",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "M&H HC",
@@ -1603,7 +1633,7 @@
   "overture_id": "fde08fd4-2e77-4fed-89f1-5cbde6b1a89c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mutlu Kuaför",
@@ -1657,7 +1687,7 @@
   "fsq_id": "55795928498e33e6335d586c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2bc7a68c-c169-4f85-bb71-2fecb37d3acb",
   "alt": "berber"
  },
@@ -1688,6 +1718,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Nisa Bayan Kuaförü ve Güzellik Merkezi Abiye",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Murat Akın Avm Büyük Cami Mahallesi İrfani bey sokak:2-3, Zarif Sk. No:4, Kelkit",
+  "il": null,
+  "ilce": "Kelkit",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.130062103271484,
+  "lng": 39.4371223449707,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.130062103271484,39.4371223449707",
+  "yandex_url": "https://yandex.com/maps/?text=Nisa Bayan Kuaförü ve Güzellik Merkezi Abiye&ll=39.4371223449707%2C40.130062103271484&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "cceb7437-5527-4d70-9f6a-a27bcf64a590",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Osmanlı Kuaför Salonu",
@@ -1851,7 +1910,7 @@
   "overture_id": "740cf3ea-c4e1-411e-8e08-06d99937b090",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Samet Erkek Kuaför",
@@ -2365,7 +2424,7 @@
   "fsq_id": "58b5a81e084be52b6455e588",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b995dc8b-c18b-4d6d-ba48-28f8ac890e19",
   "alt": "berber"
  },
@@ -2529,7 +2588,37 @@
   "fsq_id": "53a5a10e498e8468e873d810",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "fc956a30-6c11-4626-8dfe-4808e72cc1d1"
+ },
+ {
+  "ad": "Özdemir Kuaför Ve Erkek Bakım Salonu",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": "berber",
+  "hizmet_ipuclari": [
+   "barber"
+  ],
+  "adres": "Torul",
+  "il": null,
+  "ilce": "Torul",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.556026458740234,
+  "lng": 39.29745864868164,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.556026458740234,39.29745864868164",
+  "yandex_url": "https://yandex.com/maps/?text=Özdemir Kuaför Ve Erkek Bakım Salonu&ll=39.29745864868164%2C40.556026458740234&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3580e239-11b5-4893-be74-f27787399d1b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özer KUAFÖR (Tolga Reis)",

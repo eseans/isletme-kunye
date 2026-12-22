@@ -350,7 +350,7 @@
   "overture_id": "48ba246a-58ac-48bf-8ae9-832d655ac05c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "4 Nolu Saglik Ocagi",
@@ -487,7 +487,7 @@
   "overture_id": "c0be5487-9c6b-4af3-bbf3-c1865e2ac2f7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Acil Servis",
@@ -543,7 +543,7 @@
   "overture_id": "0ef5e404-877f-49ca-a463-97c10a72cc88",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Acil Şifa",
@@ -572,7 +572,7 @@
   "overture_id": "577c0a28-9d3f-4263-9eac-b77156d63db5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Adana Numune Hastahanesi",
@@ -736,7 +736,7 @@
   "overture_id": "80793eed-ab52-4609-bcb2-13dbc2567fda",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Altın El Masaj Salonu",
@@ -846,7 +846,7 @@
   "overture_id": "13f46dc7-0ae4-4d12-bcc4-377aa98dbe39",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Artukbey Aile Sağlığı Merkezi",
@@ -1063,7 +1063,7 @@
   "fsq_id": "53bce991498ee4ed5fa99cef",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e1bfede7-7406-4d83-b8bf-8d0cc163459f"
  },
  {
@@ -1228,7 +1228,7 @@
   "overture_id": "dcad5231-7188-44ff-9b21-9eab73253c7e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bahçelievler 8 Nolu Sağlık Ocağı",
@@ -1748,7 +1748,7 @@
   "overture_id": "3f49cc7b-960d-4276-9007-0ba8a4b3a4f9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Derik  Zeytin Aile Sağlığı Merkezi",
@@ -2210,7 +2210,7 @@
   "fsq_id": "57991703498ea980f972ccdb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "12bade65-85ee-42ff-8768-e5c724a98c13"
  },
  {
@@ -2294,7 +2294,7 @@
   "overture_id": "d082fff3-1c10-4fed-9d45-d6f1a0c1fc18",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dişçi",
@@ -2431,7 +2431,7 @@
   "overture_id": "fa2ea939-22b6-4533-a6c5-ff375a48fd6d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Hakan's",
@@ -2486,6 +2486,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Duymar Isitme Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Midyat Devlet Hastanesi Karşısı, Midyat",
+  "il": null,
+  "ilce": "Midyat",
+  "mahalle": null,
+  "telefon": "(0482) 462 18 81",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.4106330871582,
+  "lng": 41.350830078125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.4106330871582,41.350830078125",
+  "yandex_url": "https://yandex.com/maps/?text=Duymar Isitme Merkezi&ll=41.350830078125%2C37.4106330871582&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d6d500ce-0af2-4316-9b78-a68791360f59",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eczane Bingül",
@@ -2620,7 +2649,7 @@
   "fsq_id": "5bb47819a22db700396b5b43",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a9dbd6e3-69c9-46e9-b2f6-a91aa97195aa"
  },
  {
@@ -2839,7 +2868,7 @@
   "overture_id": "529eeca1-61be-42f2-b17b-cdd34b8dbd84",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Göz Ölçüm Odası",
@@ -3271,7 +3300,7 @@
   "fsq_id": "5a1bdf70db1d81317730145b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "aa1aa79a-7e5d-4031-8271-0c9bae5dc0ee"
  },
  {
@@ -3382,7 +3411,7 @@
   "overture_id": "17c12941-4358-4e1a-a2fe-42868d30b79c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kutlucan işitme Merkezi",
@@ -3411,7 +3440,7 @@
   "overture_id": "61df2d91-43c7-40ce-a5fc-138e5d058a1f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Körfez Tıp Merkezi",
@@ -3655,7 +3684,7 @@
   "fsq_id": "5305ca4611d2d3664e755335",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f2474059-1f30-432d-8758-f1339c44c8b4",
   "alt": "muayenehane"
  },
@@ -4073,7 +4102,7 @@
   "hizmet_ipuclari": [
    "doctors_office"
   ],
-  "adres": "mardin AVM arkası Türk Telekom yanı hedekoglu apt altı Artuklu/MARDİN, Artuklu",
+  "adres": "Türk Telekom, 42. Cadde 10H, Artuklu",
   "il": null,
   "ilce": "Artuklu",
   "mahalle": null,
@@ -4092,7 +4121,7 @@
   "overture_id": "be48fee6-282c-4803-a1ee-6fce00ccf1fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kızıltepe Toplum Sağlığı Merkezi",
@@ -4119,7 +4148,7 @@
   "fsq_id": "55af73e0498e84de297f8b62",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a9701d85-b188-4e32-b55b-3b5e20f9c21c",
   "alt": "muayenehane"
  },
@@ -4313,7 +4342,7 @@
   "overture_id": "77c1aa02-5606-40dd-8c2e-a66cacfcab42",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mardin 10 nolu ASM",
@@ -5343,7 +5372,7 @@
   "overture_id": "1e451c6f-7318-4c2a-982a-e4a589cb9f66",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mardin Savur Toplum Sağlığı Merkezi",
@@ -5426,7 +5455,7 @@
   "overture_id": "73a3a084-93d8-4aad-a225-a57a37faf73a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mardin Toki 5 Nolu Asm",
@@ -5563,7 +5592,7 @@
   "overture_id": "c3fa1e2b-b3d3-4007-a4b3-68cfb71ade00",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mardin İl Sağlık Müdürlüğü",
@@ -5618,6 +5647,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Marfue Saç Ekim Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "estetik",
+  "hizmet_ipuclari": [
+   "plastic_and_reconstructive_surgery"
+  ],
+  "adres": "batu yapı, 699 Sk. halkbank yanı no:13/3, Kızıltepe",
+  "il": null,
+  "ilce": "Kızıltepe",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://marfue.plus_sac_ekimi/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.19392395019531,
+  "lng": 40.590213775634766,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.19392395019531,40.590213775634766",
+  "yandex_url": "https://yandex.com/maps/?text=Marfue Saç Ekim Merkezi&ll=40.590213775634766%2C37.19392395019531&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1cd66523-6972-49b6-b801-5d81d18be1e2",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Martest Analiz Lab",
@@ -5706,7 +5764,7 @@
   "overture_id": "e1a6cd15-02b1-4e9c-afcf-6710db52a2ef",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mavi Plus Saç Ekim Merkezi",
@@ -5740,7 +5798,36 @@
   "overture_id": "e3d28340-805a-4d46-9079-6306273bc9e1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Mavi Plus Saç Ekim Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Mardin Park Hastanesi, Artuklu",
+  "il": null,
+  "ilce": "Artuklu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://mardinsacekimi.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.32561111450195,
+  "lng": 40.720726013183594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.32561111450195,40.720726013183594",
+  "yandex_url": "https://yandex.com/maps/?text=Mavi Plus Saç Ekim Merkezi&ll=40.720726013183594%2C37.32561111450195&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "729c470e-8324-44ad-96d8-3f45a2cf3a0a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mazidagi İlce Devlet Hastanesi",
@@ -6742,7 +6829,7 @@
   "overture_id": "359c0ddd-cfe4-494a-afb7-7bfd1d45b710",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. ömer Erdağ",
@@ -6771,7 +6858,7 @@
   "overture_id": "02ded9a9-2bac-42c9-a5d3-5efa772de96d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op.Dr. Esat Çalık",
@@ -6852,7 +6939,7 @@
   "fsq_id": "578de843498e0345eb07a4ab",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "392b65ed-fd08-4af6-a762-6b82d341e172",
   "alt": "muayenehane"
  },
@@ -7018,7 +7105,7 @@
   "overture_id": "2b9e53e6-3934-40d7-8daf-6b0fb5fcbdea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel cankaya doruk hastanesi",
@@ -7322,7 +7409,7 @@
   "overture_id": "e98bffcf-bede-4b96-9b8b-9e6ab9112d95",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://smahmutozpinar.com.tr/wp-content/uploads/2023/07/icon.png"
  },
  {
@@ -7568,7 +7655,7 @@
   "overture_id": "ac9edadb-db4b-42e1-b325-ccf780bd77c0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Seyit Tahîr (Hekim)",
@@ -7732,7 +7819,7 @@
   "overture_id": "b02d2abd-9cdc-4464-8cf7-47be650496f1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "http://www.spident.net/assets/img/spident/favicons/apple-touch-icon.png"
  },
  {
@@ -7951,7 +8038,36 @@
   "overture_id": "ccfc6b13-6810-46d3-90dd-2e26ec01d265",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Uluğ İşitme Cihazları Satış ve Uygulama Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "SİNANOĞLU PRESTİJ, Vali Ozan Cd. KAT:2 NO:14, Artuklu",
+  "il": null,
+  "ilce": "Artuklu",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.3358039855957,
+  "lng": 40.70465087890625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.3358039855957,40.70465087890625",
+  "yandex_url": "https://yandex.com/maps/?text=Uluğ İşitme Cihazları Satış ve Uygulama Merkezi&ll=40.70465087890625%2C37.3358039855957&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "478f3630-733d-4ea6-8ac9-321821d6a560",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uskudar Devlet Hastanesi Nukleer Tip",
@@ -8007,7 +8123,7 @@
   "overture_id": "afc333cf-1224-48de-a358-1fa18338a812",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uğur Eczanesi",
@@ -8090,7 +8206,7 @@
   "overture_id": "2673d263-a12c-49c3-b6f7-5790a62b355f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Verem Savaş Dispanseri",
@@ -8146,7 +8262,7 @@
   "overture_id": "3036fb4b-d107-49c6-a85d-1bfd0df0cfaf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yalımköy Sağlık Ocağı",
@@ -8364,7 +8480,7 @@
   "overture_id": "9b8f6e76-a099-4b57-9233-53f02120588b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni ŞİFA ECZANESİ",
@@ -8959,7 +9075,7 @@
   "fsq_id": "589d9c9cc0c89b31d2280df2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "81278e6b-5aba-43cf-8e00-43e4813ee01f",
   "alt": "muayenehane"
  },
@@ -10097,7 +10213,7 @@
   "overture_id": "4839c86e-b1c3-4d8e-9464-33f38ba2ba7d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Empati Rehabilitasyon Merkezi",

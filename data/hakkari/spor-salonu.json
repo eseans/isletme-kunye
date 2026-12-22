@@ -26,7 +26,7 @@
   "overture_id": "14d5317e-072f-4611-b43d-437b5e7da2b4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aybar Halı Saha Tesisleri",
@@ -220,7 +220,7 @@
   "overture_id": "d22c0640-2e4a-498f-bb28-13e21322c3bb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fitness Sportss",
@@ -274,7 +274,7 @@
   "fsq_id": "59330db069e77b2bba470a17",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "bf0f0a33-ba16-49ff-b6d6-984798b5e5e3",
   "alt": "fitness"
  },
@@ -411,7 +411,9 @@
   "fsq_id": "5a40fed2a9fe12411a9c33d0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "405bf679-8f46-41ca-b027-913eb412fbab",
+  "alt": "fitness"
  },
  {
   "ad": "Hakkari Orduevi Spor Salonu",
@@ -467,7 +469,7 @@
   "overture_id": "ca196c94-9b46-410f-8208-e53686020574",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hakkari Toki Polis Lojmanları Spor Salonu",
@@ -631,7 +633,7 @@
   "overture_id": "560cc683-b510-45a8-bccb-b45da12f7b85",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rektörlük spor Merkezi",
@@ -689,7 +691,7 @@
   "overture_id": "5a8e89b9-4ec9-4232-bf93-b47b32fea600",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "S Balance Studio",
@@ -718,7 +720,7 @@
   "overture_id": "e7f35432-f530-4108-b01b-c1f8a3e5f891",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Spor Salonu Özentisi",
@@ -829,6 +831,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "YAVUZ FİTNESS 7/24",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Nişan Avm Arkası Yurtsevenler Binası Altı",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.5671501159668,
+  "lng": 44.28587341308594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5671501159668,44.28587341308594",
+  "yandex_url": "https://yandex.com/maps/?text=YAVUZ FİTNESS 7/24&ll=44.28587341308594%2C37.5671501159668&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "13b5a6a4-f758-4418-aa1b-cd588ccb556d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Yaşam Fıtness",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Yeni Güngör Çarşısı Vepsaş Elektrik Ödeme Merkezi Karşısı Vip Auto Üstü Kat :2, Yüksekova",
+  "il": null,
+  "ilce": "Yüksekova",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.5687255859375,
+  "lng": 44.284080505371094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.5687255859375,44.284080505371094",
+  "yandex_url": "https://yandex.com/maps/?text=Yaşam Fıtness&ll=44.284080505371094%2C37.5687255859375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0d25b861-dadf-49c8-baad-287f63194569",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Yeni Polis Lojmani Spor Salonu",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
@@ -880,9 +940,38 @@
   "fsq_id": "57c44c68498e85320cffb80c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0816e462-cb10-40d9-ac1c-abf4e4db8597",
   "alt": "fitness"
+ },
+ {
+  "ad": "Zeyn Pilates",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "pilates",
+  "hizmet_ipuclari": [
+   "pilates_studio"
+  ],
+  "adres": "3–5 415. Sk., Şemdinli",
+  "il": null,
+  "ilce": "Şemdinli",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.30619812011719,
+  "lng": 44.572837829589844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.30619812011719,44.572837829589844",
+  "yandex_url": "https://yandex.com/maps/?text=Zeyn Pilates&ll=44.572837829589844%2C37.30619812011719&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e892ca74-e563-4069-ac31-dee36f552f3c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "apart spor center",
@@ -1019,7 +1108,7 @@
   "overture_id": "657ad40d-65de-4782-a5ba-ee0abe6e0704",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şemdinli Emniyet Spor Merkezi",
@@ -1046,7 +1135,7 @@
   "fsq_id": "57da8cfe498e6e3ff47149d0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e22cdda8-2750-4c35-b238-f0bacf14264a",
   "alt": "fitness"
  }

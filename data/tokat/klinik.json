@@ -515,6 +515,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Adem Kaya Medikal",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "M. Fisunoğlu Caddesi 3. Sokak 27",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0356) 214 44 40",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.32374954223633,
+  "lng": 36.544166564941406,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.32374954223633,36.544166564941406",
+  "yandex_url": "https://yandex.com/maps/?text=Adem Kaya Medikal&ll=36.544166564941406%2C40.32374954223633&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "cacce728-787c-4145-a4bc-f0c8099aaf44",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Adsm Ameliyathane",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -838,7 +867,7 @@
   "overture_id": "9ddce26c-c639-4880-a9f2-ee37fbd2c6dd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Almus Devlet Hastanesi",
@@ -1432,7 +1461,8 @@
   "fsq_id": "5b28fe4b25fb7b00391ae71a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e8678361-5da2-4d23-8d43-366e1bff3a48"
  },
  {
   "ad": "Açel Şifahane",
@@ -2217,7 +2247,7 @@
   "overture_id": "82fe95d2-4e8a-4075-9ae1-51ad5b413b1e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denge Beslenme & Diyet Danışmanlığı",
@@ -2246,7 +2276,7 @@
   "overture_id": "aa4da745-2ab0-45f9-ba82-e73ac9f90bad",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Deniz Medikal",
@@ -2329,7 +2359,7 @@
   "overture_id": "ed6643ab-f469-4a18-b239-98f9d16226bb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Derman eczanesi",
@@ -2682,7 +2712,36 @@
   "overture_id": "4b835a22-d286-4d7f-af58-e48792eb0d7f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dr. Arif İsmet Çatak",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Tokat Gaziosmanpaşa Üniversitesi Hastanesi",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0356) 214 50 50",
+  "web": "http://arifismetcatak.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.323646545410156,
+  "lng": 36.55186080932617,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.323646545410156,36.55186080932617",
+  "yandex_url": "https://yandex.com/maps/?text=Dr. Arif İsmet Çatak&ll=36.55186080932617%2C40.323646545410156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "235594d6-16f0-4a59-8029-2b14c5de98e0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Nihat Tümay Psikiyatri Polikliniği",
@@ -3033,8 +3092,38 @@
   "fsq_id": "55704d77498e17b85b30c5ce",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "b6533754-b36e-487c-bab4-6a324f5c9b09"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b6533754-b36e-487c-bab4-6a324f5c9b09",
+  "alt": "muayenehane"
+ },
+ {
+  "ad": "Elit Diş Deposu",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "\"Gazi Osman Paşa Bul, Anadolu Pasajı Daire: 201\"",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0356) 213 30 78",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.31775665283203,
+  "lng": 36.551727294921875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.31775665283203,36.551727294921875",
+  "yandex_url": "https://yandex.com/maps/?text=Elit Diş Deposu&ll=36.551727294921875%2C40.31775665283203&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "497866d9-3286-4694-a4cd-e2927ab6376f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Er",
@@ -3493,7 +3582,7 @@
   "fsq_id": "55e029a7498eb6646d859ff6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9cb9a506-9bab-4447-8bb1-5e7503a6a4df",
   "alt": "muayenehane"
  },
@@ -3551,7 +3640,7 @@
   "overture_id": "cf0cb79f-f919-44f9-b0fb-12589abbc4a0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erbaa İşitme Cihazları Satış Ve Uygulama Merkezi Niksar Şube",
@@ -3606,7 +3695,7 @@
   "fsq_id": "63ae043d099c9a2d1dd2e458",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4813401c-0f01-44fe-9ea2-3da13215f477"
  },
  {
@@ -4039,7 +4128,7 @@
   "fsq_id": "551b9402498eb72547000870",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "38f2b037-fc0f-49ce-86b8-271ff7b3a99f",
   "alt": "muayenehane"
  },
@@ -5098,7 +5187,7 @@
   "overture_id": "78b904f2-da95-4883-8729-6ac631b4f2e9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "HASTANE CAFE DEVLET HASTANESİ",
@@ -6261,7 +6350,7 @@
   "overture_id": "98d62d65-c451-41e9-ba01-ab35485b41f5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medikalpark",
@@ -6324,12 +6413,12 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d196941735"
   ],
-  "adres": null,
+  "adres": "Vali Zekai Gümüşdiş Caddesi 29",
   "il": null,
   "ilce": null,
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "http://www.medicalpark.com.tr/tokat",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -6342,7 +6431,9 @@
   "fsq_id": "52319761498ea7635cba6062",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e6443610-804e-4cc5-a0ff-e9bac834df56",
+  "alt": "muayenehane"
  },
  {
   "ad": "Menevşe İşitme Merkezi",
@@ -7289,7 +7380,7 @@
   "overture_id": "8d711583-a982-4aba-b782-ee9a0a2d81d6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "OSGM",
@@ -7397,7 +7488,7 @@
   "fsq_id": "5634aa01498e155da7b784c5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a3993562-0244-4364-a83d-ce264f8f3a4f"
  },
  {
@@ -7485,7 +7576,7 @@
   "overture_id": "11c3ad38-f78b-4586-accb-cf32e2b590f1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Optimum Dikkat Eğitim Merkezi",
@@ -7595,7 +7686,7 @@
   "overture_id": "22a8ad6a-c5e1-495f-95eb-5d4759bea826",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ortopedi Polikliniği",
@@ -7678,7 +7769,7 @@
   "overture_id": "6aa158e5-a597-43e5-bf59-5acfc0afb3ec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "PEKYİĞİT HOLDİNG  (Deva İşitme Merkezi)",
@@ -7948,7 +8039,7 @@
   "fsq_id": "50b11872e4b0ed6fa93e0ece",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "984d689b-71cc-4b96-a277-8d240b5769bc",
   "alt": "muayenehane"
  },
@@ -8139,7 +8230,7 @@
   "fsq_id": "54fd8312498e227b8d1ec9b4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f9acce69-dcff-4cbf-943d-d5597669a60f"
  },
  {
@@ -8331,7 +8422,7 @@
   "overture_id": "425f800c-6277-4e72-93d0-e8f87b5437b8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Söngüt Köyü Aile Sağlığı Merkezi",
@@ -9548,7 +9639,7 @@
   "overture_id": "c1795189-56be-4b0a-81e3-2edd329b533a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tokat Devlet Hastanesi Acil",
@@ -10605,7 +10696,7 @@
   "overture_id": "a07e6ee0-3fb5-4a76-a4d4-5b76a81de310",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tokat Pazar 1 No'lu Acil Yardım İstasyonu",
@@ -10717,6 +10808,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Tokat Ses İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Çeçenistan Cd. no:28/A",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://g.page/tokatsesisitme",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.32432556152344,
+  "lng": 36.54850387573242,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.32432556152344,36.54850387573242",
+  "yandex_url": "https://yandex.com/maps/?text=Tokat Ses İşitme Cihazları&ll=36.54850387573242%2C40.32432556152344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d51cb016-43c2-4d3a-8a14-c6ee70ff1014",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Tokat Sıhhat ASM",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -10770,7 +10890,7 @@
   "overture_id": "af6f7707-d7ec-4f68-a012-e5bfe80258ff",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tokat Toplum Ruh Sağlığı Merkezi",
@@ -11853,7 +11973,7 @@
   "overture_id": "44d83aec-d992-4935-bfc5-c92ca55fe907",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm.Dr.Müberra Kulu Psikiyatri Kliniği",
@@ -11990,7 +12110,7 @@
   "overture_id": "98467b9b-5aae-4ebb-a492-3840445d843e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Verem Savaş Dispanseri",
@@ -12427,7 +12547,7 @@
   "overture_id": "724d11c3-fc5f-442d-b32c-53edcefec6c8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yıldıztepe Asm",
@@ -14672,7 +14792,7 @@
   "overture_id": "bf5e4cfc-a10a-4980-8ca5-912bd801ed4d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çevreli Sağlık Ocağı",
@@ -15160,7 +15280,7 @@
   "overture_id": "d32b84a8-a4e4-4ca8-8ba0-7d1a61b46d9f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Sevgi Hastanesi",

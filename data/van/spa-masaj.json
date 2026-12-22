@@ -78,7 +78,7 @@
   "fsq_id": "55447b38498ec86e6e12dc80",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "162cf359-0711-4f8a-ae1a-fef6f21917a5",
   "alt": "spa"
  },
@@ -109,7 +109,7 @@
   "overture_id": "878a5732-8cae-4bf0-aff7-35b4426317d2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Avsuma Spa",
@@ -218,7 +218,7 @@
   "fsq_id": "50517c13e4b05b87947a0bf8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "28b5ae22-6320-4fea-8b2a-268b5bfb5e75",
   "alt": "spa"
  },
@@ -276,7 +276,7 @@
   "overture_id": "12a22438-9251-45ae-843e-4ac10d5119b8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Büyükşehir Hamamı",
@@ -361,6 +361,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Chakra Theraphi & Spa Bay Bayan Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "aydın perihan avm , İpekyolu",
+  "il": null,
+  "ilce": "İpekyolu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://fb.me/chakra.theraphi",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.49995803833008,
+  "lng": 43.3941650390625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.49995803833008,43.3941650390625",
+  "yandex_url": "https://yandex.com/maps/?text=Chakra Theraphi & Spa Bay Bayan Masaj Salonu&ll=43.3941650390625%2C38.49995803833008&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8ca06772-ab4c-405a-a52c-11fce181b29d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Firat Hamami",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -414,7 +443,7 @@
   "fsq_id": "52808cda11d2971305de91cc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d73e6444-7aee-4e44-9fcd-d63f6ce06911",
   "alt": "spa"
  },
@@ -473,6 +502,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Işıltı Spa Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Eski Cami, Kale Cd. No:101",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.50173568725586,
+  "lng": 43.39861297607422,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.50173568725586,43.39861297607422",
+  "yandex_url": "https://yandex.com/maps/?text=Işıltı Spa Masaj Salonu&ll=43.39861297607422%2C38.50173568725586&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c9f3add6-348b-46b2-a964-02e65679a38a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Karaca Spa",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -526,7 +584,7 @@
   "overture_id": "73d74cde-023a-4bf0-b42d-6d6d332a75b9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Keseciler Hamamı",
@@ -580,7 +638,9 @@
   "fsq_id": "5f809a0cf0d2f46905416884",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "198be327-0e18-4666-80bc-a0ae2bdf47be",
+  "alt": "spa"
  },
  {
   "ad": "Oxygen Fitness Club Van",
@@ -608,7 +668,7 @@
   "fsq_id": "5ec9b949db3c6f000840e9d9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9cd13a49-81ef-4cd0-bd46-d2da50cfadba"
  },
  {
@@ -691,7 +751,9 @@
   "fsq_id": "60f99e251d6ca60356081025",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d2e2009a-59b9-452b-88cc-d43872fb6037",
+  "alt": "spa"
  },
  {
   "ad": "Van Akdamar Otel SPA",
@@ -749,6 +811,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Van Chakra masaj salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Cumhuriyet Cd. aydın perihan avm No 132 /41, İpekyolu",
+  "il": null,
+  "ilce": "İpekyolu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://fb.me/07.ahu.33",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.496219635009766,
+  "lng": 43.393245697021484,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.496219635009766,43.393245697021484",
+  "yandex_url": "https://yandex.com/maps/?text=Van Chakra masaj salonu&ll=43.393245697021484%2C38.496219635009766&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "31bfd107-5846-40ba-8c93-a96272b81108",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Van Tamara Hamam & Spa",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -775,7 +866,7 @@
   "overture_id": "f50030b4-3959-4c04-a9eb-b1f0b83efd0f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Vip Karaca Spa",
@@ -804,7 +895,7 @@
   "overture_id": "e5b75fcd-79f1-4f09-93dd-82f438c6c881",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Vip Spa Center",
@@ -1049,6 +1140,6 @@
   "overture_id": "9ec61a2f-576c-4c51-b7df-13af340314b9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  }
 ]

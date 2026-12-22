@@ -510,7 +510,7 @@
   "fsq_id": "50537d3ee4b0d211cfd77e3b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f243f141-6f75-4b6f-83aa-a446d889fad5",
   "alt": "berber"
  },
@@ -676,7 +676,7 @@
   "overture_id": "1e5382ce-0fd4-4b28-8770-54f5e229fe30",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Arkadaş Kuaför Salonu",
@@ -946,7 +946,7 @@
   "fsq_id": "5412ce00498eae39dc76ee08",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b0e55583-7dfa-4552-a78e-ae9a6a6a0230"
  },
  {
@@ -1030,7 +1030,7 @@
   "overture_id": "06b1831e-131a-4002-a38f-dc6dd495d47d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Atak erkek kuaförü",
@@ -2302,6 +2302,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Bidestigül",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Özalper mah 2.cad, Telgraf Sokağı No:7, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.344459533691406,
+  "lng": 38.28803253173828,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.344459533691406,38.28803253173828",
+  "yandex_url": "https://yandex.com/maps/?text=Bidestigül&ll=38.28803253173828%2C38.344459533691406&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b3f1ccad-fd11-41eb-9cff-1e1030a96157",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Birol Kuaför",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -2650,7 +2679,8 @@
   "fsq_id": "4f589e8ce4b063a4abe9f112",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "9f417bb5-6930-4b34-ad09-c43a776f59f9"
  },
  {
   "ad": "Burcu's Kuaför",
@@ -2812,7 +2842,7 @@
   "fsq_id": "586791032948b3545e012247",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ef40b01f-3e32-4c9b-86b3-dab4b0da9932",
   "alt": "berber"
  },
@@ -3140,7 +3170,7 @@
   "overture_id": "9ada3c73-16f4-493f-80c4-0e14a067f833",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "By Kuaför Miraç",
@@ -3356,7 +3386,7 @@
   "fsq_id": "57b95dab498e6963bf41740f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "90a7797f-5564-4362-bbc3-00abc64621ef",
   "alt": "berber"
  },
@@ -3844,7 +3874,7 @@
   "fsq_id": "5714c367498eea629d87b2d8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0d890dab-0ae2-4dd0-8077-d29b558ecc78"
  },
  {
@@ -3980,7 +4010,7 @@
   "fsq_id": "5187d3bb498e8f6b374d8948",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "73841979-9ffd-43cc-a150-d431b6cb88f6"
  },
  {
@@ -4659,6 +4689,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Efor Erkek Kuaförü",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Küçük, İpekçi Sk. 12/B, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.343544006347656,
+  "lng": 38.311241149902344,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.343544006347656,38.311241149902344",
+  "yandex_url": "https://yandex.com/maps/?text=Efor Erkek Kuaförü&ll=38.311241149902344%2C38.343544006347656&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ba201c77-37f7-48b9-a9a7-0d3e94b716be",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Efor Kuaför",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -4710,7 +4769,7 @@
   "fsq_id": "5088404be4b0c1fd04b7dfc4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ec80f23d-1b4f-4f79-9e08-475827e92b5c"
  },
  {
@@ -5010,7 +5069,7 @@
   "overture_id": "cc6be8b4-a9e5-4cfa-8c7f-265313d0563d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Emin-el Kuaför",
@@ -5471,7 +5530,7 @@
   "overture_id": "cef67cee-1303-49d0-a939-4764bdca419b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Esinti Kuaför",
@@ -5498,7 +5557,7 @@
   "fsq_id": "5319d5e5498ec7968c40cbae",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2b664568-08ea-41e5-8a5e-abd8fbe96b3b"
  },
  {
@@ -5796,7 +5855,7 @@
   "fsq_id": "57121921498ece02310d726e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4f5e3579-883f-4980-84db-830ced537127"
  },
  {
@@ -6122,6 +6181,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Furkan Erkek KuafÖRÜ",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Furkan Erkek Kuaförü, Terminal Cd., Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.348636627197266,
+  "lng": 38.30082321166992,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.348636627197266,38.30082321166992",
+  "yandex_url": "https://yandex.com/maps/?text=Furkan Erkek KuafÖRÜ&ll=38.30082321166992%2C38.348636627197266&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9d96333d-f90a-48f1-bed4-29c62fb7b785",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Furkan Erkek Kuaför Salonu",
@@ -6637,7 +6725,7 @@
   "fsq_id": "55771e10498e4f6cc89cdf58",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5711a6b0-dbaa-44fb-83a8-9113a6ba952d",
   "alt": "berber"
  },
@@ -6666,7 +6754,8 @@
   "fsq_id": "694d5cf6578fce3ecd585853",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1fc091ea-c348-4bb5-8e9d-943251b8a49b"
  },
  {
   "ad": "Gulistan Kuafor",
@@ -6695,7 +6784,7 @@
   "overture_id": "b8cc8227-acf7-4661-9f17-76cd75cafc61",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "GÖZDE KUAFÖR SALONU",
@@ -6993,7 +7082,8 @@
   "fsq_id": "51b87c5b498e33350ed7bec4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4616f4f7-f395-4140-aba3-b54198ea3cf9"
  },
  {
   "ad": "Gözde Erkek Kuaförü",
@@ -7593,7 +7683,8 @@
   "fsq_id": "5d4f12f56750d70008b9232f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "343774e3-870f-439a-95bb-2d0deda26ff1"
  },
  {
   "ad": "Hair Story",
@@ -8115,6 +8206,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Işıltı Kuaför",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Zapcıoğlu Cd. No:87, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.34146499633789,
+  "lng": 38.30302810668945,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.34146499633789,38.30302810668945",
+  "yandex_url": "https://yandex.com/maps/?text=Işıltı Kuaför&ll=38.30302810668945%2C38.34146499633789&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "595c47b8-365f-48a9-bc31-cc96e8903568",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Jador Erkek Kuaför",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -8256,7 +8376,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d110951735"
   ],
-  "adres": "Samanli Mahallesi Hasanbey Caddesi",
+  "adres": "KUAFÖR BATUHAN TAŞKIRAN, Samanlı mahallesi asil apartmanı, altı 248/B, Yeşilyurt",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -8274,7 +8394,8 @@
   "fsq_id": "648057bf7580d11aedf50c18",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "249b7740-3415-457b-8d73-997f67df798d"
  },
  {
   "ad": "KUAFÖR BERBER ÖMER",
@@ -8382,7 +8503,7 @@
   "fsq_id": "57f130f5cd1034296f37f633",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0e99110c-b0d8-4c96-bd02-74b96dbfb6c9",
   "alt": "berber"
  },
@@ -8497,7 +8618,8 @@
   "fsq_id": "68e3c97d46e5a741f36e7f59",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "6c8ec30f-b74c-4f6d-965f-64a5d99e3b41"
  },
  {
   "ad": "KUAFÖR İBRAHİM ŞANLI KANALBOYU",
@@ -8524,7 +8646,7 @@
   "fsq_id": "57ed3568498e971d0f8c4eff",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7643f532-42f1-4e68-8910-a36bbe3d151b"
  },
  {
@@ -8717,6 +8839,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Karizma Erkek Kuaförü",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Selvi Sk. No:2 D:4, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.42410659790039,
+  "lng": 38.36551284790039,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.42410659790039,38.36551284790039",
+  "yandex_url": "https://yandex.com/maps/?text=Karizma Erkek Kuaförü&ll=38.36551284790039%2C38.42410659790039&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "caaf8646-5936-4034-b33a-3b77e443a902",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Karizma Kuaför Ve Genel Bakım Merkezi",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -8822,7 +8973,8 @@
   "fsq_id": "64a15e6dd79c2d7223b13133",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "dfb3199f-49b8-4c7a-ba4d-48cb9af120e5"
  },
  {
   "ad": "Kemal Sülük Hair Studio",
@@ -8850,7 +9002,9 @@
   "fsq_id": "69e4caeddf34ce1c0e9bbda5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "8fd6fe7d-1421-4ef3-b55a-4e8aeb3bcd43",
+  "alt": "berber"
  },
  {
   "ad": "Kent Erkek Kuaförü",
@@ -8931,7 +9085,7 @@
   "fsq_id": "53c541d1498eaa626ed23756",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8c914e8e-0309-4fc9-aa09-a8a7e7257b03",
   "alt": "berber"
  },
@@ -9259,6 +9413,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Kuafor Servet",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Atmalı Sok. No:6 D:B, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": "(0422) 323 59 38",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.34697341918945,
+  "lng": 38.31843948364258,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.34697341918945,38.31843948364258",
+  "yandex_url": "https://yandex.com/maps/?text=Kuafor Servet&ll=38.31843948364258%2C38.34697341918945&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "527b9a57-ddc1-4794-a6fc-9fa65037ae0f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuafor Ömer",
@@ -9618,7 +9801,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d110951735"
   ],
-  "adres": null,
+  "adres": "Zapcıoğlu Cd. 14B, Yeşilyurt",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -9636,7 +9819,8 @@
   "fsq_id": "575ddb74498eb80b3ad6dfbc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b7d63768-f231-4203-b9a2-6057c2ff74c0"
  },
  {
   "ad": "Kuaför C&S",
@@ -9663,7 +9847,8 @@
   "fsq_id": "5ebe9b0fe51d910008fd84dd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ccd08061-0b73-4dbb-9b07-cd99e1346c51"
  },
  {
   "ad": "Kuaför CEYDA",
@@ -10232,7 +10417,7 @@
   "fsq_id": "5206274011d265b50878f877",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4984d8e5-542f-4b68-a955-fce780b4b86f"
  },
  {
@@ -10260,7 +10445,7 @@
   "fsq_id": "55e85d40498edd01d378f1da",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "eabe5ee5-56e0-4a97-b635-9d644af8dec8",
   "alt": "berber"
  },
@@ -10671,7 +10856,7 @@
   "overture_id": "52791113-5aa5-4e0b-b564-0db4dd97527c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaför Miraç",
@@ -10834,7 +11019,7 @@
   "fsq_id": "60af983ebbc12c339b4d94ae",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7f4c3538-50ab-4c56-85e5-975eb7798f41"
  },
  {
@@ -10916,7 +11101,8 @@
   "fsq_id": "548c1871498e27d8478ca97f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4a7faeb8-d9f0-4a67-a8ad-171bc9177000"
  },
  {
   "ad": "Kuaför Sedat",
@@ -11080,7 +11266,7 @@
   "overture_id": "93b7bca2-042a-491a-8c7c-2056587503a4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaför Sempati",
@@ -11164,6 +11350,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Kuaför Sevinç",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Mehmet Buyruk Caddesi, Tezkire Sok., Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": "(0422) 325 63 33",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.34886169433594,
+  "lng": 38.3322639465332,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.34886169433594,38.3322639465332",
+  "yandex_url": "https://yandex.com/maps/?text=Kuaför Sevinç&ll=38.3322639465332%2C38.34886169433594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1d941e5d-ad95-4e95-8ad3-5f541f654759",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Kuaför Süleyman",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -11242,7 +11457,7 @@
   "fsq_id": "58bec9518ee56038ab4f1765",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7c124921-8a35-43b3-a53a-a81a535fa02a"
  },
  {
@@ -11351,7 +11566,7 @@
   "fsq_id": "53878518498e46ffbbba3333",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "02323d88-3e83-431b-8b8b-6ce3039ee266"
  },
  {
@@ -11460,7 +11675,7 @@
   "fsq_id": "58f1c8d9419a9e0b7f6a78cc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ea3e9e7b-2236-4823-99b3-464ad9d0957c"
  },
  {
@@ -11623,7 +11838,8 @@
   "fsq_id": "5397f698498ef452b157701f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b6271887-3ae8-4671-9083-9a45451d992a"
  },
  {
   "ad": "Kuaför sefer",
@@ -11867,7 +12083,7 @@
   "fsq_id": "5b796732c62b49002c68364b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "351180d7-fe75-4f48-9312-e776ddd9678e",
   "alt": "berber"
  },
@@ -12058,7 +12274,7 @@
   "fsq_id": "53ca7428498e709f53cc4179",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cb91b78e-ed66-4d0a-82fd-c3d97c16e94f",
   "alt": "berber"
  },
@@ -12195,8 +12411,37 @@
   "fsq_id": "5783811f498e7519bf026d38",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f57faac0-f1be-40b5-87d3-a3a665a44294"
+ },
+ {
+  "ad": "Lounge Coiffeur Malatya",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Şahmiray Grup İnşaat, İsmet Paşa Caddesi 267/A, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.309993743896484,
+  "lng": 38.26473617553711,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.309993743896484,38.26473617553711",
+  "yandex_url": "https://yandex.com/maps/?text=Lounge Coiffeur Malatya&ll=38.26473617553711%2C38.309993743896484&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "cfd33501-88f1-4b2e-89b1-1a5875bb6aae",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lâl Güzellik Salonu",
@@ -12549,7 +12794,7 @@
   "overture_id": "473251d1-e75d-4c60-aa64-495a7487613f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Malatya Orduevi Bayan Kuaför",
@@ -12981,7 +13226,7 @@
   "fsq_id": "52a44f2811d28c71e13becef",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e3cbb275-3942-435a-82e0-91cd16f04f7c",
   "alt": "berber"
  },
@@ -13094,6 +13339,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Mess Hair Studio",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Samanlı Mah. Fahri Kayahan Bulvarı Defne Sitesi Altı, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.33086395263672,
+  "lng": 38.28559494018555,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.33086395263672,38.28559494018555",
+  "yandex_url": "https://yandex.com/maps/?text=Mess Hair Studio&ll=38.28559494018555%2C38.33086395263672&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ae794df9-f586-4f2b-961f-f9c2b1f7fc1d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Metin Erkek Kuaförü",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -13118,7 +13392,8 @@
   "fsq_id": "5353e608498ef2ac2076d272",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "115f3c99-e00a-48ec-8a06-3e7d9d5b844c"
  },
  {
   "ad": "Mia Güzellik Salonu",
@@ -13201,7 +13476,7 @@
   "overture_id": "43052a07-6c22-4ba1-a1bd-d72209ccaf98",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Milenyum Erkek Kuaförü",
@@ -13257,7 +13532,7 @@
   "overture_id": "bfb61be0-70b8-46d0-be17-d16e21165a4b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mimoza Man Hair",
@@ -13311,7 +13586,7 @@
   "fsq_id": "591342f2724750566d0259e4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9f423e62-01ad-4683-ada7-5a43e07c8cda"
  },
  {
@@ -13532,6 +13807,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Murat Songul Bayan Kuaforu",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "ziraat bankası bitişiği, İzzetiye mah şehit servet aktaş cad no4 kat1, Kapalı çarşı yanı, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": "(0422) 324 61 56",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.34819030761719,
+  "lng": 38.31769561767578,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.34819030761719,38.31769561767578",
+  "yandex_url": "https://yandex.com/maps/?text=Murat Songul Bayan Kuaforu&ll=38.31769561767578%2C38.34819030761719&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "59b0d796-834b-42c4-a5a9-1d0fd75dd8aa",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Murat Çetin Erkek Kuaför Salonu",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -13557,6 +13861,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Murat Örnek",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Atmalı Sok. No:14/A, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.muratornek.com",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.346858978271484,
+  "lng": 38.31835174560547,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.346858978271484,38.31835174560547",
+  "yandex_url": "https://yandex.com/maps/?text=Murat Örnek&ll=38.31835174560547%2C38.346858978271484&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d3b2f2c3-d14d-4081-9529-70f372f926fc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Murat şanlı bayan kuafor",
@@ -13963,7 +14296,7 @@
   "overture_id": "7a9d2b89-a04e-4d23-83cc-e01d4dc9ee8e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nice Woman",
@@ -14019,7 +14352,7 @@
   "overture_id": "b8d0e07c-0c6d-4103-9f97-41078371a437",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nişantaşı Kuaför",
@@ -14264,7 +14597,7 @@
   "overture_id": "112b65df-74be-4d3a-be5d-0cff0712dcc3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Oktay Kuaför Salonu",
@@ -14561,7 +14894,7 @@
   "fsq_id": "502fa44ee4b021f7a517cd7d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0a7f0a5a-42ec-40a8-bb71-eb217df63fe1"
  },
  {
@@ -15461,7 +15794,7 @@
   "overture_id": "68650137-7406-40d1-9007-47f2e78dfe99",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Röfle Kuaför",
@@ -15974,7 +16307,7 @@
   "fsq_id": "56005650498e1b505c9304b2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f3a15000-8fd0-4373-9698-54eb0ffa6976",
   "alt": "berber"
  },
@@ -16084,7 +16417,7 @@
   "fsq_id": "52de3f28498ef27c6fc36fd1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "61b71e3d-f549-4ce3-a383-b650b23fd390"
  },
  {
@@ -16573,7 +16906,7 @@
   "fsq_id": "553bba94498eb9779e4f4608",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a8d488a9-0b1b-4932-9a95-3d92746cc0ae"
  },
  {
@@ -16655,7 +16988,7 @@
   "fsq_id": "5901e166bb8d366fead2f497",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d9c74514-ca26-420a-92f4-9c1908724791",
   "alt": "berber"
  },
@@ -16738,7 +17071,7 @@
   "fsq_id": "558b0c10498e5fe9269ab471",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "15420640-1674-4e30-b3a4-ebf445426501"
  },
  {
@@ -17041,7 +17374,7 @@
   "fsq_id": "5b1063d8a6031c002cee1559",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f9e76998-d56c-4dd8-b46d-a70a997e5a5c"
  },
  {
@@ -17123,7 +17456,7 @@
   "fsq_id": "5827142a27e8a32a799322dd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d1a4f24a-1773-41bb-8805-cb49c0ee26fc",
   "alt": "berber"
  },
@@ -17180,7 +17513,7 @@
   "fsq_id": "52406bc5498eef0d37beae79",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "61e11759-712d-4596-88ae-cea349edc357"
  },
  {
@@ -17237,7 +17570,7 @@
   "overture_id": "56a5b326-f2a6-4ea8-92c8-ddc267f1fbdb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Salon Mustafa Çelik",
@@ -17345,7 +17678,8 @@
   "fsq_id": "509d302be4b0388824477b91",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "9d58c98a-20ae-4455-a865-c1f4a17615fb"
  },
  {
   "ad": "Salon Orènza",
@@ -17374,7 +17708,7 @@
   "overture_id": "793d339d-7fb7-4559-81c0-cb03ff7018ae",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Salon Parlement",
@@ -17617,7 +17951,7 @@
   "fsq_id": "53dd0673498e5257681204df",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c22af3e5-1838-4644-ba44-50e06e746308"
  },
  {
@@ -17861,7 +18195,7 @@
   "fsq_id": "5702948b498e04e8b527c1fd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "82c91575-7106-4462-9133-a12c5b279a45"
  },
  {
@@ -18079,7 +18413,7 @@
   "fsq_id": "52593860498e33234b063e24",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e9faea79-a4f3-4e09-a66e-7be6c8b5d1ca"
  },
  {
@@ -18326,6 +18660,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "San Kuaför Malatya",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Çevre Sk. Mağaza No:174/4, Battalgazi",
+  "il": null,
+  "ilce": "Battalgazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.sankuafor.com/san-kuafor-malatya",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.34824752807617,
+  "lng": 38.29876708984375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.34824752807617,38.29876708984375",
+  "yandex_url": "https://yandex.com/maps/?text=San Kuaför Malatya&ll=38.29876708984375%2C38.34824752807617&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f21983b0-0e75-446a-8e7e-6720f0591f69",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Sana Özel Kuaför Salonu",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -18407,6 +18770,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Selcuk Ornek",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Fahri Kayahan Blv. No:147, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.328250885009766,
+  "lng": 38.2886848449707,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.328250885009766,38.2886848449707",
+  "yandex_url": "https://yandex.com/maps/?text=Selcuk Ornek&ll=38.2886848449707%2C38.328250885009766&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "402eea6a-0843-44d5-8425-8bd4ba5af0d7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Selda Bayan Kuaför Salonu",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -18433,7 +18825,7 @@
   "overture_id": "30103c63-700a-4306-868d-f20c2c6faeb2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Selman Kuaför",
@@ -19120,7 +19512,7 @@
   "fsq_id": "55bb4b02498ecf52cff9c96b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "13504e26-eef7-456d-a021-52a5a65ab6af"
  },
  {
@@ -19555,8 +19947,37 @@
   "fsq_id": "5b8588ffe1f0aa002c18e136",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4be69f6e-e7e0-4aa2-9e58-d640a30c446e"
+ },
+ {
+  "ad": "The Garden Hair Studio",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Gülümser Cd 71/A, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.336124420166016,
+  "lng": 38.28095626831055,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.336124420166016,38.28095626831055",
+  "yandex_url": "https://yandex.com/maps/?text=The Garden Hair Studio&ll=38.28095626831055%2C38.336124420166016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "949b87ae-1018-4ba3-a73e-1db39b37a51c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tolga Olgun Kuafor Salonu",
@@ -19720,7 +20141,7 @@
   "overture_id": "d2ac4e53-60ad-409d-855c-a87c3aece76a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trend Line",
@@ -19774,7 +20195,7 @@
   "fsq_id": "5263bb2811d2127e4a711509",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "dad02c31-5843-49ec-ae71-2ad6a2fd8c83"
  },
  {
@@ -19898,7 +20319,7 @@
   "ilce": null,
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "https://www.instagram.com/tubaonel/?hl=tr",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -19911,7 +20332,8 @@
   "fsq_id": "5a89444d92e7a97e7ef81ba6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "370964a3-284e-447b-a319-58dad5896e49"
  },
  {
   "ad": "Tuba Önel Kuaför",
@@ -20426,7 +20848,7 @@
   "fsq_id": "5559febe498ed51f77237d5f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ccc7d877-3783-4b77-9fa8-4cd523c2e15d"
  },
  {
@@ -20913,7 +21335,7 @@
   "fsq_id": "55a82bb8498e117d748d9e04",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f3083670-932b-4ce4-8423-af129b2e4456"
  },
  {
@@ -21105,7 +21527,7 @@
   "overture_id": "8a7b11f2-1d73-4e68-920b-c3d8fb7540e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yıldız Erkek Kuaförü",
@@ -23216,7 +23638,7 @@
   "fsq_id": "55169e69498e6475177a03af",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "20221f85-8bd7-4f82-bba4-4e75611dedc6"
  },
  {
@@ -23460,7 +23882,7 @@
   "fsq_id": "5634c1ac498e29329dbbc11d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6eeacb03-ae09-40ee-99be-8419fc06032d",
   "alt": "berber"
  },
@@ -24570,7 +24992,7 @@
   "fsq_id": "536df5fa498e60f827cba334",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a2c5687f-3608-43c4-813b-3c99bbe9233e"
  },
  {
@@ -25844,6 +26266,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Ünlü Makas Erkek Kuaför Salonu",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Karagöz Cd. No:3, Yeşilyurt",
+  "il": null,
+  "ilce": "Yeşilyurt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.32909393310547,
+  "lng": 38.30885314941406,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.32909393310547,38.30885314941406",
+  "yandex_url": "https://yandex.com/maps/?text=Ünlü Makas Erkek Kuaför Salonu&ll=38.30885314941406%2C38.32909393310547&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "aad81b9f-7a85-4421-a9fc-f91f41bffad6",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Üstün-el Berber Salonu",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -26408,7 +26859,7 @@
   "fsq_id": "57e27ed3498e6882f255c038",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c9601998-9602-4184-be58-07c87b35eadd",
   "alt": "berber"
  },

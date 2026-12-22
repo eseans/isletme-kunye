@@ -31,7 +31,7 @@
   "overture_id": "1f2afa60-bacf-4ef8-9a63-7d050b575817",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bilen Spa Masaj Salonu",
@@ -65,7 +65,7 @@
   "overture_id": "ea71ebef-e8ac-41f5-a337-648fc3c89551",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dahi Bebek SPA & Masaj Merkezi",
@@ -94,7 +94,7 @@
   "overture_id": "e7dffd6a-4d7c-4463-8e2e-0d20b8a8fb2c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dahi Bebek SPA & Masaj Merkezi",
@@ -123,7 +123,7 @@
   "overture_id": "baa8528b-da5d-478f-acd5-dd6262df7279",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elegance Club - Fitness & SPA",
@@ -152,7 +152,9 @@
   "fsq_id": "4e6b21c61520f3f5244eee2d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "f078baa4-bfcb-47c7-a756-97ac20ae1689",
+  "alt": "spa"
  },
  {
   "ad": "Elite World Spa",
@@ -181,7 +183,38 @@
   "fsq_id": "6946f8724a0cdf36aaa45f5f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "2aef0b05-bfea-47fa-9e8f-526c6484585e",
+  "alt": "masaj"
+ },
+ {
+  "ad": "Elite World Spa",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Mıdyat Hanımelı Ev Y, Mardin Çevre Bulvarı 134, Midyat",
+  "il": null,
+  "ilce": "Midyat",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.eliteworldspa.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.432804107666016,
+  "lng": 41.33599853515625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.432804107666016,41.33599853515625",
+  "yandex_url": "https://yandex.com/maps/?text=Elite World Spa&ll=41.33599853515625%2C37.432804107666016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "db4c565e-903c-4d12-8e23-9b17359410ea",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Esref Pasa Hamami",
@@ -292,6 +325,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Kristal Duş",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "yenisehir",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.32026290893555,
+  "lng": 40.723533630371094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.32026290893555,40.723533630371094",
+  "yandex_url": "https://yandex.com/maps/?text=Kristal Duş&ll=40.723533630371094%2C37.32026290893555&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "a6193586-d3b4-48ce-9990-94e64d78254b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Kıbrıs Terapi",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -345,7 +407,7 @@
   "overture_id": "00614051-34b6-43eb-842b-3a2bcbd7492f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Le aura spa.",
@@ -374,7 +436,7 @@
   "overture_id": "2b00fb8e-6880-49b7-b405-684a356103f8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Luxury Spa",
@@ -430,7 +492,7 @@
   "overture_id": "8f6491b0-a9b6-4d27-8d55-4d091872a78b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Miray Cam",
@@ -460,6 +522,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Rosse Masaj Salonu",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "Hürriyet Caddesi 13, Artuklu",
+  "il": null,
+  "ilce": "Artuklu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://instagram.com/rossemasajsalonu?igshid=YmMyMTA2M2Y%3D",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.327388763427734,
+  "lng": 40.71739959716797,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.327388763427734,40.71739959716797",
+  "yandex_url": "https://yandex.com/maps/?text=Rosse Masaj Salonu&ll=40.71739959716797%2C37.327388763427734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b76bb372-c804-4832-ae2b-c343290124d6",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Royal Spa",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -484,7 +575,9 @@
   "fsq_id": "64c10533a861704282974987",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "fb616274-c809-489f-8455-d3a9937f361b",
+  "alt": "spa"
  },
  {
   "ad": "Royal Spa Masaj Mardin",
@@ -513,7 +606,7 @@
   "overture_id": "1eee30e7-28c3-42ce-9f1a-caa5b2a18802",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Selçuk Érkek kuaför v sauna",
@@ -567,7 +660,9 @@
   "fsq_id": "5d905bff5f9d5900082c9228",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "18e02381-6751-4398-a7d2-fc99f8c1be47",
+  "alt": "spa"
  },
  {
   "ad": "Spalar",
@@ -623,7 +718,7 @@
   "overture_id": "d3e8880a-5d42-4205-9e7d-1fa83128a232",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "The Well Spa Mardin Masaj Salonu",
@@ -650,7 +745,7 @@
   "fsq_id": "60e5c2c29f7f843f60088734",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "eefc94f8-ed84-43ca-8002-01a24ba59394",
   "alt": "spa"
  },

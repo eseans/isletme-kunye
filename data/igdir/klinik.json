@@ -269,7 +269,7 @@
   "overture_id": "bf796dd0-b396-4456-9667-bfdc4c6b5393",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Acil Servis",
@@ -674,9 +674,38 @@
   "fsq_id": "503c8b22e4b0eba56e6cc00e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "055a0359-d093-4eaf-b566-414701aabc88",
   "alt": "muayenehane"
+ },
+ {
+  "ad": "Bi Ses İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "İNEGÖL CAD. ÇİFTEPINAR MAH. NO :159 KAPI İÇ NO :1, Doğubayazıt",
+  "il": null,
+  "ilce": "Doğubayazıt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.54677200317383,
+  "lng": 44.0809440612793,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.54677200317383,44.0809440612793",
+  "yandex_url": "https://yandex.com/maps/?text=Bi Ses İşitme Cihazları&ll=44.0809440612793%2C39.54677200317383&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "42321e44-8421-4689-92eb-677144ccca26",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Biyokimya Lab.",
@@ -732,7 +761,7 @@
   "overture_id": "d5a2b132-dd7f-4949-8fcf-ec8f116f7fe3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bulut Hastanesi",
@@ -788,7 +817,7 @@
   "overture_id": "30233d0b-9822-476b-9378-9978d88dadeb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bülen Aydın Aile Sağlığı Merkezi",
@@ -1060,7 +1089,7 @@
   "overture_id": "034c0be2-0165-4ecb-90ad-d4b41a410a9a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Sinan Çelik",
@@ -1634,7 +1663,8 @@
   "fsq_id": "62e790702a3f3a7ebfee7340",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b9cfa940-66fa-41ae-a1d1-2a1c1639ec5c"
  },
  {
   "ad": "Gülpınar Sağlık Evi",
@@ -1823,7 +1853,9 @@
   "fsq_id": "592bbccddb1d811307001866",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "c057a3a2-fce0-4c12-b063-870853ae0c19",
+  "alt": "muayenehane"
  },
  {
   "ad": "Igdır Halk Saglıgı Laboratuvarı",
@@ -1852,7 +1884,7 @@
   "overture_id": "fd51c9ad-ec54-4f22-9225-8d67e6a0910c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Iğdır 112",
@@ -1907,6 +1939,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Iğdır 14 Kasım Aile Sağlığı Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "İrfan Cd.",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.928951263427734,
+  "lng": 44.04839324951172,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.928951263427734,44.04839324951172",
+  "yandex_url": "https://yandex.com/maps/?text=Iğdır 14 Kasım Aile Sağlığı Merkezi&ll=44.04839324951172%2C39.928951263427734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "65cf70c7-f142-4cbf-87cc-2299200dfadc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Iğdır 3 Nolu ASHİ",
@@ -2691,7 +2752,7 @@
   "overture_id": "c609ad4b-b8be-4462-8375-537454409898",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MAVİ Fizik Tedavi ve Özel Eğitm  Rehabilitasyon Merkezi",
@@ -2720,7 +2781,7 @@
   "overture_id": "00148747-16a1-440d-a9b6-aa490d4f87f3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MAY INSAAT DEVLET HASTANESI SANTIYESI",
@@ -2803,7 +2864,7 @@
   "overture_id": "044bb81e-ddf5-4b93-a087-a41bf9775dd7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Abdulhamit Bozyiğit",
@@ -2832,7 +2893,7 @@
   "overture_id": "d1893122-f0e6-4624-af63-6f8ccb5f01d8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Alper TOSUN",
@@ -2859,7 +2920,7 @@
   "fsq_id": "58aea4db005a0f56658e1618",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f29a2160-f146-4239-93e5-58934e787918",
   "alt": "muayenehane"
  },
@@ -2890,7 +2951,7 @@
   "overture_id": "786bf137-99b5-4dfa-8052-b8e9945d2e5e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ortopedi Servisi",
@@ -3000,7 +3061,7 @@
   "overture_id": "4a5ecad5-318c-4927-82e9-68490f27d2ba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Psikiyatri Polikliniği",
@@ -3056,6 +3117,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "SES - DUY Isitme Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Çevreyolu Bulvarı, Doğubayazıt",
+  "il": null,
+  "ilce": "Doğubayazıt",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.54132843017578,
+  "lng": 44.017112731933594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.54132843017578,44.017112731933594",
+  "yandex_url": "https://yandex.com/maps/?text=SES - DUY Isitme Merkezi&ll=44.017112731933594%2C39.54132843017578&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6b471457-5aa9-48d5-ad4e-fd078fa38721",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "SFT Odası",
@@ -3301,6 +3391,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "T.C.Saglik Bakanligi Saglik Mudurlugu",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Atatürk Cd.",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.924556732177734,
+  "lng": 44.04561233520508,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.924556732177734,44.04561233520508",
+  "yandex_url": "https://yandex.com/maps/?text=T.C.Saglik Bakanligi Saglik Mudurlugu&ll=44.04561233520508%2C39.924556732177734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "cfe0d917-566a-4102-b512-07608c5b39bb",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Tacirli Köyü Asm",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -3408,7 +3527,7 @@
   "overture_id": "8fea2880-c590-4145-aec7-30143c218588",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tuzluca Aile Sağlığı Merkezi",
@@ -3572,7 +3691,7 @@
   "overture_id": "9d01965d-4a04-4f04-b4a8-a02af442f75f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yüzbaşılar ASM",
@@ -4250,7 +4369,36 @@
   "overture_id": "ca5ef67c-7a85-4a11-b1d6-622b39ad61db",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Özel Mediza Hastanesi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Çevre Yolu Bulvarı 330, Doğubayazıt",
+  "il": null,
+  "ilce": "Doğubayazıt",
+  "mahalle": null,
+  "telefon": "(0472) 312 21 24",
+  "web": "http://www.medizahospital.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.548099517822266,
+  "lng": 44.0816535949707,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.548099517822266,44.0816535949707",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Mediza Hastanesi&ll=44.0816535949707%2C39.548099517822266&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6cd7f0d7-1a84-44bc-bde2-ac13175af6c5",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Mediza Hastenesi",

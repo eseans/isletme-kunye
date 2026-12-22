@@ -51,7 +51,9 @@
   "fsq_id": "5b40a757de3bbf002be225f4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "c94fcecd-3951-4124-84de-12dfbd0588c4",
+  "alt": "fitness"
  },
  {
   "ad": "Cakırsogut GYM",
@@ -80,7 +82,7 @@
   "overture_id": "e551a20a-f123-4a02-b3e4-89a0dc46b65a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Cizre 100.Yıl Kapalı Spor Salonu",
@@ -241,10 +243,10 @@
   "yandex_url": "https://yandex.com/maps/?text=Fiesta fitness bay bayan  spor salonu&ll=42.191131591796875%2C37.326637268066406&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "683143b7-d73e-481c-8875-dea582b99b8d",
+  "overture_id": "b2536e21-896a-44d6-83e6-38fd56675c7a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fit in Time",
@@ -408,7 +410,7 @@
   "overture_id": "aa9d5ba3-75ee-4a30-bad3-1e7919ff9a47",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MacFit Silopi",
@@ -463,6 +465,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Mehir Fitness Club",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Birlik, 399. Sk. No:1, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.336753845214844,
+  "lng": 41.8882942199707,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.336753845214844,41.8882942199707",
+  "yandex_url": "https://yandex.com/maps/?text=Mehir Fitness Club&ll=41.8882942199707%2C37.336753845214844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e972c2a4-e229-4da0-82a3-d4929e6ec49a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mevcut İmkanlar Fitness",
@@ -545,7 +576,7 @@
   "overture_id": "5e0acd9d-3e4e-47a7-bf40-ba6dced6878c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "SEHR-I NUH OTEL( FITNESS)",
@@ -655,7 +686,7 @@
   "overture_id": "d50a442d-dd4f-469b-954a-bdd828f86495",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sirnak Genclik Kapalı Spor Salonu",
@@ -684,7 +715,7 @@
   "overture_id": "0dd41ffb-eca3-472b-a126-23f196c60eba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sosyal Tesis",
@@ -741,6 +772,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "Sportime Life Club",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Cudi mah. İpekyolu üzeri azma apartmanı bodrum kat sportimelifelup, Silopi",
+  "il": null,
+  "ilce": "Silopi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.24930191040039,
+  "lng": 42.465415954589844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.24930191040039,42.465415954589844",
+  "yandex_url": "https://yandex.com/maps/?text=Sportime Life Club&ll=42.465415954589844%2C37.24930191040039&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1c6193f8-7811-41d1-9c8f-7a7ac09f5854",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "The Fitness Center",
@@ -875,7 +935,7 @@
   "fsq_id": "5138ddf8e4b078a885f930fa",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3020cace-8264-4e24-835f-49d66769c6f5",
   "alt": "fitness"
  },
@@ -959,6 +1019,64 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Üniversite Spor Salonu",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Mehmet emin acar kampüsü",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.50387954711914,
+  "lng": 42.42536926269531,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.50387954711914,42.42536926269531",
+  "yandex_url": "https://yandex.com/maps/?text=Üniversite Spor Salonu&ll=42.42536926269531%2C37.50387954711914&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1331f9c0-0052-40f5-bfa1-37dc0d179c2d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "İdil Fitness Salonu",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Yeni Mahalle, Şırnak/İdil",
+  "il": null,
+  "ilce": "Şırnak/İdil",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.34122848510742,
+  "lng": 41.89234924316406,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.34122848510742,41.89234924316406",
+  "yandex_url": "https://yandex.com/maps/?text=İdil Fitness Salonu&ll=41.89234924316406%2C37.34122848510742&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "dfe05ccc-01b9-4f79-b5d7-d07df6bc835c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şehit Yüzbaşı Erdal Okul Spor Salonu",
@@ -1068,7 +1186,7 @@
   "overture_id": "f8d98709-92d6-466b-8a4a-46fed02be628",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şırnak Gençlik Hizmetleri ve Spor İl Müdürlüğü",
@@ -1096,7 +1214,7 @@
   "fsq_id": "5322ae39498e8a4218c04d78",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "55b34db4-e61d-4494-9f67-889e1d7c152c",
   "alt": "fitness"
  },

@@ -52,7 +52,7 @@
   "fsq_id": "53dbb4e5498e411c7507dea9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a5503d57-4692-4da4-b985-220eff2c4d91"
  },
  {
@@ -109,7 +109,7 @@
   "overture_id": "11a830db-6261-48c9-9001-9e81a6f80b10",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "As Women Güzellik Merkezi",
@@ -217,7 +217,7 @@
   "fsq_id": "5b5dd45460d11b0039fc2f9f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a1ff05fc-f90a-43f7-b9df-344e38f13e93",
   "alt": "tirnak"
  },
@@ -327,7 +327,9 @@
   "fsq_id": "534d0e31498e7f2890da41ff",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "37f81979-0d55-4202-8a63-7ae92944d5b8",
+  "alt": "tirnak"
  },
  {
   "ad": "Beşiktaş erkek kuaförü",
@@ -437,7 +439,7 @@
   "overture_id": "0ab8c47d-c58c-4a32-98c5-d77ab9d353c9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Coşkun Dilek Bayan Kuaförü",
@@ -466,7 +468,7 @@
   "overture_id": "9da06f61-33df-4232-bc90-2d1c51562a72",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Daisy Güzellik Salonu ve Kuaför Hizmetleri",
@@ -495,7 +497,7 @@
   "overture_id": "01d3b401-8573-4089-a97a-837e374dc86d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Değişim",
@@ -578,7 +580,7 @@
   "overture_id": "aa615d55-a504-4598-b501-18c3e93b2c94",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Divva's Güzellik Merkezi",
@@ -688,7 +690,7 @@
   "overture_id": "205bd7ea-ef3a-41f1-acb0-fb0ff8fcb313",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Emre Tapanoğlu Coiffure",
@@ -715,7 +717,9 @@
   "fsq_id": "693d633de99619676af70b25",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "12fd6243-ceba-4834-b847-d7094ebf1920",
+  "alt": "tirnak"
  },
  {
   "ad": "Erzincan Bayan Kuaförü",
@@ -883,6 +887,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Gürber Güzellik Salonu",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Gür-Ber Güzellik Salonu, Ordu Cd. Selçuk Yergün İş Merkezi no:6/202 Kat:2 Daire:2",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0446) 224 59 99",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.7476692199707,
+  "lng": 39.491241455078125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.7476692199707,39.491241455078125",
+  "yandex_url": "https://yandex.com/maps/?text=Gürber Güzellik Salonu&ll=39.491241455078125%2C39.7476692199707&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1be81af9-4eae-43c5-9904-973ae3d482bd",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Kuaför Altınfırça",
   "sektor": "guzellik-salonu",
   "kategori": "guzellik-salonu",
@@ -991,7 +1024,7 @@
   "fsq_id": "5c8d0bc8121384002cb0002c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6d8e8e73-024b-4e4a-a1a6-e5e7435a7a09",
   "alt": "tirnak"
  },
@@ -1022,7 +1055,7 @@
   "overture_id": "5464a5f3-0695-43cf-9008-cd570cac8a2f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaförüm Kadir Çakmaksiz",
@@ -1108,7 +1141,7 @@
   "overture_id": "fdb42094-7b58-4b9c-ad86-25580fd36803",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lilium & White Güzellik Erzincan",
@@ -1137,7 +1170,7 @@
   "overture_id": "bf12666d-55c9-46b4-8592-b29b0a648522",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medismile",
@@ -1245,7 +1278,7 @@
   "fsq_id": "69eb37d711a22a7f0277a537",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "300bf4fd-5c48-409c-ba5c-9ef5ea0094a8"
  },
  {
@@ -1300,7 +1333,7 @@
   "fsq_id": "5ba3d20dba57b4002c63d0ce",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "170b7387-4592-437d-a1ec-f078e23fcf58"
  },
  {
@@ -1331,6 +1364,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "MovAy Beauty",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Muhsin Yazıcıoğlu Cd. No:15 Kat:3 Daire:59",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.74905776977539,
+  "lng": 39.49233627319336,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.74905776977539,39.49233627319336",
+  "yandex_url": "https://yandex.com/maps/?text=MovAy Beauty&ll=39.49233627319336%2C39.74905776977539&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5132fb93-55d3-4bc9-8ae7-eaf721f2af3b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "New Gold Royal",
   "sektor": "guzellik-salonu",
   "kategori": "guzellik-salonu",
@@ -1356,7 +1418,7 @@
   "fsq_id": "5b6ed12fc9f907002cd22ffe",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "dd0ba7fc-f56a-4273-b0a2-d50ebc7d277c",
   "alt": "tirnak"
  },
@@ -1385,7 +1447,9 @@
   "fsq_id": "51fe62c3498e70c6e5e24d43",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a8cd10a0-ad15-4c57-a7b1-92e8de369e0d",
+  "alt": "tirnak"
  },
  {
   "ad": "Orkide Bayan Kuaför",
@@ -1441,7 +1505,7 @@
   "overture_id": "87252a8e-02c0-4f7a-bf56-592e58d3ea33",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Platin Kuaför",
@@ -1525,7 +1589,7 @@
   "overture_id": "c2cc6eb9-cad8-44b4-b1c5-8a0dcc9e3adf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Selma&Veda Güzellik Salonu",
@@ -1581,7 +1645,7 @@
   "overture_id": "d675f09a-bb47-4b88-ae49-5bf3af5d853e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sevgi Kuaför",
@@ -2151,7 +2215,9 @@
   "fsq_id": "695e37414088d83fc4277f59",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d080ee5e-c73d-4845-be04-01505d59bc95",
+  "alt": "tirnak"
  },
  {
   "ad": "Özgül Bayan Kuaförü",
@@ -2178,7 +2244,7 @@
   "fsq_id": "5205e15111d2040254b3374e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ba6f426a-87f2-498d-9198-798a9d78a44d"
  },
  {
@@ -2208,7 +2274,7 @@
   "overture_id": "7b4f6735-8461-4b94-9bf3-290000593f85",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özlem Güler Medikal Estetik Ve Güzellik",
@@ -2316,8 +2382,9 @@
   "fsq_id": "52ecef29498ecf65638ac736",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-26",
-  "overture_id": "2d48a11d-74b5-462f-8bba-7063acd11aaa"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "2d48a11d-74b5-462f-8bba-7063acd11aaa",
+  "alt": "tirnak"
  },
  {
   "ad": "İstanbul Bayan Kuaförü",

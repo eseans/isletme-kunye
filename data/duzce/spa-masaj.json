@@ -84,7 +84,7 @@
   "fsq_id": "69bff380c443a271363c1c19",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c5183caf-cb89-4b43-b053-430e6bbe0802",
   "alt": "masaj"
  },
@@ -129,7 +129,12 @@
   "mahalle": null,
   "telefon": null,
   "web": null,
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/duruspaduzce"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -141,7 +146,9 @@
   "fsq_id": "66bc996ae18cd94f61ea1f8c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "086a8b9d-80a0-4b33-a814-1fd0ff9ab694",
+  "alt": "spa"
  },
  {
   "ad": "Duru Spa Madaj Salonu",
@@ -256,7 +263,7 @@
   "overture_id": "ca0b9fce-1454-450b-9d16-7296b41200ad",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Düzce Doruk masaj salonu",
@@ -285,7 +292,7 @@
   "overture_id": "a8125793-1b92-475c-808f-b80b810c881b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eftenia Thermal Resort&Spa",
@@ -395,7 +402,7 @@
   "overture_id": "2935e590-d28f-4736-958c-ec4f67bd5508",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Güral Sapanca",
@@ -560,7 +567,7 @@
   "overture_id": "4a3aaff3-f3c9-4a24-b5f1-7c7d9c0aea2f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Osmanlı Hamamı&Sauna",
@@ -696,7 +703,7 @@
   "fsq_id": "518e36d4498e7928f4a1475a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "84460991-4c1b-4cb4-806a-12d7cce67bd3",
   "alt": "spa"
  },
@@ -725,9 +732,38 @@
   "fsq_id": "5c25167912c8f0002c926589",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f3be6a2b-0204-41ea-b0c7-aa538214f9f5",
   "alt": "spa"
+ },
+ {
+  "ad": "Stella Spa",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Nusrettin Mah",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.84171676635742,
+  "lng": 31.15447235107422,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.84171676635742,31.15447235107422",
+  "yandex_url": "https://yandex.com/maps/?text=Stella Spa&ll=31.15447235107422%2C40.84171676635742&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5ba5f4ab-b255-459b-a930-442d7845b2eb",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sürur Otel Spa&Wellness",
@@ -756,7 +792,7 @@
   "overture_id": "3822a7ed-3bfa-4816-8b00-9ed4f9ad8d1f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sürur Otel Spa&Wellness",
@@ -785,7 +821,7 @@
   "overture_id": "357dcbf8-01d6-437c-b181-8ec58c477112",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Taksim İnternational Abant Palace Turk Hamami",
@@ -871,7 +907,7 @@
   "overture_id": "ca533f64-8dfa-4314-9b93-8d7eefb5b06a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "sarot termal otel",

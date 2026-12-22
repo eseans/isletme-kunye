@@ -51,7 +51,8 @@
   "fsq_id": "68d50cafa95f6e14b40697ff",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "2e882d38-cad8-4673-b864-9705e0283b8e"
  },
  {
   "ad": "Acar Veteriner Kliniği",
@@ -132,7 +133,8 @@
   "fsq_id": "60cb760a3c86167665c39b96",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "cb7b93ea-03b4-4169-ba0c-08fb9b5e0a10"
  },
  {
   "ad": "Afyon Damizlik Sigir Yetisticileri Birliği İHSANİYE",
@@ -188,7 +190,7 @@
   "overture_id": "2438b340-fb99-4ecc-883f-89b9b8ca2a67",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Afyon Veteriner Kliniği",
@@ -217,7 +219,7 @@
   "overture_id": "0dcb995a-e944-4cf3-804b-27a7e5c59946",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Afyonkarahisar Damizlik Sigir Yetisiriciligi Birligi",
@@ -359,7 +361,7 @@
   "overture_id": "8fb9d488-8f5d-49c8-91a8-b6479a4794d8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://static.parastorage.com/client/pfavico.ico"
  },
  {
@@ -387,7 +389,7 @@
   "fsq_id": "61e9378e56fcf12109725e6e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2b8c0dc2-c456-4023-97c7-77d19774e7e3"
  },
  {
@@ -417,7 +419,7 @@
   "overture_id": "cf99ca60-d6e5-49ce-8675-ecc303ccefb3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Atılgan Veteriner Kliniği",
@@ -500,7 +502,7 @@
   "overture_id": "52fa4839-252e-46be-a9fe-fbc4b998345c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aynacı Veteriner Kliniği",
@@ -556,7 +558,7 @@
   "overture_id": "003894c1-a623-4134-96f2-994d73ab8e41",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aşkın Veteriner Kliniği",
@@ -612,7 +614,7 @@
   "overture_id": "160f3c60-ac9f-46de-9b23-eaf87017b931",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Berat Veteriner Kliniği",
@@ -639,7 +641,7 @@
   "fsq_id": "562f4f30498e78251da25517",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6fcb652f-5af5-42b6-9de8-5bd997449039"
  },
  {
@@ -670,6 +672,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "Bolvadin Nefes Veteriner Kliniği",
+  "sektor": "veteriner",
+  "kategori": "veteriner",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "veterinarian"
+  ],
+  "adres": "Emrullah mahallesi büyük hamam karşı , Bolvadin",
+  "il": null,
+  "ilce": "Bolvadin",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.7126350402832,
+  "lng": 31.042572021484375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.7126350402832,31.042572021484375",
+  "yandex_url": "https://yandex.com/maps/?text=Bolvadin Nefes Veteriner Kliniği&ll=31.042572021484375%2C38.7126350402832&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8751d7a8-c947-41ba-8a82-5346e4b3af03",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bozdağ Veteriner Kliniği",
@@ -725,7 +756,7 @@
   "overture_id": "147f1b6a-da8f-4895-abea-c3f6b9563849",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Can Pet House Erenler VeterİNer KlİNİĞİ",
@@ -754,7 +785,7 @@
   "overture_id": "10241636-9262-4fd8-997c-22c41526b2c3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Can Veteriner Klinigi",
@@ -783,7 +814,7 @@
   "overture_id": "81f34b6d-9fec-47a4-96bb-e668bb53a2c3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DOĞA VETERİNER KLİNİĞİ",
@@ -920,7 +951,7 @@
   "overture_id": "50ef2893-8c97-46ca-85d0-7e6fa82722aa",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doğuş Veteriner",
@@ -1006,7 +1037,7 @@
   "fsq_id": "68d093a924b4427db084350e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e4fb3485-4ae1-4ddc-9aa2-b6dabcf8ade3"
  },
  {
@@ -1063,7 +1094,7 @@
   "overture_id": "03b82df0-3da5-4175-9c35-c3fc2a5dacea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fırat Veteriner Kliniği",
@@ -1173,7 +1204,7 @@
   "overture_id": "2181b60c-07da-4c25-8438-f8fb79faf170",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gokmenler Hayvancılık",
@@ -1202,7 +1233,7 @@
   "overture_id": "e0a1576b-e776-4005-a5b0-3799ad9f166e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "GÖKTUĞ VET. KLİNİL",
@@ -1258,7 +1289,7 @@
   "overture_id": "e0803a02-3b6d-4d96-9376-37ac4badc261",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "HACER VETERİNER KLİNİĞİ",
@@ -1314,7 +1345,7 @@
   "overture_id": "57fdb65c-0a0b-43f2-bd8c-8e55d8a3ad0f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kale Veteriner Kliniği",
@@ -1343,7 +1374,7 @@
   "overture_id": "a466769c-6b77-4c08-bee3-685e5de6cfdf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kartallar Ltd.Şti. - Afyon",
@@ -1426,7 +1457,7 @@
   "overture_id": "21488267-f65e-4aae-a18c-9f696db32324",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kocatepe Veteriner Kliniği",
@@ -1480,7 +1511,7 @@
   "fsq_id": "5936f0794febd579076b7783",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5327d73a-a1de-4f92-9ba6-72677c728972"
  },
  {
@@ -1510,7 +1541,7 @@
   "overture_id": "32782ff9-3f66-41a6-b858-cd095b23b1df",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Köpekleri Dünyası",
@@ -1539,7 +1570,7 @@
   "overture_id": "195cec26-09e3-4e43-9e6b-03e91d363e9d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kümes Kanatlı Veteriner Kliniği",
@@ -1595,7 +1626,7 @@
   "overture_id": "98666cef-a716-4a31-8b40-60712c8b9467",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Novavet",
@@ -1651,7 +1682,7 @@
   "overture_id": "ccf7c3bf-b481-4849-abfb-c13c8f72c331",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Patikar Veteriner",
@@ -1713,7 +1744,7 @@
   "fsq_id": "5ce6cb600d173f002ce95d2f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e2fb7663-2e8d-48d3-9cd9-9b3e4b2c4cd4"
  },
  {
@@ -1743,7 +1774,7 @@
   "overture_id": "361a071a-63c5-43ea-ac3d-783fdbac5c91",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Peos Koyunculuk",
@@ -1772,7 +1803,7 @@
   "overture_id": "b32b9f64-89ee-4c6c-b3cf-4db6ac95aba0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pet Beauty Sevde Özer",
@@ -1799,7 +1830,7 @@
   "fsq_id": "67cffd3ae1c40031da42e617",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7635cd8d-4b44-44f6-9103-2c632cca8eb0",
   "alt": "pet-kuafor"
  },
@@ -1909,7 +1940,7 @@
   "fsq_id": "5308b391498e05b2c347ab00",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d7f75d07-72d4-46fc-a54f-d8c391abca31"
  },
  {
@@ -1966,7 +1997,7 @@
   "overture_id": "1f3c14db-92af-4e50-a800-0683d2527888",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sinada Veteriner Kliniği",
@@ -1995,7 +2026,7 @@
   "overture_id": "d92cb55f-6f6e-4992-994f-e5b7b06b033b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sinanpaşa Veteriner Kliniği",
@@ -2159,7 +2190,7 @@
   "overture_id": "eeca5e47-e160-472e-add5-fe2cfa926d38",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tuğra Veteriner Kliniği",
@@ -2267,7 +2298,7 @@
   "fsq_id": "5c07e238a4b51b0039ddbb73",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c027da1a-88b3-4f10-b4e6-dbbcac9c0de0"
  },
  {
@@ -2297,7 +2328,7 @@
   "overture_id": "6da568c0-e1c6-4f5e-a7f6-85e1215d79a1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "VEFA Veteriner Kliniği",
@@ -2326,7 +2357,7 @@
   "overture_id": "15d4283a-3d43-46e6-8991-1f1b60f19cdc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "VEFA Veteriner Kliniği",
@@ -2355,7 +2386,7 @@
   "overture_id": "bb4128ae-b2bb-4bc1-9fc4-5bcdf1de82ce",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Varış Veteriner Klinigi",
@@ -2411,7 +2442,36 @@
   "overture_id": "b1cdd631-5835-4db4-bebe-54b84fe8b6b6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Veteriner Fakultesi Parazitoloji Laboratuvarı",
+  "sektor": "veteriner",
+  "kategori": "veteriner",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "veterinarian"
+  ],
+  "adres": "Afyon Kocatepe Üniversitesi",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.824066162109375,
+  "lng": 30.530366897583008,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.824066162109375,30.530366897583008",
+  "yandex_url": "https://yandex.com/maps/?text=Veteriner Fakultesi Parazitoloji Laboratuvarı&ll=30.530366897583008%2C38.824066162109375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b11c97dc-c0c8-4504-8da3-874a79a06343",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Veteriner Hekim Nevzat Ercan",
@@ -2494,7 +2554,7 @@
   "overture_id": "0d60e488-a973-4ef1-818f-8556effd94ff",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yurdagül Veteriner Kliniği",
@@ -2717,7 +2777,7 @@
   "overture_id": "120eaeba-dc76-438d-a53f-95ec24079adf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çay Veteriner Kliniği",
@@ -2746,7 +2806,7 @@
   "overture_id": "4d863bff-b4c1-43c2-8ead-94adc11efc12",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çetin Veteriner Kliniği",
@@ -2829,7 +2889,7 @@
   "overture_id": "5aeb3bde-b8b4-4581-aa55-854867c32a60",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İdeal Veteriner Kliniği",
@@ -2858,7 +2918,7 @@
   "overture_id": "cdb9ac6a-2031-4e4e-bef3-32219ab89816",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İmza Veteriner Kliniği",
@@ -2914,7 +2974,7 @@
   "overture_id": "c1cd8b2b-f966-468b-a0ba-e300a6004e73",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İzmirlioğlu Çiftliği",
@@ -2943,6 +3003,6 @@
   "overture_id": "a708f3eb-2ff5-4f90-8169-4a6b8c5b1765",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  }
 ]

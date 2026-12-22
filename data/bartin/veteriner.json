@@ -26,7 +26,7 @@
   "overture_id": "2b52d631-cb07-4804-86d6-dc58a7e9497b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Asvet Veteriner Kliniği",
@@ -82,7 +82,7 @@
   "overture_id": "410f9c9f-758c-4de8-8c39-39cbde3cc8c3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ayvet Veterinerlik",
@@ -109,7 +109,7 @@
   "fsq_id": "51711bba498ebeb29e4973d7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2444578a-7afd-4c4a-95a6-8e157472d047"
  },
  {
@@ -139,7 +139,7 @@
   "overture_id": "f20b9735-0a72-44be-9000-b8d9dc77b150",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bartin Anka Veteriner Klinigi",
@@ -168,7 +168,7 @@
   "overture_id": "f0917b63-7ce3-45d6-8f70-9c567200ccc0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bartin Cagdas Pet Veteriner Klinigi",
@@ -226,7 +226,7 @@
   "overture_id": "d5771d7e-e721-4b4d-9f11-8e38fd965531",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bartin Veteriner Klinigi BAR-VET",
@@ -256,6 +256,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Baysal VeterİNer KlİNİĞİ",
+  "sektor": "veteriner",
+  "kategori": "veteriner",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "veterinarian"
+  ],
+  "adres": "Veteriner Klinikleri, Zonguldak Çaycuma Çay Mahallesi Nihat Kantarcı Caddesi 118/B Baysal Veteriner Kliniği, Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.41751480102539,
+  "lng": 32.07615661621094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.41751480102539,32.07615661621094",
+  "yandex_url": "https://yandex.com/maps/?text=Baysal VeterİNer KlİNİĞİ&ll=32.07615661621094%2C41.41751480102539&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f939dd88-0cef-48db-8937-b5373384d811",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Cankatar Hobi Tavukçuluk",
   "sektor": "veteriner",
   "kategori": "veteriner",
@@ -282,7 +311,7 @@
   "overture_id": "04507166-5f1a-4e66-b9ff-1f29aa9b91a8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Cay Vet Veterinet Klinigi",
@@ -311,7 +340,36 @@
   "overture_id": "43492aa0-ae86-4c55-8297-d769212fea68",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Caycuma Veteriner Klinigi Turkvet Veterinerlik",
+  "sektor": "veteriner",
+  "kategori": "veteriner",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "veterinarian"
+  ],
+  "adres": "Burunsuz Sk. No:13/B, Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.42555618286133,
+  "lng": 32.074729919433594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.42555618286133,32.074729919433594",
+  "yandex_url": "https://yandex.com/maps/?text=Caycuma Veteriner Klinigi Turkvet Veterinerlik&ll=32.074729919433594%2C41.42555618286133&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3ebad5b8-ce5f-4259-9983-87f0a2c9ee5d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DOĞANVET Veteriner Kliniği",
@@ -340,7 +398,36 @@
   "overture_id": "581a0d4e-7ab8-4625-abea-f15a4610583a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Doğuş Veteriner Kliniği",
+  "sektor": "veteriner",
+  "kategori": "veteriner",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "veterinarian"
+  ],
+  "adres": "SEKA SİNEMASI KARŞISI, NİHAT KANTARCI CAD. 84/A (ESKİ SGK BİNASI, Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.42039489746094,
+  "lng": 32.07572937011719,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.42039489746094,32.07572937011719",
+  "yandex_url": "https://yandex.com/maps/?text=Doğuş Veteriner Kliniği&ll=32.07572937011719%2C41.42039489746094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "25fab9a2-9cae-47ef-9747-732317b5adb9",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Emin Veteriner Kliniği",
@@ -367,7 +454,7 @@
   "fsq_id": "5936b68a1b0ea560e316431e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "88465be0-e4b6-436d-b879-ca75a459b924"
  },
  {
@@ -424,7 +511,36 @@
   "overture_id": "c92ea091-4305-40cb-a819-e3f1f3be3424",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Eren Veteriner Klinigi",
+  "sektor": "veteriner",
+  "kategori": "veteriner",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "veterinarian"
+  ],
+  "adres": "Asmalı Sk. no:7, Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.42874526977539,
+  "lng": 32.073455810546875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.42874526977539,32.073455810546875",
+  "yandex_url": "https://yandex.com/maps/?text=Eren Veteriner Klinigi&ll=32.073455810546875%2C41.42874526977539&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "72545947-f07e-4095-8b0d-07ee7cfb71bf",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "KAYA Yumurtacılık",
@@ -453,7 +569,7 @@
   "overture_id": "f7eb6719-f4dc-46fb-9416-8030a93dd851",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "KOÇAK Veteriner Kliniği",
@@ -482,7 +598,7 @@
   "overture_id": "287ae1ab-a269-4428-9f37-11ec0e354de0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kar-Vet Veteriner Hizmetleri - Orta Mh.",
@@ -536,7 +652,7 @@
   "fsq_id": "52d2bc0f498e81553c1b66db",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "002ee57a-3aa1-44f4-b90d-24c871d6f37d"
  },
  {
@@ -550,7 +666,7 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0378) 228 89 74",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -564,7 +680,8 @@
   "fsq_id": "5c320b9ce1f0aa002c8a86ef",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1c87d619-dbc9-4b78-96fa-06739db1635c"
  },
  {
   "ad": "Kocabaşoğu Veteinerlik",
@@ -620,7 +737,7 @@
   "overture_id": "bbeef034-1e5f-4b35-a5a9-e7876cb29214",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Köroğlu Veteriner Kliniği",
@@ -649,7 +766,7 @@
   "overture_id": "61be043f-c851-4dac-bf50-388257363271",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nebioğlu Veteriner Kliniği",
@@ -678,7 +795,7 @@
   "overture_id": "4b196511-fbef-492d-980d-801752db3d71",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Patim Veteriner Kliniği",
@@ -707,7 +824,7 @@
   "overture_id": "a9545136-1255-4198-bbb0-3287d431f722",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Perşembe Veteriner Kliniği",
@@ -761,7 +878,7 @@
   "fsq_id": "575c5f85498e32bff95ef692",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "bc5ec33d-81c9-4476-9655-d60ff04bfe23"
  },
  {
@@ -794,7 +911,8 @@
   "fsq_id": "6a3965bc63ed1722b90caa39",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b45d4939-28d5-41d3-9830-be3096a626cb"
  },
  {
   "ad": "Türk Veteri̇ner Kli̇ni̇ği̇ Fi̇lyos",
@@ -850,7 +968,7 @@
   "overture_id": "b67d7e70-986b-4d52-a5d3-821c6c963f1e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yigit Veteriner",
@@ -877,7 +995,7 @@
   "fsq_id": "50e8039de4b0a5a06b6bdcab",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8e808509-f072-40a6-91fb-3324e2f2097c"
  },
  {
@@ -892,7 +1010,7 @@
   "ilce": null,
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "http://cagdaspet.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -905,7 +1023,8 @@
   "fsq_id": "5569a818498e7a84d24b7f7d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a7496aa7-7940-45a0-943b-6c6d1d7ae310"
  },
  {
   "ad": "Öz-Vet veteriner kliniği",
@@ -961,7 +1080,7 @@
   "overture_id": "cfaada22-ac3e-4288-a4a5-d678131d8cc2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özvet Veterinerlik",

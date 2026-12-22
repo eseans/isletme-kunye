@@ -976,7 +976,7 @@
   "fsq_id": "58aea3b39850a03cfb0988c4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7318a608-17c5-4bed-960a-36f053f2967a",
   "alt": "muayenehane"
  },
@@ -2495,7 +2495,7 @@
   "overture_id": "d50ca416-3013-4c17-9520-af6f8eaca611",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Deli Olmak Üzere",
@@ -2591,7 +2591,7 @@
   "ilce": null,
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "https://artidentsivas.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -2605,7 +2605,7 @@
   "overture_id": "4fb0bdc6-90fb-4365-b2c4-a9f246666ffc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DentSivas Ozel Dis Poliklinigi ve Implant Merkezi",
@@ -2639,7 +2639,7 @@
   "overture_id": "14e60111-1641-4f45-a548-a70bd13be568",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
@@ -2913,7 +2913,7 @@
   "overture_id": "60fcf506-a04c-4f50-a76a-9e92bb4f7cf0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doğanşar Devlet Hastanesi Acil Servis",
@@ -3215,7 +3215,7 @@
   "overture_id": "9e67dda6-22fb-40f0-beeb-a643fd560926",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eczanem",
@@ -3325,7 +3325,7 @@
   "overture_id": "67f209d9-c7b7-4e10-99de-7f7dbd5894ea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Evciler Öz Evrensel Medikal",
@@ -3570,7 +3570,7 @@
   "overture_id": "81085e75-ef0e-45c3-b7f5-5890324e8f52",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizik Tedavi Rehabilitasyon Merkezi",
@@ -3624,7 +3624,8 @@
   "fsq_id": "6877a7949d4515166d854c61",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e731dd3b-e3db-41ba-a307-1da8abc484ba"
  },
  {
   "ad": "G Therapy Sivas - Fizik Tedavi",
@@ -3653,7 +3654,7 @@
   "overture_id": "290c84d9-62bf-41fe-bd1b-99b16e2f2e4f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "GRİPLE SAVAŞ VE MÜCADELE VAKFI",
@@ -3817,6 +3818,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Gökmedrese Aile Sağlığı Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Sivas Devlet Hst. 29-2",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0346) 221 55 86",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.74501419067383,
+  "lng": 37.01213073730469,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.74501419067383,37.01213073730469",
+  "yandex_url": "https://yandex.com/maps/?text=Gökmedrese Aile Sağlığı Merkezi&ll=37.01213073730469%2C39.74501419067383&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "88ef1ed9-6da6-4779-9ccc-7309bb5ca97e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gökmedrese Dializ Merkezi",
@@ -4358,7 +4388,7 @@
   "overture_id": "d52867e3-5c57-40ef-bc42-4c74bf2afb84",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hemodiyaliz",
@@ -4495,7 +4525,7 @@
   "fsq_id": "507d3e3be4b08f6ce4912c6f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8a362caa-95e7-44ca-af4e-f4850d4cf029",
   "alt": "muayenehane"
  },
@@ -5284,7 +5314,7 @@
   "overture_id": "04b6d1fe-d1e0-4d7d-a326-15f6ec5d0189",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "May İşitme Cihazları | Sivas Şube",
@@ -5311,7 +5341,9 @@
   "fsq_id": "669aa2f043ebe0708446398a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d590ad96-abee-4081-bfdb-6b73462ef77d",
+  "alt": "muayenehane"
  },
  {
   "ad": "Medicana",
@@ -7022,7 +7054,36 @@
   "overture_id": "c2a9515e-1687-4833-aaf8-341996633e8b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Op. Dr. Mahmut Aluç",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Hisar Office, 49-4. Sk. K:1 No: 102",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0850) 474 66 42",
+  "web": "http://www.mahmutaluc.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.74137496948242,
+  "lng": 37.03019332885742,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.74137496948242,37.03019332885742",
+  "yandex_url": "https://yandex.com/maps/?text=Op. Dr. Mahmut Aluç&ll=37.03019332885742%2C39.74137496948242&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c15dd688-68a1-4da3-9b40-c692c0365b99",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Ömer Kati",
@@ -7132,7 +7193,7 @@
   "overture_id": "404270db-2481-4944-b336-4dca0399311d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "OrtezProtez",
@@ -7324,7 +7385,7 @@
   "overture_id": "fe3df6d0-4393-472e-967d-99bbe8349aaf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pamira Güzellik ve Cilt  Bakım Merkezi",
@@ -7491,6 +7552,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Prof. Dr. Sinan Soylu",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Cumhuriyet Üniversitesi",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.70960998535156,
+  "lng": 37.02959442138672,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.70960998535156,37.02959442138672",
+  "yandex_url": "https://yandex.com/maps/?text=Prof. Dr. Sinan Soylu&ll=37.02959442138672%2C39.70960998535156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ea863c19-b1b0-4c03-a4fc-d80258cae8d6",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Psikoakademi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -7542,7 +7632,7 @@
   "fsq_id": "5aa7af9dccad6b7633cd46ba",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c55754e3-f543-4f3f-a83f-da5c3edc4ead",
   "alt": "muayenehane"
  },
@@ -8465,7 +8555,7 @@
   "overture_id": "6328c25c-f3e0-45de-bfe3-8809bd2366c1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sivas Akupunktur",
@@ -8710,7 +8800,8 @@
   "fsq_id": "58be71287d0f6d48adf27ce4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "06b77452-24fe-4a36-b38b-e957900831ec"
  },
  {
   "ad": "Sivas Dent Diş Hastanesi",
@@ -8793,7 +8884,7 @@
   "overture_id": "25f165d2-3bc3-4d3e-a607-8292680a5633",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sivas Devlet Hastanesi Dahiliye Servisi",
@@ -9009,7 +9100,7 @@
   "fsq_id": "57f36198498e333640ba1861",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "64be2396-36c7-4c2a-8472-b286e6b5b1a1",
   "alt": "muayenehane"
  },
@@ -9497,7 +9588,7 @@
   "fsq_id": "56963b87498ebe5e95dcac67",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ff623980-ef5a-4e3c-bb85-4afb0e4260c3",
   "alt": "muayenehane"
  },
@@ -9933,7 +10024,7 @@
   "overture_id": "106cf968-c2a0-4261-ab23-43a375ebc84b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sivas Obezite Cerrahisi",
@@ -9962,7 +10053,7 @@
   "overture_id": "aa268970-0615-4508-943c-39669e28d411",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sivas Saç Ekim",
@@ -10126,7 +10217,7 @@
   "overture_id": "5b78a4a2-f8f1-417f-b83c-86e48b835b3e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sivas Vivasan",
@@ -10155,7 +10246,7 @@
   "overture_id": "9163eb25-30b0-4c15-ba1d-2044b64a5471",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sivas Yeni Numune Hastanesi Kadın Doğum Polikliniği",
@@ -10347,7 +10438,7 @@
   "fsq_id": "519c731d498edd2136b88c34",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2aa52408-b3ae-4cce-9922-de54009e04b7",
   "alt": "muayenehane"
  },
@@ -10458,6 +10549,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Songül Şeker Lotus Güzellik",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Eski kale mah. Osmanpaşa cad. Arı sitesi A blok Kat:1 Daire :2 Sivas ",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.74699401855469,
+  "lng": 37.01484680175781,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.74699401855469,37.01484680175781",
+  "yandex_url": "https://yandex.com/maps/?text=Songül Şeker Lotus Güzellik&ll=37.01484680175781%2C39.74699401855469&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "59a4ff60-3b3f-4e1e-9c9a-53aa8eb4cdaf",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Songül Şeker Lotus Güzellik ",
@@ -10839,7 +10959,7 @@
   "overture_id": "69a8fff7-47c8-47e1-9327-0cf8d0ef7b4c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Temel Ergün İlk Yardım Eğitim Merkezi",
@@ -11084,7 +11204,36 @@
   "overture_id": "c99a5c0b-d662-4624-87eb-20c3294e26ff",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Ucel Kimya Medikal",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "\"30 Sok, No: 35\"",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0346) 221 45 37",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.750484466552734,
+  "lng": 37.01716995239258,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.750484466552734,37.01716995239258",
+  "yandex_url": "https://yandex.com/maps/?text=Ucel Kimya Medikal&ll=37.01716995239258%2C39.750484466552734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "430eb2bf-59ab-4bc9-a7c5-67d87926c29d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ufukmedikalsivas",
@@ -11113,7 +11262,7 @@
   "overture_id": "efdc84e2-3043-4181-aee2-8586e4b8ffbf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ulaş 1 Nolu ASHİ",
@@ -11277,7 +11426,7 @@
   "overture_id": "fa1c68d6-ca6e-486f-8d29-654e0c65a90f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Viks Sürerken Burnu Yananlar Derneği",
@@ -11333,7 +11482,7 @@
   "overture_id": "2fab7e0c-8eaa-404b-98f3-e24bce79a8f7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "World Of Restless Souls",
@@ -12494,7 +12643,7 @@
   "fsq_id": "5649a07e498ec975f7b8da97",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b2f85a8c-26f3-4f5d-8444-868b3e7cf5e6",
   "alt": "muayenehane"
  },
@@ -12606,7 +12755,7 @@
   "overture_id": "b9ac9090-5832-4990-8800-6a888a58c9b1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "atak toprak  laboratuari",
@@ -13929,7 +14078,7 @@
   "fsq_id": "5352f94d498eb5a763b14920",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7e51a42a-037a-44bb-9007-5b9114b6793f",
   "alt": "muayenehane"
  },
@@ -14662,7 +14811,7 @@
   "overture_id": "e878d9f6-154a-4cc4-91a6-a6a4bde47476",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Onr Sağlık ",
@@ -14691,7 +14840,7 @@
   "overture_id": "83859e84-4e49-4e01-9743-d87a6dc32967",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Sivas Bakım Merkezi",

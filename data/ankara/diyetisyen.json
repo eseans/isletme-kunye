@@ -26,7 +26,7 @@
   "overture_id": "fc928306-4e0e-471c-8bff-abb9df0e3e23",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Almila Fit Life",
@@ -82,7 +82,7 @@
   "overture_id": "480ceef8-d4f4-4176-9df3-4538a92fb8ad",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ankara Diyet",
@@ -111,7 +111,7 @@
   "overture_id": "a43a3920-36f4-4d56-a1fb-c5326f7feba0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Artavil Psikologi",
@@ -222,7 +222,7 @@
   "fsq_id": "5e394ed1c0236b00083aca70",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ffc85da4-6692-4a7c-b80a-0a13087a86eb"
  },
  {
@@ -251,6 +251,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Aybike Gözgü Beslenme ve Diyet Eğitim Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Enver Türkileri Sokak No:6, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.aybikegozgu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.87029266357422,
+  "lng": 32.705406188964844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.87029266357422,32.705406188964844",
+  "yandex_url": "https://yandex.com/maps/?text=Aybike Gözgü Beslenme ve Diyet Eğitim Merkezi&ll=32.705406188964844%2C39.87029266357422&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "28e056ee-f17b-4f68-b393-37799f7d520e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aydinlikevler Fi̇t Yaşam",
@@ -306,36 +335,7 @@
   "overture_id": "d25d52c5-031e-4123-9c7e-db19e1da2c19",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Başkent Diyet ve Yaşam",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "2407. Sk. 11/1, Yenimahalle",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": "http://www.baskentdiyet.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.97874069213867,
-  "lng": 32.689144134521484,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.97874069213867,32.689144134521484",
-  "yandex_url": "https://yandex.com/maps/?text=Başkent Diyet ve Yaşam&ll=32.689144134521484%2C39.97874069213867&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "e72b1e21-8e48-4638-bf74-78035e7208b4",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "BD Çocuk Atölyesi",
@@ -364,7 +364,63 @@
   "overture_id": "6a70dd07-9c97-402f-85a8-805bd27f2524",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "BLG Diyet",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Atatürk Mahallesi Ankara Caddesi İstek İş Merkezi Kat:3 No:5/11",
+  "il": null,
+  "ilce": "Sincan",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.96451026975833,
+  "lng": 32.57971847337162,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96451026975833,32.57971847337162",
+  "yandex_url": "https://yandex.com/maps/?text=BLG Diyet&ll=32.57971847337162%2C39.96451026975833&z=17",
+  "osm_url": null,
+  "fsq_id": "5a1bdabd121384111e631b93",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Başkent Diyet ve Yaşam",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "2407. Sk. 11/1, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.baskentdiyet.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.97874069213867,
+  "lng": 32.689144134521484,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.97874069213867,32.689144134521484",
+  "yandex_url": "https://yandex.com/maps/?text=Başkent Diyet ve Yaşam&ll=32.689144134521484%2C39.97874069213867&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e72b1e21-8e48-4638-bf74-78035e7208b4",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bdm Beslenme Danışmanlığı Diyet Ve Eğitim",
@@ -423,6 +479,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Betden Diyet Kliniği",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "İnönü Mahallesi 1729.cadde No:4/10 VELUX D1 Blok Daire:118, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": "(0850) 474 26 84",
+  "web": "https://www.instagram.com/betuldeniz.zayiflama.guzellik",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.946083068847656,
+  "lng": 32.736846923828125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.946083068847656,32.736846923828125",
+  "yandex_url": "https://yandex.com/maps/?text=Betden Diyet Kliniği&ll=32.736846923828125%2C39.946083068847656&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6db171a3-9ce4-4005-8dff-ecbb434b00c5",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Betül Deniz - Zayıflama ve Güzellik",
   "sektor": "diyetisyen",
   "kategori": "diyetisyen",
@@ -449,63 +534,7 @@
   "overture_id": "19e4c22d-88a6-44e3-8960-f0ffc8ac7cf9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "BLG Diyet",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "Atatürk Mahallesi Ankara Caddesi İstek İş Merkezi Kat:3 No:5/11",
-  "il": null,
-  "ilce": "Sincan",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.96451026975833,
-  "lng": 32.57971847337162,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96451026975833,32.57971847337162",
-  "yandex_url": "https://yandex.com/maps/?text=BLG Diyet&ll=32.57971847337162%2C39.96451026975833&z=17",
-  "osm_url": null,
-  "fsq_id": "5a1bdabd121384111e631b93",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "ÇİÇEK",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Meşrutiyet Caddesi 20, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": "(0312) 418 05 15",
-  "web": "http://www.interaktifdiyet.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9184455871582,
-  "lng": 32.85748291015625,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9184455871582,32.85748291015625",
-  "yandex_url": "https://yandex.com/maps/?text=ÇİÇEK&ll=32.85748291015625%2C39.9184455871582&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "3f6aa102-720b-42d3-b69a-f224e9482e36",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Defne Beslenme Kulubü",
@@ -588,7 +617,7 @@
   "overture_id": "0a3fd6f9-bd61-4c6c-bd3a-7878f90d8d31",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diata Klinik",
@@ -617,34 +646,7 @@
   "overture_id": "d4cfc631-ee5b-400a-b7b9-86af014f8f16",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Dietmap",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": null,
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.89826328394995,
-  "lng": 32.865373511710864,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.89826328394995,32.865373511710864",
-  "yandex_url": "https://yandex.com/maps/?text=Dietmap&ll=32.865373511710864%2C39.89826328394995&z=17",
-  "osm_url": null,
-  "fsq_id": "4fb7ab08e4b0c776a6b6a3f6",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DietOran Beslenme ve Diyet",
@@ -702,7 +704,34 @@
   "overture_id": "2bebccde-4d1f-48e8-8598-2a258f03ca50",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dietmap",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.89826328394995,
+  "lng": 32.865373511710864,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.89826328394995,32.865373511710864",
+  "yandex_url": "https://yandex.com/maps/?text=Dietmap&ll=32.865373511710864%2C39.89826328394995&z=17",
+  "osm_url": null,
+  "fsq_id": "4fb7ab08e4b0c776a6b6a3f6",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
  },
  {
   "ad": "Dilara Karakaya Beslenme Danışmanlığı Merkezi",
@@ -729,7 +758,7 @@
   "fsq_id": "5d331969eff71f0008a6e829",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d648d79f-ec8e-4bdd-b8c1-bc2d9bbeb889"
  },
  {
@@ -773,7 +802,7 @@
   "il": null,
   "ilce": "Çankaya",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0312) 219 53 10",
   "web": "http://www.diyetkapimda.com/",
   "sosyal": [],
   "calisma_saatleri": null,
@@ -788,36 +817,7 @@
   "overture_id": "b479d03a-645e-41cf-982b-521bf8ec66e3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Ayça Doğandemir",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Incek Şht. Savcı Mehmet Selim Kiraz Blv Tarman İş Merkezi D:260/14 Kat 1, Gölbaşı",
-  "il": null,
-  "ilce": "Gölbaşı",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.814598083496094,
-  "lng": 32.71517562866211,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.814598083496094,32.71517562866211",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Ayça Doğandemir&ll=32.71517562866211%2C39.814598083496094&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "52877cda-1e5f-4bd1-9e5c-867a4ea17eb5",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Aydan Bilgin | Çankaya, Ankara",
@@ -846,7 +846,65 @@
   "overture_id": "c01baf02-d40e-403e-9417-f267919af8d5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Aylin Güngör Aygan / Hacettepe",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Binnaz Sk. No:1 D:5 kat 3, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.902015686035156,
+  "lng": 32.86134338378906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.902015686035156,32.86134338378906",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Aylin Güngör Aygan / Hacettepe&ll=32.86134338378906%2C39.902015686035156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "60a17c74-4c9c-4128-b56d-fcd735b05031",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Ayça Doğandemir",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Incek Şht. Savcı Mehmet Selim Kiraz Blv Tarman İş Merkezi D:260/14 Kat 1, Gölbaşı",
+  "il": null,
+  "ilce": "Gölbaşı",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.814598083496094,
+  "lng": 32.71517562866211,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.814598083496094,32.71517562866211",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Ayça Doğandemir&ll=32.71517562866211%2C39.814598083496094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "52877cda-1e5f-4bd1-9e5c-867a4ea17eb5",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Ayşe Akman Yakar",
@@ -875,7 +933,7 @@
   "overture_id": "a81bc12b-c267-48d1-941e-72654312cd7c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Ayşe Davdav",
@@ -904,7 +962,36 @@
   "overture_id": "578215b4-7f69-4be7-84ed-2c290a6bca68",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Ayşe Davdav Kara",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "ÖZEL SAĞLIK MESLEK HİZMET BİRİMİ DYT AYŞE KARA, Mehmet Akif Ersoy Cd. NO:60/B/2, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.aysedavdav.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.937644958496094,
+  "lng": 32.64018630981445,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.937644958496094,32.64018630981445",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Ayşe Davdav Kara&ll=32.64018630981445%2C39.937644958496094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1b631ac9-4647-490b-a101-931d7ac88bea",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Bahar Sezer Beslenme Danışmanlığı ve Eğitim Merkezi",
@@ -933,7 +1020,36 @@
   "overture_id": "d6141307-f2f9-443b-b0e1-dd0ca582221e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Bahar Sezer Beslenme Danışmanlığı ve Eğitim Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Next Level Avm, Dumlupınar Bulvarı 3, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0312) 443 00 87",
+  "web": "http://www.baharsezer.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.91097640991211,
+  "lng": 32.808109283447266,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.91097640991211,32.808109283447266",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Bahar Sezer Beslenme Danışmanlığı ve Eğitim Merkezi&ll=32.808109283447266%2C39.91097640991211&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b094d911-d367-4943-bd00-b114ff6774ad",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Baran Mert",
@@ -962,7 +1078,36 @@
   "overture_id": "1a003500-03f0-4fe0-890f-023fe15329b5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Baran Mert",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Turbo Ankara, 1759. Sokak 52/A, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.967952728271484,
+  "lng": 32.717430114746094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.967952728271484,32.717430114746094",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Baran Mert&ll=32.717430114746094%2C39.967952728271484&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "fac0cb2c-1b6f-44f4-8f6e-cc15c0659394",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Begüm Baştağ",
@@ -1018,36 +1163,7 @@
   "overture_id": "d644a0d6-d2e2-40ea-abab-4ae0a83a2301",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Buse Çalışkan",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Bülten Sk. No:9/16, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.90717697143555,
-  "lng": 32.86097717285156,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.90717697143555,32.86097717285156",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Buse Çalışkan&ll=32.86097717285156%2C39.90717697143555&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "d199be9a-39ff-49af-9c49-94cd6ae7fcf1",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Buse Görgülü",
@@ -1076,7 +1192,36 @@
   "overture_id": "bb76f39b-8c08-4235-a815-33450d48c917",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Buse Çalışkan",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Bülten Sk. No:9/16, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.90717697143555,
+  "lng": 32.86097717285156,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.90717697143555,32.86097717285156",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Buse Çalışkan&ll=32.86097717285156%2C39.90717697143555&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d199be9a-39ff-49af-9c49-94cd6ae7fcf1",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Büşra Erol",
@@ -1105,7 +1250,7 @@
   "overture_id": "28cae973-32ed-442c-8c0a-5811b10acbd9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Büşra SOLMAZ",
@@ -1137,6 +1282,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Diyetisyen Büşra Çalışkan Beslenme ve Diyet Danışmanlığı Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Next level rezidans, Kızılırmak Dumlupınar bulvarı 3B kat:4 Daire No:406, No: 401, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.baharsezer.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.911537170410156,
+  "lng": 32.81267547607422,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.911537170410156,32.81267547607422",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Büşra Çalışkan Beslenme ve Diyet Danışmanlığı Merkezi&ll=32.81267547607422%2C39.911537170410156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "02ab59b5-b9ca-4201-981a-fbefa94d002e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Diyetisyen Canan Akbalık | Beslenme ve Diyet Danışmanlığı",
   "sektor": "diyetisyen",
   "kategori": "diyetisyen",
@@ -1163,64 +1337,7 @@
   "overture_id": "ecd40f25-ff5f-4543-b0b1-1ae1e1d16a68",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Çiğdem Özcan Kurt",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Hipodrom Cd. Merkez Ankara Sitesi No:12 Kapı No:9, Yenimahalle",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.94392776489258,
-  "lng": 32.831573486328125,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.94392776489258,32.831573486328125",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Çiğdem Özcan Kurt&ll=32.831573486328125%2C39.94392776489258&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "a688dc65-8044-422a-b841-469825a9d711",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "DİYETİSYEN ÇİĞDEM ÖZCAN KURT",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0",
-   "590a0744340a5803fd8508c3"
-  ],
-  "adres": "Ragıp Tüzün Mahallesi Pazar Caddesi No:2/1 Yenimahlle",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.963958,
-  "lng": 32.804677,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.963958,32.804677",
-  "yandex_url": "https://yandex.com/maps/?text=DİYETİSYEN ÇİĞDEM ÖZCAN KURT&ll=32.804677%2C39.963958&z=17",
-  "osm_url": null,
-  "fsq_id": "6137b8ac3435516c470aced4",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Deniz Dursun",
@@ -1249,7 +1366,36 @@
   "overture_id": "4861f9a3-6361-4da6-986b-146ab8e9a674",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Deniz Dursun",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "1443. Cadde 25B, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.instagram.com/dytdenizdursun/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.915218353271484,
+  "lng": 32.76548767089844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.915218353271484,32.76548767089844",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Deniz Dursun&ll=32.76548767089844%2C39.915218353271484&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f1d2c608-9ff8-4ce7-b139-b1b1b861196b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Derya Şahin",
@@ -1278,7 +1424,7 @@
   "overture_id": "0437eba6-d161-49eb-9b07-a4cd0caf2649",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Dilan Şahin",
@@ -1307,7 +1453,92 @@
   "overture_id": "65925f03-8651-4695-9067-f832a8e902c9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Dilara Göze",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Hipodrom Caddesi 12, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://dilaragoze.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.948509216308594,
+  "lng": 32.82925033569336,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.948509216308594,32.82925033569336",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Dilara Göze&ll=32.82925033569336%2C39.948509216308594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "eb60bfed-1aed-4a83-b22e-7f1a3c360f1a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Doktor Rabia Nur Kocamış",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.rabianurkocamis.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.911460876464844,
+  "lng": 32.812599182128906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.911460876464844,32.812599182128906",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Doktor Rabia Nur Kocamış&ll=32.812599182128906%2C39.911460876464844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6f197951-3b9c-43c6-9560-f57193b968b0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Duygu Büyükçolpan",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.909421,
+  "lng": 32.753967,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.909421,32.753967",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Duygu Büyükçolpan&ll=32.753967%2C39.909421&z=17",
+  "osm_url": null,
+  "fsq_id": "63a44584397d306a055e1c18",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
  },
  {
   "ad": "Diyetisyen DİLARA ESER",
@@ -1337,62 +1568,6 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Dilara Göze",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Hipodrom Caddesi 12, Yenimahalle",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": "https://dilaragoze.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.948509216308594,
-  "lng": 32.82925033569336,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.948509216308594,32.82925033569336",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Dilara Göze&ll=32.82925033569336%2C39.948509216308594&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "eb60bfed-1aed-4a83-b22e-7f1a3c360f1a",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Duygu Büyükçolpan",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": null,
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.909421,
-  "lng": 32.753967,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.909421,32.753967",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Duygu Büyükçolpan&ll=32.753967%2C39.909421&z=17",
-  "osm_url": null,
-  "fsq_id": "63a44584397d306a055e1c18",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
  },
  {
   "ad": "Diyetisyen Ece Altınel",
@@ -1448,7 +1623,7 @@
   "overture_id": "0a6d566e-3caa-4481-a778-d888d3479db2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Efşan Şahin",
@@ -1506,7 +1681,36 @@
   "overture_id": "1e44f58f-8832-4f50-99ba-ea4d6d16c4b7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Elif Gizem Yildirim Aygun Beslenme ve Diyet Danismanlik Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Ümitköy, Okullar Sok. No:22, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.894805908203125,
+  "lng": 32.69607925415039,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.894805908203125,32.69607925415039",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Elif Gizem Yildirim Aygun Beslenme ve Diyet Danismanlik Merkezi&ll=32.69607925415039%2C39.894805908203125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "978687c0-a9df-4c62-9b7e-c2bf57144805",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Emel Yılmaz Beslenme ve Diyet Danışmanlık Merkezi",
@@ -1538,7 +1742,37 @@
   "fsq_id": "6a8c71de8b3b4172cfc820b0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a85c39d9-041f-471c-bc54-6e24bd16b2ad"
+ },
+ {
+  "ad": "Diyetisyen Esma Güven",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Tunus Cd D:87/3, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0850) 811 37 15",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.90487289428711,
+  "lng": 32.85964584350586,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.90487289428711,32.85964584350586",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Esma Güven&ll=32.85964584350586%2C39.90487289428711&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ee1b8fcb-9f6b-44b6-9635-ebeb774870b0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Esra Şen",
@@ -1567,7 +1801,7 @@
   "overture_id": "8d2eaf3c-97a3-462c-99aa-8a8ddcff3132",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Füsun Bilgin Çakmak",
@@ -1596,7 +1830,7 @@
   "overture_id": "6e6cff64-7454-4851-a74a-433590c1113d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Hatice Kabakçı",
@@ -1626,35 +1860,6 @@
   "son_gorulme": "2026-11-05"
  },
  {
-  "ad": "Diyetisyen İlknur Erbay",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "1652. Sk. no:2 A 10, Mamak",
-  "il": null,
-  "ilce": "Mamak",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.96524429321289,
-  "lng": 32.94807052612305,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96524429321289,32.94807052612305",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen İlknur Erbay&ll=32.94807052612305%2C39.96524429321289&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "1e9ebeb1-3783-44be-b343-3213ce29a836",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
   "ad": "Diyetisyen Kadir Gülbitti",
   "sektor": "diyetisyen",
   "kategori": "diyetisyen",
@@ -1679,7 +1884,7 @@
   "fsq_id": "660022d2e731a129b2a9516c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e56bb45b-facf-46df-94c8-cf11165785d8"
  },
  {
@@ -1714,7 +1919,7 @@
   "overture_id": "e3571245-7ed8-4c65-84bd-5c56c8205e42",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cutt.ly/img/apple-icon-180x180.png"
  },
  {
@@ -1744,7 +1949,7 @@
   "overture_id": "c7b390d0-b30c-448f-9ec8-4adaec4edae1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Merve Doğan",
@@ -1773,7 +1978,7 @@
   "overture_id": "9ef55971-8877-4381-b704-2a46efa51836",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Nazlı Koşar Başaran",
@@ -1805,7 +2010,8 @@
   "fsq_id": "592e8886234724223382ec92",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "52a37e9e-99b8-4f32-b06c-7c8d6eb4a541"
  },
  {
   "ad": "Diyetisyen Neslihan Öztürk Aktepe",
@@ -1834,7 +2040,7 @@
   "overture_id": "944c7667-a259-4d54-9cdd-64436662c5cd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Neslişah Tortop",
@@ -1861,6 +2067,409 @@
   "osm_url": null,
   "fsq_id": null,
   "overture_id": "10536b0a-2b32-4a47-a0a0-728738e91bf7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Rabia Tangut",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Nergiz Sk. Via Tower İş Merkezi No:7 A Kat:6 Daire:9, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://youtube.com/channel/UC8yRCqfil8S20nz20f5MSRA",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9140739440918,
+  "lng": 32.80902862548828,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9140739440918,32.80902862548828",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Rabia Tangut&ll=32.80902862548828%2C39.9140739440918&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c0e9ed19-a437-499f-8031-306506db1fb8",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Rabia Yıldırım",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Ehlibeyt Mah, Ceyhun Atuf Kansu Cd. No:118/12, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.89042282104492,
+  "lng": 32.81574630737305,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.89042282104492,32.81574630737305",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Rabia Yıldırım&ll=32.81574630737305%2C39.89042282104492&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7bd27fc0-a4f6-4fdd-92ab-9378307af409",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Sena Sarıkaya",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Lowland Business, 4002. Cad. No: 1 D:17 KAT:4, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.966896057128906,
+  "lng": 32.60702896118164,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.966896057128906,32.60702896118164",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sena Sarıkaya&ll=32.60702896118164%2C39.966896057128906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "57f61976-8f32-4c39-a373-31904bd04482",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Sevde Sinem",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Höyük Cd. No :13, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.903533935546875,
+  "lng": 32.652809143066406,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903533935546875,32.652809143066406",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sevde Sinem&ll=32.652809143066406%2C39.903533935546875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "674a5b8a-520f-48de-9642-eb74b340ab20",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Seçil Yılmaz Özel Sağlık Meslek Hizmet Birimi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "1A 32. Cd.",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.923369,
+  "lng": 32.804815,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.923369,32.804815",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Seçil Yılmaz Özel Sağlık Meslek Hizmet Birimi&ll=32.804815%2C39.923369&z=17",
+  "osm_url": null,
+  "fsq_id": "6969ed2d416b266068b6cbef",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1d70573f-c2d4-496c-93f2-e3bd9d94fc4c"
+ },
+ {
+  "ad": "Diyetisyen Sinem Akgün",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Dumlupınar Bulvarı 147, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.dytsinemakgun.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.903023,
+  "lng": 32.860847,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903023,32.860847",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sinem Akgün&ll=32.860847%2C39.903023&z=17",
+  "osm_url": null,
+  "fsq_id": "5960f236c824ae6362e5bc26",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "51c3a0ba-818a-4285-90ea-f4d46681c83a"
+ },
+ {
+  "ad": "Diyetisyen Sueda Can Beslenme ve Diyet Danışmanlığı",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Atatürk Vatan Caddesi Belediye İş Merkezi D:23/70, Sincan",
+  "il": null,
+  "ilce": "Sincan",
+  "mahalle": null,
+  "telefon": "(0850) 474 15 62",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.962669372558594,
+  "lng": 32.580909729003906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.962669372558594,32.580909729003906",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sueda Can Beslenme ve Diyet Danışmanlığı&ll=32.580909729003906%2C39.962669372558594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "10dcf6ac-3d2c-4c06-b7c0-e4e5b07a78e1",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Sıla Keskin",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Mustafa Kemal Mah. 2118. Cd. No:4 Maidan İş ve Yaşam Merkezi A Blok Kat:2 No:13, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.90921401977539,
+  "lng": 32.76405715942383,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.90921401977539,32.76405715942383",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sıla Keskin&ll=32.76405715942383%2C39.90921401977539&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0f693817-17af-4acd-9aab-d9a6cb311b01",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Tuna Gençer",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Kızılcaşar Mah. Kızılcaşar Küme Evleri İncek Vista Konutları No:406, Incek Şht. Savcı Mehmet Selim Kiraz Blv, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.83123779296875,
+  "lng": 32.73601531982422,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.83123779296875,32.73601531982422",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Tuna Gençer&ll=32.73601531982422%2C39.83123779296875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "85401c99-331c-4901-aa29-6a86bc43c95b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Tuğçe Uğur",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "2118. Cd. Maidan Plaza C blok NO:181, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.909244537353516,
+  "lng": 32.76434326171875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.909244537353516,32.76434326171875",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Tuğçe Uğur&ll=32.76434326171875%2C39.909244537353516&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "df922294-33af-487a-9c2f-7392abf383e2",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Zara Bekar",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "1381. Sk. Bina No:6 Kat:2 No:34, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.90275573730469,
+  "lng": 32.815673828125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.90275573730469,32.815673828125",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Zara Bekar&ll=32.815673828125%2C39.90275573730469&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "79d880da-888a-44d8-b41b-53d1aef8d2f3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Zeynep Ercan Gürsoy",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "İvedik Caddesi 121, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.instagram.com/besletik/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.96992492675781,
+  "lng": 32.785675048828125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96992492675781,32.785675048828125",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Zeynep Ercan Gürsoy&ll=32.785675048828125%2C39.96992492675781&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "77e1b31e-4f63-40b7-b463-0baae1c133bc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen Zeynep Katı",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Meşrutiyet Mah. Atatürk Bulvarı Atahan İş Merkezi No:117/28 Çankaya/Ankara",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.91793,
+  "lng": 32.854679,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.91793,32.854679",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Zeynep Katı&ll=32.854679%2C39.91793&z=17",
+  "osm_url": null,
+  "fsq_id": "6a871bb799b5892e7da2fa55",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "aec49694-30c5-4931-b7a1-14fcfd0e8204"
+ },
+ {
+  "ad": "Diyetisyen Çiğdem Özcan Kurt",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Hipodrom Cd. Merkez Ankara Sitesi No:12 Kapı No:9, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.94392776489258,
+  "lng": 32.831573486328125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.94392776489258,32.831573486328125",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Çiğdem Özcan Kurt&ll=32.831573486328125%2C39.94392776489258&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "a688dc65-8044-422a-b841-469825a9d711",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
@@ -1922,7 +2531,8 @@
   "fsq_id": "6242c94798c5dc74ef4ceb38",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "76ae8e44-5433-4a59-88b3-7aec06583441"
  },
  {
   "ad": "Diyetisyen Özlem Okka",
@@ -1951,17 +2561,46 @@
   "overture_id": "7a46ca85-aa92-4fef-91f4-b6022de82277",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "Diyetisyen Rabia Yıldırım",
+  "ad": "Diyetisyen İlknur Erbay",
   "sektor": "diyetisyen",
   "kategori": "diyetisyen",
   "alt": null,
   "hizmet_ipuclari": [
    "nutrition_service"
   ],
-  "adres": "Ehlibeyt Mah, Ceyhun Atuf Kansu Cd. No:118/12, Çankaya",
+  "adres": "1652. Sk. no:2 A 10, Mamak",
+  "il": null,
+  "ilce": "Mamak",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.96524429321289,
+  "lng": 32.94807052612305,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96524429321289,32.94807052612305",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen İlknur Erbay&ll=32.94807052612305%2C39.96524429321289&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1e9ebeb1-3783-44be-b343-3213ce29a836",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Diyetisyen İrem Badaköz Sağlıklı Beslenme ve Diyet Kliniği",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Kale Ofis, 1450. Sk. No:150/9, Çankaya",
   "il": null,
   "ilce": "Çankaya",
   "mahalle": null,
@@ -1971,157 +2610,16 @@
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.89042282104492,
-  "lng": 32.81574630737305,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.89042282104492,32.81574630737305",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Rabia Yıldırım&ll=32.81574630737305%2C39.89042282104492&z=17",
+  "lat": 39.898536682128906,
+  "lng": 32.81256866455078,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.898536682128906,32.81256866455078",
+  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen İrem Badaköz Sağlıklı Beslenme ve Diyet Kliniği&ll=32.81256866455078%2C39.898536682128906&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "7bd27fc0-a4f6-4fdd-92ab-9378307af409",
+  "overture_id": "9f7a14b2-9500-4b66-84c0-be8daf663104",
   "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Seçil Yılmaz Özel Sağlık Meslek Hizmet Birimi",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "1A 32. Cd.",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.923369,
-  "lng": 32.804815,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.923369,32.804815",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Seçil Yılmaz Özel Sağlık Meslek Hizmet Birimi&ll=32.804815%2C39.923369&z=17",
-  "osm_url": null,
-  "fsq_id": "6969ed2d416b266068b6cbef",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "Diyetisyen Sena Sarıkaya",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Lowland Business, 4002. Cad. No: 1 D:17 KAT:4, Etimesgut",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.966896057128906,
-  "lng": 32.60702896118164,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.966896057128906,32.60702896118164",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sena Sarıkaya&ll=32.60702896118164%2C39.966896057128906&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "57f61976-8f32-4c39-a373-31904bd04482",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Sevde Sinem",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Höyük Cd. No :13, Etimesgut",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.903533935546875,
-  "lng": 32.652809143066406,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903533935546875,32.652809143066406",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sevde Sinem&ll=32.652809143066406%2C39.903533935546875&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "674a5b8a-520f-48de-9642-eb74b340ab20",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Sinem Akgün",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "Tunalı",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.903023,
-  "lng": 32.860847,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903023,32.860847",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sinem Akgün&ll=32.860847%2C39.903023&z=17",
-  "osm_url": null,
-  "fsq_id": "5960f236c824ae6362e5bc26",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "Diyetisyen Sueda Can Beslenme ve Diyet Danışmanlığı",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Atatürk Vatan Caddesi Belediye İş Merkezi D:23/70, Sincan",
-  "il": null,
-  "ilce": "Sincan",
-  "mahalle": null,
-  "telefon": "(0850) 474 15 62",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.962669372558594,
-  "lng": 32.580909729003906,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.962669372558594,32.580909729003906",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Sueda Can Beslenme ve Diyet Danışmanlığı&ll=32.580909729003906%2C39.962669372558594&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "10dcf6ac-3d2c-4c06-b7c0-e4e5b07a78e1",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Şeyda Yıldırım Beslenme ve Diyet Danışmanlığı Merkezi",
@@ -2150,7 +2648,7 @@
   "overture_id": "cd1d889f-e9fe-4781-a726-46000f8b4e90",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Şeyda Yıldırım Beslenme ve Diyet Danışmanlığı Merkezi Yaşamkent Şubesi",
@@ -2179,122 +2677,7 @@
   "overture_id": "3a116f69-74ab-42ab-9327-03e466536b88",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Tuğçe Uğur",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "2118. Cd. Maidan Plaza C blok NO:181, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.909244537353516,
-  "lng": 32.76434326171875,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.909244537353516,32.76434326171875",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Tuğçe Uğur&ll=32.76434326171875%2C39.909244537353516&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "df922294-33af-487a-9c2f-7392abf383e2",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Zara Bekar",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "1381. Sk. Bina No:6 Kat:2 No:34, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.90275573730469,
-  "lng": 32.815673828125,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.90275573730469,32.815673828125",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Zara Bekar&ll=32.815673828125%2C39.90275573730469&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "79d880da-888a-44d8-b41b-53d1aef8d2f3",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Zeynep Ercan Gürsoy",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "İvedik Caddesi 121, Yenimahalle",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": "https://www.instagram.com/besletik/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.96992492675781,
-  "lng": 32.785675048828125,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96992492675781,32.785675048828125",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Zeynep Ercan Gürsoy&ll=32.785675048828125%2C39.96992492675781&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "77e1b31e-4f63-40b7-b463-0baae1c133bc",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Diyetisyen Zeynep Katı",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "Meşrutiyet Mah. Atatürk Bulvarı Atahan İş Merkezi No:117/28 Çankaya/Ankara",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.91793,
-  "lng": 32.854679,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.91793,32.854679",
-  "yandex_url": "https://yandex.com/maps/?text=Diyetisyen Zeynep Katı&ll=32.854679%2C39.91793&z=17",
-  "osm_url": null,
-  "fsq_id": "6a871bb799b5892e7da2fa55",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "aec49694-30c5-4931-b7a1-14fcfd0e8204"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Ekin Özdemir Bölgesel Şekillendirme",
@@ -2323,7 +2706,7 @@
   "overture_id": "42725b1c-bd4a-453c-9348-39e973d26c42",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dreamlife",
@@ -2406,7 +2789,7 @@
   "overture_id": "9987c1c3-e8d5-43b1-83c2-ffa1bbda3b7b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dyt. Ikra Sonel",
@@ -2433,6 +2816,64 @@
   "osm_url": null,
   "fsq_id": null,
   "overture_id": "80b38544-eaf4-4413-8810-57e2296b9a67",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dyt. Nurcihan Güllüoğlu",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Ali Şir Nevai Caddesi, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.akilcibeslen.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.8520622253418,
+  "lng": 32.710838317871094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8520622253418,32.710838317871094",
+  "yandex_url": "https://yandex.com/maps/?text=Dyt. Nurcihan Güllüoğlu&ll=32.710838317871094%2C39.8520622253418&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c50ae48c-6302-49b4-9d52-394901026bf9",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dyt. Sefa Mandal",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Yeni Batı mah. 2429.sk. Astim Flora Sitesi No:3/B, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://instagram.com/dytsefamandal",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.98579406738281,
+  "lng": 32.690128326416016,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98579406738281,32.690128326416016",
+  "yandex_url": "https://yandex.com/maps/?text=Dyt. Sefa Mandal&ll=32.690128326416016%2C39.98579406738281&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "293acf6d-0c1a-4daf-8df1-7ea2b7057943",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
@@ -2465,62 +2906,32 @@
   "son_gorulme": "2026-11-05"
  },
  {
-  "ad": "Dyt. Nurcihan Güllüoğlu",
+  "ad": "DİYETİSYEN ÇİĞDEM ÖZCAN KURT",
   "sektor": "diyetisyen",
   "kategori": "diyetisyen",
-  "alt": null,
   "hizmet_ipuclari": [
-   "nutrition_service"
+   "58daa1558bbb0b01f18ec1d0",
+   "590a0744340a5803fd8508c3"
   ],
-  "adres": "Ali Şir Nevai Caddesi, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": "http://www.akilcibeslen.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.8520622253418,
-  "lng": 32.710838317871094,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8520622253418,32.710838317871094",
-  "yandex_url": "https://yandex.com/maps/?text=Dyt. Nurcihan Güllüoğlu&ll=32.710838317871094%2C39.8520622253418&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "c50ae48c-6302-49b4-9d52-394901026bf9",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "Dyt. Sefa Mandal",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Yeni Batı mah. 2429.sk. Astim Flora Sitesi No:3/B, Yenimahalle",
+  "adres": "Ragıp Tüzün Mahallesi Pazar Caddesi No:2/1 Yenimahlle",
   "il": null,
   "ilce": "Yenimahalle",
   "mahalle": null,
   "telefon": null,
-  "web": "http://instagram.com/dytsefamandal",
+  "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.98579406738281,
-  "lng": 32.690128326416016,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98579406738281,32.690128326416016",
-  "yandex_url": "https://yandex.com/maps/?text=Dyt. Sefa Mandal&ll=32.690128326416016%2C39.98579406738281&z=17",
+  "lat": 39.963958,
+  "lng": 32.804677,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.963958,32.804677",
+  "yandex_url": "https://yandex.com/maps/?text=DİYETİSYEN ÇİĞDEM ÖZCAN KURT&ll=32.804677%2C39.963958&z=17",
   "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "293acf6d-0c1a-4daf-8df1-7ea2b7057943",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "fsq_id": "6137b8ac3435516c470aced4",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
  },
  {
   "ad": "Eat & Fit Beslenme Danışmanlığı Merkezi",
@@ -2549,7 +2960,36 @@
   "overture_id": "ba44a2da-4f2f-4b1d-99be-719c030f623b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Efşan Şahin Beslenme ve Diyet Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Iğdır Sk. Yasemin Apt D:4/13, Kahramankazan",
+  "il": null,
+  "ilce": "Kahramankazan",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.efsansahin.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.208370208740234,
+  "lng": 32.68185043334961,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.208370208740234,32.68185043334961",
+  "yandex_url": "https://yandex.com/maps/?text=Efşan Şahin Beslenme ve Diyet Merkezi&ll=32.68185043334961%2C40.208370208740234&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7f209501-37ad-4b25-9875-7d8962a96f46",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ekoldiyet Danismanlik Merkezi",
@@ -2578,7 +3018,7 @@
   "overture_id": "fc21af87-6da9-445b-8c77-7f8dac7e8c20",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elif Nur Okatan Beslenme ve Diyet Kliniği",
@@ -2607,7 +3047,7 @@
   "overture_id": "67aa4ba5-6644-4cce-b1ac-2f325164b903",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elite Club Vita",
@@ -2663,7 +3103,7 @@
   "overture_id": "96107888-9b8e-4cc7-9ee6-899d9d545d39",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Esse Light Beslenme Ve Diyet Danışmanlık Merkezi",
@@ -2891,7 +3331,7 @@
   "overture_id": "2cbb5329-3bf3-4842-95b7-4a4d34ab3bf7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Flora Beslenme Kulubü",
@@ -2975,7 +3415,7 @@
   "overture_id": "26776a37-f1fa-418a-8901-b52b37626568",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Good Diyet",
@@ -3004,7 +3444,7 @@
   "overture_id": "eff97a73-1ba5-477f-beb8-a249cfb67b88",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Green Vita",
@@ -3060,7 +3500,40 @@
   "overture_id": "e102d681-ee7c-4d47-a7fa-53a805356092",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Gwell Sağlıklı Ve Sürdürülebilir Yaşam Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Ümit Mahallesi 2494. Cadde Çamlıca Bulvar Sitesi 5/2",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gwellsaglik"
+   }
+  ],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.895215,
+  "lng": 32.702524,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.895215,32.702524",
+  "yandex_url": "https://yandex.com/maps/?text=Gwell Sağlıklı Ve Sürdürülebilir Yaşam Merkezi&ll=32.702524%2C39.895215&z=17",
+  "osm_url": null,
+  "fsq_id": "61f5355429ff7512050c2b93",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "eedabc8a-94bd-4dae-b7c3-c74d537b5c80"
  },
  {
   "ad": "Gülen Yüzler Beslenme Kulübü",
@@ -3143,39 +3616,95 @@
   "overture_id": "de363615-eb91-41a3-bf59-9354c8b50030",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "Gwell Sağlıklı Ve Sürdürülebilir Yaşam Merkezi",
+  "ad": "HERBALİFE BESLENME OFİSİ Danışmanlık ve Koçluk Hizmetleri",
   "sektor": "diyetisyen",
   "kategori": "diyetisyen",
   "hizmet_ipuclari": [
+   "54541900498ea6ccd0202697",
+   "5744ccdfe4b0c0459246b4cd",
    "58daa1558bbb0b01f18ec1d0"
   ],
-  "adres": "Ümit Mahallesi 2494. Cadde Çamlıca Bulvar Sitesi 5/2",
+  "adres": "24. Cadde Emek Mahallesi",
   "il": null,
   "ilce": "Çankaya",
   "mahalle": null,
   "telefon": null,
   "web": null,
-  "sosyal": [
-   {
-    "tur": "instagram",
-    "deger": "https://instagram.com/gwellsaglik"
-   }
-  ],
+  "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.895215,
-  "lng": 32.702524,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.895215,32.702524",
-  "yandex_url": "https://yandex.com/maps/?text=Gwell Sağlıklı Ve Sürdürülebilir Yaşam Merkezi&ll=32.702524%2C39.895215&z=17",
+  "lat": 39.926302,
+  "lng": 32.818331,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.926302,32.818331",
+  "yandex_url": "https://yandex.com/maps/?text=HERBALİFE BESLENME OFİSİ Danışmanlık ve Koçluk Hizmetleri&ll=32.818331%2C39.926302&z=17",
   "osm_url": null,
-  "fsq_id": "61f5355429ff7512050c2b93",
+  "fsq_id": "5abb93cc2496237ff703f62e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1482a57a-517a-4857-9e79-51deba3df84c"
+ },
+ {
+  "ad": "HOBİ LİFE ‘Beslenme ve Diyet Merkezi’",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Ankara Reklam, Ayaş Ankara Yolu 105, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.96516799926758,
+  "lng": 32.60917282104492,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96516799926758,32.60917282104492",
+  "yandex_url": "https://yandex.com/maps/?text=HOBİ LİFE ‘Beslenme ve Diyet Merkezi’&ll=32.60917282104492%2C39.96516799926758&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "90d0f56d-208b-4cf4-ad62-58a1448d19eb",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "HOBİ LİFE ‘Beslenme ve Diyet Merkezi’",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Ankara Reklam, Ayaş Ankara Yolu 105, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9658317565918,
+  "lng": 32.60432052612305,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9658317565918,32.60432052612305",
+  "yandex_url": "https://yandex.com/maps/?text=HOBİ LİFE ‘Beslenme ve Diyet Merkezi’&ll=32.60432052612305%2C39.9658317565918&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "26b09e83-c42d-48ba-be64-b67d4fbf7432",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hayalim Beslenme Kulübü",
@@ -3231,7 +3760,7 @@
   "overture_id": "18bb3af0-734d-4274-baa4-3b7c2cb08d38",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Helse Diyet Merkezi",
@@ -3245,7 +3774,7 @@
   "ilce": "Çankaya",
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "http://www.helsediyet.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -3258,7 +3787,8 @@
   "fsq_id": "61fd68b8e4a35377f24c3467",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "dc4fb3e8-1ba7-4a61-bf6d-d5234d54296e"
  },
  {
   "ad": "Herbalife Beslenme Kulübü",
@@ -3287,36 +3817,6 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "HERBALİFE BESLENME OFİSİ Danışmanlık ve Koçluk Hizmetleri",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "54541900498ea6ccd0202697",
-   "5744ccdfe4b0c0459246b4cd",
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "24. Cadde Emek Mahallesi",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.926302,
-  "lng": 32.818331,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.926302,32.818331",
-  "yandex_url": "https://yandex.com/maps/?text=HERBALİFE BESLENME OFİSİ Danışmanlık ve Koçluk Hizmetleri&ll=32.818331%2C39.926302&z=17",
-  "osm_url": null,
-  "fsq_id": "5abb93cc2496237ff703f62e",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "1482a57a-517a-4857-9e79-51deba3df84c"
  },
  {
   "ad": "Herbalife Fitbox Kilo Kontrol Merkezi",
@@ -3428,35 +3928,6 @@
   "son_gorulme": "2026-11-05"
  },
  {
-  "ad": "HOBİ LİFE ‘Beslenme ve Diyet Merkezi’",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Ankara Reklam, Ayaş Ankara Yolu 105, Etimesgut",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.96516799926758,
-  "lng": 32.60917282104492,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96516799926758,32.60917282104492",
-  "yandex_url": "https://yandex.com/maps/?text=HOBİ LİFE ‘Beslenme ve Diyet Merkezi’&ll=32.60917282104492%2C39.96516799926758&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "90d0f56d-208b-4cf4-ad62-58a1448d19eb",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
   "ad": "Hobi Life Beslenme ve Diyet Merkezi",
   "sektor": "diyetisyen",
   "kategori": "diyetisyen",
@@ -3512,119 +3983,7 @@
   "overture_id": "79e1ba8b-25c2-4025-a1cb-731a458d594f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "İnci Beslenme Ve Diyet Merkezi",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "Elvankent",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9536,
-  "lng": 32.607172,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9536,32.607172",
-  "yandex_url": "https://yandex.com/maps/?text=İnci Beslenme Ve Diyet Merkezi&ll=32.607172%2C39.9536&z=17",
-  "osm_url": null,
-  "fsq_id": "59296fea6a595012a6505a6c",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "İnfinity Fit Club",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": null,
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.981375,
-  "lng": 32.688317,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.981375,32.688317",
-  "yandex_url": "https://yandex.com/maps/?text=İnfinity Fit Club&ll=32.688317%2C39.981375&z=17",
-  "osm_url": null,
-  "fsq_id": "615a08a10edd3f4d447512a5",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "İnteraktif Diyet Beslenme Danışmanlığı",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Arı Rezidans, Eryaman, 1419. Cd. :12 /15, Etimesgut",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": "http://www.interaktifdiyet.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.96931457519531,
-  "lng": 32.6568489074707,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96931457519531,32.6568489074707",
-  "yandex_url": "https://yandex.com/maps/?text=İnteraktif Diyet Beslenme Danışmanlığı&ll=32.6568489074707%2C39.96931457519531&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "d890140b-3f84-4183-9063-6fc0904d89d5",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "İpek Kilo Konrol Merkezi Herbalife",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "54541900498ea6ccd0202697",
-   "5744ccdfe4b0c0459246b4cd",
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "1820. Cad. İpekyolu Çarşısı No:101/107",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.959389,
-  "lng": 32.704191,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.959389,32.704191",
-  "yandex_url": "https://yandex.com/maps/?text=İpek Kilo Konrol Merkezi Herbalife&ll=32.704191%2C39.959389&z=17",
-  "osm_url": null,
-  "fsq_id": "5be6a2172a7ab6002ca8ca61",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kilo Kontrol Merkezi",
@@ -3653,7 +4012,70 @@
   "overture_id": "cd1f782c-d555-485e-86a3-c8e7f6be139c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "MWT. Nilhan Esim",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Kızılırmak Mahallesi, 1456. Sk. Gözde Sitesi D:3/25 Kat:8, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0312) 220 01 20",
+  "web": "https://www.doktortakvimi.com/nilhan-esim/diyetisyen-beslenme-uzmani-tibbi-biyokimya-cocuk-gastroenteroloji-hepatoloji-ve-beslenme/ankara",
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doktortakvimi"
+   }
+  ],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.904998779296875,
+  "lng": 32.80966567993164,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.904998779296875,32.80966567993164",
+  "yandex_url": "https://yandex.com/maps/?text=MWT. Nilhan Esim&ll=32.80966567993164%2C39.904998779296875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "59db2691-a020-4fef-94ae-1eecdfa4d09f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
+ },
+ {
+  "ad": "MeNa Sağlıklı Yaşam Kulübü",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "5744ccdfe4b0c0459246b4cd",
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Sokullu Mehmet Paşa Caddesi 148/A",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.87896325009415,
+  "lng": 32.833297174799554,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.87896325009415,32.833297174799554",
+  "yandex_url": "https://yandex.com/maps/?text=MeNa Sağlıklı Yaşam Kulübü&ll=32.833297174799554%2C39.87896325009415&z=17",
+  "osm_url": null,
+  "fsq_id": "57c2e058498e59a8bc0576fa",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
  },
  {
   "ad": "Mediform",
@@ -3709,35 +4131,7 @@
   "overture_id": "951b3636-4960-4f4b-a5ba-58576b816ed3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
- },
- {
-  "ad": "MeNa Sağlıklı Yaşam Kulübü",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "5744ccdfe4b0c0459246b4cd",
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "Sokullu Mehmet Paşa Caddesi 148/A",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.87896325009415,
-  "lng": 32.833297174799554,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.87896325009415,32.833297174799554",
-  "yandex_url": "https://yandex.com/maps/?text=MeNa Sağlıklı Yaşam Kulübü&ll=32.833297174799554%2C39.87896325009415&z=17",
-  "osm_url": null,
-  "fsq_id": "57c2e058498e59a8bc0576fa",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mira Beslenme Kulübü",
@@ -3765,41 +4159,6 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "MWT. Nilhan Esim",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "Kızılırmak Mahallesi, 1456. Sk. Gözde Sitesi D:3/25 Kat:8, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": "(0312) 220 01 20",
-  "web": "https://www.doktortakvimi.com/nilhan-esim/diyetisyen-beslenme-uzmani-tibbi-biyokimya-cocuk-gastroenteroloji-hepatoloji-ve-beslenme/ankara",
-  "sosyal": [
-   {
-    "tur": "instagram",
-    "deger": "https://instagram.com/doktortakvimi"
-   }
-  ],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.904998779296875,
-  "lng": 32.80966567993164,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.904998779296875,32.80966567993164",
-  "yandex_url": "https://yandex.com/maps/?text=MWT. Nilhan Esim&ll=32.80966567993164%2C39.904998779296875&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "59db2691-a020-4fef-94ae-1eecdfa4d09f",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
-  "logo": "https://www.doktortakvimi.com/img/tr/logo/logo-default-tr.svg?v=4"
  },
  {
   "ad": "Myvita Kilo Kontrol & Sağlıklı Yaşam Kulübü",
@@ -3883,7 +4242,7 @@
   "overture_id": "ea5416e9-615d-4e01-ad8b-114ffdc027e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Net-Fit Syk",
@@ -3908,115 +4267,6 @@
   "yandex_url": "https://yandex.com/maps/?text=Net-Fit Syk&ll=32.827118%2C39.974236&z=17",
   "osm_url": null,
   "fsq_id": "5b6008193b4e00002c61a1c2",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "Öykü Ateş Öz Beslenme ve Diyet Kliniği",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "Yeni Bağlıca Mah.Kepir CAD.No 39/AB",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9105903210971,
-  "lng": 32.64392137527466,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9105903210971,32.64392137527466",
-  "yandex_url": "https://yandex.com/maps/?text=Öykü Ateş Öz Beslenme ve Diyet Kliniği&ll=32.64392137527466%2C39.9105903210971&z=17",
-  "osm_url": null,
-  "fsq_id": "67db209363a8b01d33a7634a",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "Özel Kulüp",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "Oğuzlar sokak 201/A",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.967182,
-  "lng": 32.807312,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.967182,32.807312",
-  "yandex_url": "https://yandex.com/maps/?text=Özel Kulüp&ll=32.807312%2C39.967182&z=17",
-  "osm_url": null,
-  "fsq_id": "5a1bc5efe1f0aa7526ea2046",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "Özgür Diyet / Diyetisten Ayşegül Yılmaz",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "World Trade Center Ankara, Tahran Cd. No:30 Kat:5 Ofis No:511, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": "(0312) 400 02 27",
-  "web": "https://ozgurdiyet.com/online-diyet/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.903913,
-  "lng": 32.865757,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903913,32.865757",
-  "yandex_url": "https://yandex.com/maps/?text=Özgür Diyet / Diyetisten Ayşegül Yılmaz&ll=32.865757%2C39.903913&z=17",
-  "osm_url": null,
-  "fsq_id": "59ef3dd7286fda40d615bffc",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "c399a0b4-7a15-46c1-b958-f79689dfd58e"
- },
- {
-  "ad": "Özgür Diyet / Diyetisyen Ayşegül Yılmaz",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "hizmet_ipuclari": [
-   "58daa1558bbb0b01f18ec1d0"
-  ],
-  "adres": "World Trade Center Ankara",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.903816,
-  "lng": 32.865621,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903816,32.865621",
-  "yandex_url": "https://yandex.com/maps/?text=Özgür Diyet / Diyetisyen Ayşegül Yılmaz&ll=32.865621%2C39.903816&z=17",
-  "osm_url": null,
-  "fsq_id": "59f1a1192be4254b293da3e0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
@@ -4131,7 +4381,36 @@
   "overture_id": "0cc8ff2b-7e3b-48ac-abd6-77b2b5bba5b5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "SDG Clinic",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "İlkyerleşim Mah 1901. Cad, Batıkent Blv. No:21/1, Yenimahalle",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.instagram.com/dyt_dilaragunaldi/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.971214294433594,
+  "lng": 32.730926513671875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.971214294433594,32.730926513671875",
+  "yandex_url": "https://yandex.com/maps/?text=SDG Clinic&ll=32.730926513671875%2C39.971214294433594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d4277323-c2ee-4bd0-8e6a-cc48ca7de969",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sade-C-Diyet Beslenme Danışmanlık ve Eğitim",
@@ -4186,35 +4465,6 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
- },
- {
-  "ad": "SDG Clinic",
-  "sektor": "diyetisyen",
-  "kategori": "diyetisyen",
-  "alt": null,
-  "hizmet_ipuclari": [
-   "nutrition_service"
-  ],
-  "adres": "İlkyerleşim Mah 1901. Cad, Batıkent Blv. No:21/1, Yenimahalle",
-  "il": null,
-  "ilce": "Yenimahalle",
-  "mahalle": null,
-  "telefon": null,
-  "web": "https://www.instagram.com/dyt_dilaragunaldi/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.971214294433594,
-  "lng": 32.730926513671875,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.971214294433594,32.730926513671875",
-  "yandex_url": "https://yandex.com/maps/?text=SDG Clinic&ll=32.730926513671875%2C39.971214294433594&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "d4277323-c2ee-4bd0-8e6a-cc48ca7de969",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
  },
  {
   "ad": "Senanur Çevik Beslenme ve Diyet Danışmanlık Merkezi",
@@ -4297,7 +4547,7 @@
   "overture_id": "9c4b164e-984d-466b-8eb2-1d552da74320",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sultan Taştan Beslenme ve Diyet Merkezi",
@@ -4326,7 +4576,7 @@
   "overture_id": "630e7734-04d6-472a-b90b-8d30899f9748",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tebessüm Beslenme Merkezi",
@@ -4355,7 +4605,7 @@
   "overture_id": "233fe2b4-dc13-41ef-a50e-76a25ef7a922",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ThreeF Beslenme ve Diyet Danışmanlığı",
@@ -4444,7 +4694,7 @@
   "overture_id": "3a77cca6-b078-4866-a29b-c00c3488ac00",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dyt. Dilan Dalgıç",
@@ -4471,7 +4721,8 @@
   "fsq_id": "69e73c2c1d470e16f06bf0f1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "25cf333c-0c5b-468c-ba7c-ba8420b4eab9"
  },
  {
   "ad": "Uzman Diyetisyen Aylin Güngör",
@@ -4527,7 +4778,7 @@
   "overture_id": "3f76e580-5966-4690-9c48-5de3bd2b2648",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Diyetisyen Dilay Batman",
@@ -4556,7 +4807,36 @@
   "overture_id": "e514b29a-66e7-4c80-8517-3750b953d730",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Uzman Diyetisyen Dilay Batman",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Elmar Towers, 3028 Cd. C Blok, Kat:18 No:190, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.dilaybatman.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.87687301635742,
+  "lng": 32.655029296875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.87687301635742,32.655029296875",
+  "yandex_url": "https://yandex.com/maps/?text=Uzman Diyetisyen Dilay Batman&ll=32.655029296875%2C39.87687301635742&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3cc01b10-0462-461e-bed0-4f9e655cedbf",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Diyetisyen Ece Yalın",
@@ -4585,7 +4865,7 @@
   "overture_id": "5e0fb28c-7613-4763-9b16-365dc344289d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Diyetisyen Fatma Acar",
@@ -4614,7 +4894,7 @@
   "overture_id": "5d8059e8-c043-4324-818c-df1ae59799fd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Diyetisyen Gurbet Ünal",
@@ -4699,7 +4979,36 @@
   "overture_id": "543fc12b-a5c9-40f1-9e6b-0ea5072b70b0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Uzman Diyetisyen İdil Akdemir",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "WEST GATE RESIDENCE, Dumlupınar Blv. C Blok, 5. Kat, No: 12, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.dilaybatman.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.87831497192383,
+  "lng": 32.65764617919922,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.87831497192383,32.65764617919922",
+  "yandex_url": "https://yandex.com/maps/?text=Uzman Diyetisyen İdil Akdemir&ll=32.65764617919922%2C39.87831497192383&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c4a72a0d-142d-445c-9d8c-ea0e9eb8d5cd",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Diyetisyen Şeyma Taşın",
@@ -4713,7 +5022,7 @@
   "il": null,
   "ilce": "Çankaya",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0850) 811 36 90",
   "web": "https://www.instagram.com/dyt.seymatasin/?hl=tr",
   "sosyal": [],
   "calisma_saatleri": null,
@@ -4725,10 +5034,10 @@
   "yandex_url": "https://yandex.com/maps/?text=Uzman Diyetisyen Şeyma Taşın&ll=32.75327682495117%2C39.90925979614258&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "aedb771f-3f85-4afe-bd7c-60893437c743",
+  "overture_id": "aa3204ba-5e13-4974-8444-3d6e97009be4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Vuslat Bakay Beslenme Eğitimi ve Diyet Danışmanlık Merkezi",
@@ -4758,6 +5067,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "VuslatBakay Diyet Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "1436. Sokak, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.90382385253906,
+  "lng": 32.809146881103516,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.90382385253906,32.809146881103516",
+  "yandex_url": "https://yandex.com/maps/?text=VuslatBakay Diyet Merkezi&ll=32.809146881103516%2C39.90382385253906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "48f5852b-4323-4068-a06e-c38749823988",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "When Türkiye",
@@ -4867,6 +5205,257 @@
   "overture_id": "f2278dd2-3b58-4486-93fb-5cdd00c90549",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "ÇİÇEK",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Meşrutiyet Caddesi 20, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0312) 418 05 15",
+  "web": "http://www.interaktifdiyet.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9184455871582,
+  "lng": 32.85748291015625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9184455871582,32.85748291015625",
+  "yandex_url": "https://yandex.com/maps/?text=ÇİÇEK&ll=32.85748291015625%2C39.9184455871582&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3f6aa102-720b-42d3-b69a-f224e9482e36",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Öykü Ateş Öz Beslenme ve Diyet Kliniği",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Yeni Bağlıca Mah.Kepir CAD.No 39/AB",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9105903210971,
+  "lng": 32.64392137527466,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9105903210971,32.64392137527466",
+  "yandex_url": "https://yandex.com/maps/?text=Öykü Ateş Öz Beslenme ve Diyet Kliniği&ll=32.64392137527466%2C39.9105903210971&z=17",
+  "osm_url": null,
+  "fsq_id": "67db209363a8b01d33a7634a",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a8e2c166-7085-4028-b3f4-1de7ccd44e05"
+ },
+ {
+  "ad": "Özel Kulüp",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Oğuzlar sokak 201/A",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.967182,
+  "lng": 32.807312,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.967182,32.807312",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Kulüp&ll=32.807312%2C39.967182&z=17",
+  "osm_url": null,
+  "fsq_id": "5a1bc5efe1f0aa7526ea2046",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Özgür Diyet / Diyetisten Ayşegül Yılmaz",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "World Trade Center Ankara, Tahran Cd. No:30 Kat:5 Ofis No:511, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0312) 400 02 27",
+  "web": "https://ozgurdiyet.com/online-diyet/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.903913,
+  "lng": 32.865757,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903913,32.865757",
+  "yandex_url": "https://yandex.com/maps/?text=Özgür Diyet / Diyetisten Ayşegül Yılmaz&ll=32.865757%2C39.903913&z=17",
+  "osm_url": null,
+  "fsq_id": "59ef3dd7286fda40d615bffc",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "c399a0b4-7a15-46c1-b958-f79689dfd58e"
+ },
+ {
+  "ad": "Özgür Diyet / Diyetisyen Ayşegül Yılmaz",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "World Trade Center Ankara",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.903816,
+  "lng": 32.865621,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.903816,32.865621",
+  "yandex_url": "https://yandex.com/maps/?text=Özgür Diyet / Diyetisyen Ayşegül Yılmaz&ll=32.865621%2C39.903816&z=17",
+  "osm_url": null,
+  "fsq_id": "59f1a1192be4254b293da3e0",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "İnci Beslenme Ve Diyet Merkezi",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "Elvankent",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9536,
+  "lng": 32.607172,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9536,32.607172",
+  "yandex_url": "https://yandex.com/maps/?text=İnci Beslenme Ve Diyet Merkezi&ll=32.607172%2C39.9536&z=17",
+  "osm_url": null,
+  "fsq_id": "59296fea6a595012a6505a6c",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "İnfinity Fit Club",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.981375,
+  "lng": 32.688317,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.981375,32.688317",
+  "yandex_url": "https://yandex.com/maps/?text=İnfinity Fit Club&ll=32.688317%2C39.981375&z=17",
+  "osm_url": null,
+  "fsq_id": "615a08a10edd3f4d447512a5",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "İnteraktif Diyet Beslenme Danışmanlığı",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "nutrition_service"
+  ],
+  "adres": "Arı Rezidans, Eryaman, 1419. Cd. :12 /15, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.interaktifdiyet.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.96931457519531,
+  "lng": 32.6568489074707,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96931457519531,32.6568489074707",
+  "yandex_url": "https://yandex.com/maps/?text=İnteraktif Diyet Beslenme Danışmanlığı&ll=32.6568489074707%2C39.96931457519531&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d890140b-3f84-4183-9063-6fc0904d89d5",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "İpek Kilo Konrol Merkezi Herbalife",
+  "sektor": "diyetisyen",
+  "kategori": "diyetisyen",
+  "hizmet_ipuclari": [
+   "54541900498ea6ccd0202697",
+   "5744ccdfe4b0c0459246b4cd",
+   "58daa1558bbb0b01f18ec1d0"
+  ],
+  "adres": "1820. Cad. İpekyolu Çarşısı No:101/107",
+  "il": null,
+  "ilce": "Yenimahalle",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.959389,
+  "lng": 32.704191,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.959389,32.704191",
+  "yandex_url": "https://yandex.com/maps/?text=İpek Kilo Konrol Merkezi Herbalife&ll=32.704191%2C39.959389&z=17",
+  "osm_url": null,
+  "fsq_id": "5be6a2172a7ab6002ca8ca61",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
  }
 ]

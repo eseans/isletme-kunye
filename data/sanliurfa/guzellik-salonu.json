@@ -107,7 +107,7 @@
   "overture_id": "b229542d-872a-4718-9b2d-57059f94493e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aliye Kuaför",
@@ -242,7 +242,9 @@
   "fsq_id": "51ee4990498ec0ece2ca5f09",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "7ae1c99c-f52e-46c5-bdbf-edc70c6fe910",
+  "alt": "tirnak"
  },
  {
   "ad": "Asi Kuaför",
@@ -488,7 +490,7 @@
   "overture_id": "5063f095-57d1-4010-8f50-a7b6b640cb0f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "BY SELAM KUAFÖR",
@@ -571,7 +573,7 @@
   "overture_id": "a5ed2898-e5b2-4e90-b2e0-2f6e10f19aa6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bella Plast Güzellik Merkezi",
@@ -598,7 +600,7 @@
   "fsq_id": "569656dd498e3c0a8e412fde",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1d0191e5-e055-478b-8af7-a1edef1bc167"
  },
  {
@@ -761,7 +763,9 @@
   "fsq_id": "6ad0b985f84e5e3aeacaf1cf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1e24495e-6e9d-41ab-bcae-bffe97396520",
+  "alt": "tirnak"
  },
  {
   "ad": "By FORMEN",
@@ -1168,7 +1172,7 @@
   "fsq_id": "5cb87458e96d0c002c9996c5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "77f4ff7c-ad3d-45c8-a4c0-cf812a9bb94c"
  },
  {
@@ -1332,7 +1336,7 @@
   "fsq_id": "51f425f5498e089627b272ab",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9541f0ba-e6bb-4492-821a-db8d53206c99"
  },
  {
@@ -1497,7 +1501,7 @@
   "overture_id": "958d817c-e840-47ba-b644-32836c5adc4b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Duruten Güzellik &zayiflama  Merkezi",
@@ -1850,7 +1854,7 @@
   "overture_id": "425e1061-151d-4a98-a2f8-c7e5d9895e73",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elçi Kuaför Bakım Merkezi",
@@ -1904,7 +1908,7 @@
   "fsq_id": "67b47f9ab20db0115db79df5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "699c7925-c671-4d22-b9f4-0df1f872e1c3"
  },
  {
@@ -2399,7 +2403,7 @@
   "overture_id": "2b228b16-b2ec-44d4-9c0d-77a497522483",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Furkan Kuaför",
@@ -2486,6 +2490,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Giyimli Köyün De",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.94396209716797,
+  "lng": 39.01351547241211,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.94396209716797,39.01351547241211",
+  "yandex_url": "https://yandex.com/maps/?text=Giyimli Köyün De&ll=39.01351547241211%2C36.94396209716797&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c346172f-d50a-4731-9c5b-ed607614fac3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Golden Hands Kuaför ve Güzellik Merkezi",
   "sektor": "guzellik-salonu",
   "kategori": "guzellik-salonu",
@@ -2539,7 +2572,7 @@
   "overture_id": "1e31ccd6-8138-499d-8666-c6b0deba393e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gülbeyaz Kılıç Güzellik Salonu",
@@ -2647,7 +2680,9 @@
   "fsq_id": "5a6990814a1cc04fa79948f4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "5f1e558f-1d39-4e60-a93b-3d82de072a15",
+  "alt": "tirnak"
  },
  {
   "ad": "HERA kuaför ve Saç kaynak merkezi",
@@ -2676,7 +2711,7 @@
   "overture_id": "68f6c908-1c3f-4283-be0e-cb31cf7cfb66",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hair Espina",
@@ -2813,7 +2848,7 @@
   "overture_id": "d6882849-ac59-4b81-89db-082fc049ed00",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hanımeli Güzellik Merkezi",
@@ -2950,7 +2985,7 @@
   "overture_id": "a7493f75-1f1e-4ac1-8781-43f4e4519afa",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hazalım Bayan Kuaförü",
@@ -3004,7 +3039,9 @@
   "fsq_id": "55431871498e46cd3f176c31",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "c6e30eef-cdd3-478e-9ceb-6c94f18b6ae1",
+  "alt": "tirnak"
  },
  {
   "ad": "Hazel Güzellik Salonu",
@@ -3248,7 +3285,9 @@
   "fsq_id": "603cb0a3cd567454c3a8fc3a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ddfb4110-08ed-45ed-ad7d-814f6e4d15de",
+  "alt": "tirnak"
  },
  {
   "ad": "Hilal Kuaför",
@@ -3311,12 +3350,12 @@
   "hizmet_ipuclari": [
    "4f04aa0c2fb6e1c99f3db0b8"
   ],
-  "adres": null,
+  "adres": "nisanur apt, Mustafa direkli caddesi no:31 iç kapı no: 3, Karaköprü",
   "il": null,
   "ilce": null,
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "https://www.instagram.com/jaanhairstudio/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -3329,7 +3368,8 @@
   "fsq_id": "67a0b56155afaf46887a2d4f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e6283e89-3c08-411f-85f8-050daf1fdbfc"
  },
  {
   "ad": "Jasmine Bayan Kuaför",
@@ -3519,7 +3559,7 @@
   "fsq_id": "5bfc6018112c6c002c3c714c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b696f9d5-41cd-4e21-bde6-c01a0a54b5f1"
  },
  {
@@ -3574,7 +3614,9 @@
   "fsq_id": "57520f02498ea375bf5cec0c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4685e404-a0f3-4567-b9d9-b9a5c73355f2",
+  "alt": "tirnak"
  },
  {
   "ad": "Kelebek",
@@ -3929,7 +3971,7 @@
   "overture_id": "097c869b-4980-4b53-802a-c24e2284805a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaför Mehtap😎😎",
@@ -4123,7 +4165,7 @@
   "fsq_id": "4fd894b4e4b0bd3fc8287a51",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ba8dbb6a-8786-4ea2-ac0e-028d250dc4f9"
  },
  {
@@ -4234,7 +4276,7 @@
   "overture_id": "dda227d5-3716-4717-ae13-20475c6adc6b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Life Güzellik",
@@ -4261,7 +4303,9 @@
   "fsq_id": "58ea0bf58ae363709f2462d9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "7c4ffd09-f0dc-4e11-9721-ee347b866e1e",
+  "alt": "tirnak"
  },
  {
   "ad": "Life Güzellik Salonu",
@@ -4371,7 +4415,7 @@
   "overture_id": "d4836abe-74aa-48e4-87b2-1b0ce3f34672",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Live Kuaför",
@@ -4427,7 +4471,7 @@
   "overture_id": "1d1f9f48-fe96-4d8d-8dcd-24c90adfe0d7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MDK Hair Studio",
@@ -4456,7 +4500,7 @@
   "overture_id": "1e33102a-c283-49ef-9c1c-f088a3b8c374",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MDK Kuaför",
@@ -4484,7 +4528,7 @@
   "fsq_id": "4eeb530ef7903296f8271dff",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e0c4b5fe-0262-468a-8964-25860bb97339"
  },
  {
@@ -4566,7 +4610,7 @@
   "fsq_id": "54f18448498e47c1609f4b77",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "af584812-0be0-4383-a4bb-7cc43d819b1c"
  },
  {
@@ -4594,7 +4638,7 @@
   "fsq_id": "681605a55ef9120f8745f2e8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "761eee6a-57e7-48b6-bd08-00e2c2e4daaf"
  },
  {
@@ -4680,6 +4724,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Marlen Güzellik Salonu",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Mimar Sinan Blv. No:17/A, Karaköprü",
+  "il": null,
+  "ilce": "Karaköprü",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.19868850708008,
+  "lng": 38.81486129760742,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.19868850708008,38.81486129760742",
+  "yandex_url": "https://yandex.com/maps/?text=Marlen Güzellik Salonu&ll=38.81486129760742%2C37.19868850708008&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d0b4eead-17a3-4788-8744-2b71634cf75a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Medlay Wip Güzellik Salonu",
   "sektor": "guzellik-salonu",
   "kategori": "guzellik-salonu",
@@ -4760,7 +4833,7 @@
   "overture_id": "979630bf-8669-4638-b117-75ad4175b70e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Melih Güzellik Merkezi",
@@ -4868,7 +4941,7 @@
   "fsq_id": "5c9b948fad1789002cc4c131",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b2f150e0-f8e7-4c3f-bbed-6017c7bd1c9b"
  },
  {
@@ -4977,7 +5050,9 @@
   "fsq_id": "5b44b676112c6c002c1091f7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4f5479d7-74f8-4f96-ae34-0a990d394976",
+  "alt": "tirnak"
  },
  {
   "ad": "Mila Güzellik Merkezi",
@@ -5113,7 +5188,8 @@
   "fsq_id": "4fe63154e4b01cb9131fb7e6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "dc8c5ac6-64cd-462b-9ad6-76d8626266db"
  },
  {
   "ad": "Mina Güzellik Salonu",
@@ -5194,7 +5270,7 @@
   "fsq_id": "50bf4f69e4b01cbac54e1827",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "46304997-3489-4832-85b8-6b02a6f9830f",
   "alt": "tirnak"
  },
@@ -5359,7 +5435,8 @@
   "fsq_id": "50c2359fe4b05f96d720c71a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ba122c12-8ed6-4d2a-98a4-df7a20b23ca9"
  },
  {
   "ad": "Muhammed Emin İn Berberi",
@@ -5413,7 +5490,8 @@
   "fsq_id": "52fe61bb498e167ff30d2286",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "cc4cb5d0-39a5-4803-8bca-290a899bcb83"
  },
  {
   "ad": "Mutlu Güzellik Salonu",
@@ -5521,7 +5599,7 @@
   "fsq_id": "68d85cd297eeb269d2ff0258",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3825b3ec-f28b-4650-89e3-b6e7fac63a8c",
   "alt": "tirnak"
  },
@@ -5579,7 +5657,7 @@
   "overture_id": "a0564efd-b2fa-40d9-b644-54081a9a236e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nirvana Güzellik Merkezi Karaköprü",
@@ -5885,7 +5963,7 @@
   "fsq_id": "56b9e08f498ee057a1c46d5d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "db8f8bba-020f-40eb-9378-7bb39d43d882"
  },
  {
@@ -5913,7 +5991,9 @@
   "fsq_id": "6050cc9c711a3a4029f11755",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d285be36-a8c5-4b05-aad6-f3e9b2533de2",
+  "alt": "tirnak"
  },
  {
   "ad": "Peerless Güzellik Salonu",
@@ -5940,7 +6020,7 @@
   "fsq_id": "4ff590c0e4b0208917cc0c88",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "18a6c177-984a-4190-97c0-25037bdc2b93",
   "alt": "tirnak"
  },
@@ -6079,7 +6159,7 @@
   "overture_id": "e0807b5e-0504-454e-9750-cf552baf1f76",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "R. S. Y. Bayan kuaforû",
@@ -6135,7 +6215,7 @@
   "overture_id": "49dc6bb9-f98c-4019-8100-b6e697293f2c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ribelle Güzellik Salonu",
@@ -6324,7 +6404,9 @@
   "fsq_id": "58690d244c5312730fb83309",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "0a57cce3-9e0f-4653-a299-fec574ce5db4",
+  "alt": "tirnak"
  },
  {
   "ad": "SNK Kuaför",
@@ -6461,7 +6543,7 @@
   "overture_id": "de17b7fb-4b78-4724-a5df-dbcfa1e5c78f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Salon Kemal",
@@ -6600,7 +6682,7 @@
   "overture_id": "39d739bd-6067-4593-b086-41f853141ade",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Salon Zümrüt",
@@ -6764,7 +6846,7 @@
   "fsq_id": "605f69ede8388b05678169a5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cf8c439c-8d84-4157-8358-948356877980"
  },
  {
@@ -6928,7 +7010,9 @@
   "fsq_id": "5a9a7b909deb7d14377992cc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1dbea456-74cd-4e18-b258-21cacd288358",
+  "alt": "tirnak"
  },
  {
   "ad": "Saye Güzellik",
@@ -6955,7 +7039,7 @@
   "fsq_id": "653ce69a7e00cc53d6f4baa8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f6b1b681-8d4b-4cfd-99b8-61791217b390"
  },
  {
@@ -7120,7 +7204,7 @@
   "overture_id": "910f2d92-4339-4e70-802f-e7c8396a595d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Silver Kuaför Serdar Ve Murat",
@@ -7419,7 +7503,7 @@
   "overture_id": "f49e8fe2-5ea9-4e85-a272-f76994a9e46e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tuana güzellik merkezi",
@@ -7529,7 +7613,7 @@
   "overture_id": "fc6c8c30-85bf-469d-a8ca-0940ce8e5214",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Usta Eller Kuaför",
@@ -7556,7 +7640,7 @@
   "fsq_id": "502a539ae4b0f4740356d7fd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "05e167e1-5c8d-4e3d-90f5-f03f4f8b59ed"
  },
  {
@@ -7693,7 +7777,9 @@
   "fsq_id": "52d13ee2498e4175106ea69e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "303b6b6b-e3cb-4245-8901-09fd609b6537",
+  "alt": "tirnak"
  },
  {
   "ad": "Zaraa Güzellik Salonu",
@@ -7882,7 +7968,7 @@
   "fsq_id": "514c582ce4b0277ff8fc2508",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3f00e91b-b622-4862-891d-db450bdf921b"
  },
  {
@@ -8045,7 +8131,9 @@
   "fsq_id": "53d4d4bc498e572d761dceb5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "6459f47d-db33-4fb1-8c01-5118295e8860",
+  "alt": "tirnak"
  },
  {
   "ad": "ebru kuaför",
@@ -8216,7 +8304,7 @@
   "hizmet_ipuclari": [
    "4f04aa0c2fb6e1c99f3db0b8"
   ],
-  "adres": null,
+  "adres": "5038. Sk. 9/A, Karaköprü",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -8234,7 +8322,8 @@
   "fsq_id": "56612b3d498e5b4f37af6c69",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "252dda0f-72a7-4dd1-9cc2-1b19a2e1bc9c"
  },
  {
   "ad": "first layd güzellik merkezi",
@@ -8423,7 +8512,9 @@
   "fsq_id": "58d516b68190797405cddb00",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "07ee9072-7b74-44a9-9cae-07794794fd28",
+  "alt": "tirnak"
  },
  {
   "ad": "hair trend",
@@ -8939,6 +9030,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "salon_karsiyaka_63",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Haliliye",
+  "il": null,
+  "ilce": "Haliliye",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.167076110839844,
+  "lng": 38.82625961303711,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.167076110839844,38.82625961303711",
+  "yandex_url": "https://yandex.com/maps/?text=salon_karsiyaka_63&ll=38.82625961303711%2C37.167076110839844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "debe95fb-4dda-4af0-ade6-e648a3fd3e34",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "serdar kuaför & güzellik salonu",
   "sektor": "guzellik-salonu",
   "kategori": "guzellik-salonu",
@@ -8963,7 +9083,7 @@
   "fsq_id": "5184f9c0498eaef7c97ff60d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ccbcb48f-571b-42d5-afd5-529ae009b2e9",
   "alt": "tirnak"
  },
@@ -8992,7 +9112,9 @@
   "fsq_id": "5370affc498e2e4d072da219",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d235d3a1-10b8-4cd0-9e91-abc1274b03cd",
+  "alt": "tirnak"
  },
  {
   "ad": "sosyal tesis bayan kuaförü",
@@ -9080,7 +9202,8 @@
   "fsq_id": "6ad0f5890034a07a778219fa",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "3f2ce03f-916a-4ace-a5ec-99260153b8a4"
  },
  {
   "ad": "Önder Özçınar The Barber",
@@ -9190,7 +9313,9 @@
   "fsq_id": "5775b4c8498e58df24548053",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "38cfe90a-4bfd-47a4-8b9d-310fbcf2f5cd",
+  "alt": "tirnak"
  },
  {
   "ad": "İkra Aydınlatma Avize Aksesuar",
@@ -9219,7 +9344,7 @@
   "overture_id": "572a242f-4847-415c-a60f-cfae5e62fd40",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İnci Saray",
@@ -9391,7 +9516,7 @@
   "hizmet_ipuclari": [
    "4f04aa0c2fb6e1c99f3db0b8"
   ],
-  "adres": null,
+  "adres": "Gap Cd. No:7, Haliliye",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -9409,7 +9534,9 @@
   "fsq_id": "580de2be38fab6b0e6b1d7de",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e61055ab-ad84-45de-8fe4-dba5f545a59f",
+  "alt": "tirnak"
  },
  {
   "ad": "İzmir Moda Güzellik Salonu",
@@ -9463,7 +9590,9 @@
   "fsq_id": "6a660d7650f180481b90bd2d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "8de3abe8-6f22-4e26-b0e0-0e0263374bda",
+  "alt": "tirnak"
  },
  {
   "ad": "Şairnabi Bayan Kuaför Salonu",
@@ -9546,7 +9675,36 @@
   "overture_id": "af253caa-3d0d-44f7-bc98-deb7d40310fe",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Şanlıurfa Suit Güzellik Merkezi",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": "Mehmet Hafız Bulvarı 69, Karaköprü",
+  "il": null,
+  "ilce": "Karaköprü",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://wa.me/905306893531",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.21269607543945,
+  "lng": 38.80175018310547,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.21269607543945,38.80175018310547",
+  "yandex_url": "https://yandex.com/maps/?text=Şanlıurfa Suit Güzellik Merkezi&ll=38.80175018310547%2C37.21269607543945&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6400006e-4b4e-4eab-9f51-6d9ebad77a05",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şanlıurfam",
@@ -9575,7 +9733,7 @@
   "overture_id": "2ac2fc5f-0db7-4f8a-92d2-f231dce76b29",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şanlıurfam",
@@ -9604,7 +9762,7 @@
   "overture_id": "9430cdf7-0520-402d-899a-ef9e19f714c8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şavli Kuafor",

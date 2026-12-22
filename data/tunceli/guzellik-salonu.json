@@ -294,7 +294,7 @@
   "fsq_id": "55d832e3498e2f8b88d86f1a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "486cb221-084a-4e12-8baa-0ee1403f3743"
  },
  {
@@ -324,7 +324,7 @@
   "overture_id": "4fd81d58-9598-44c0-aba7-615b3632ffb5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Este Güzellik Salonu",
@@ -464,7 +464,7 @@
   "fsq_id": "610d07cd7022351b37639078",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4899c242-7e26-4501-85b6-3fcc4a0cece9"
  },
  {
@@ -521,7 +521,7 @@
   "overture_id": "520531d4-71ec-4180-afe1-acd2ceb5e42d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Moon Beauty Saloon",
@@ -607,7 +607,7 @@
   "fsq_id": "52eb818d498e39bb0982d88c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9bc49ef8-9758-4448-8428-a4aea4f8e57e"
  },
  {
@@ -746,7 +746,7 @@
   "overture_id": "455f4f3d-9161-4496-8778-ccd44721b2ba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Simurg Kaş Tasarım Stüdyosu",
@@ -773,7 +773,9 @@
   "fsq_id": "5a9926556a59506d7aa887f0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "9f1622c0-5a2c-473c-a8cd-c8739307bab9",
+  "alt": "tirnak"
  },
  {
   "ad": "Su Güzellik Salonu",
@@ -909,6 +911,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "ÖZLEM BAYAN Kuaförü",
+  "sektor": "guzellik-salonu",
+  "kategori": "guzellik-salonu",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "beauty_salon"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.10078048706055,
+  "lng": 39.54679489135742,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.10078048706055,39.54679489135742",
+  "yandex_url": "https://yandex.com/maps/?text=ÖZLEM BAYAN Kuaförü&ll=39.54679489135742%2C39.10078048706055&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ded1daf2-5b6f-49bc-a5e2-1d9073042e21",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özlem Kuaför",

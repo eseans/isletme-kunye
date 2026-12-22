@@ -1,5 +1,34 @@
 [
  {
+  "ad": "Fizyoterapist Mehmet Sinan Fırıncı",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Taşköprü Sokak 1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.624481201171875,
+  "lng": 32.334224700927734,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.624481201171875,32.334224700927734",
+  "yandex_url": "https://yandex.com/maps/?text=Fizyoterapist Mehmet Sinan Fırıncı&ll=32.334224700927734%2C41.624481201171875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b89798e8-d859-4dd0-8db1-31faf041995e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Gtos Terapi Bartın",
   "sektor": "fizyoterapi",
   "kategori": "fizyoterapi",
@@ -26,7 +55,7 @@
   "overture_id": "a41da8a2-d431-4a41-8f22-7ec99e1d85b7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gtos Terapi Bartın",
@@ -55,6 +84,6 @@
   "overture_id": "1b207ed1-2760-4894-bc96-3d3a72d358ba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  }
 ]

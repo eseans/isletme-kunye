@@ -80,7 +80,7 @@
   "overture_id": "13f35d9d-799a-4020-87e1-b6386c4ebc48",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "AYDIN KUAFÖR SALONU",
@@ -190,7 +190,7 @@
   "overture_id": "3ee6d9a1-8ece-423e-96ae-e27b5033e672",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Avci Kuaför Patnos",
@@ -302,6 +302,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Aşiyan Bayan Kuaförü",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Leylek Pınar 1704 Sokak Barış İş Merkezi",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.72117233276367,
+  "lng": 43.05362319946289,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.72117233276367,43.05362319946289",
+  "yandex_url": "https://yandex.com/maps/?text=Aşiyan Bayan Kuaförü&ll=43.05362319946289%2C39.72117233276367&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "4101ee0c-d907-42f6-9db1-4a09f9c24969",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Barış Erkek Kuaförü",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -326,7 +355,8 @@
   "fsq_id": "57408dc7498e33efb6d5668d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "2769e473-a77c-4745-a741-889fda832b5c"
  },
  {
   "ad": "Barış Kuaför",
@@ -353,7 +383,7 @@
   "fsq_id": "5b2cd58367f62b002c2d59ee",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "460b5740-a31b-4d04-88c9-0ae20d9280b2",
   "alt": "berber"
  },
@@ -625,7 +655,7 @@
   "fsq_id": "575557d4498e0f833a91f145",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2cdd0382-e5cf-4ea7-adb7-8351354982ab",
   "alt": "berber"
  },
@@ -1734,7 +1764,7 @@
   "fsq_id": "53a3d859498e2707606f3bec",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "59c9bdb5-7796-4c11-a8c2-d64ddb8bd3df"
  },
  {
@@ -1818,7 +1848,7 @@
   "overture_id": "ac5091c5-d2b4-45dd-b2e4-d2926139aad1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kuaför",
@@ -1872,7 +1902,7 @@
   "fsq_id": "568a8888498e55b3b0cd5368",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a56e47fe-378f-4e5b-b76f-2beed9b87191",
   "alt": "berber"
  },
@@ -2147,6 +2177,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Kuaför Ömer",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.71678924560547,
+  "lng": 43.05244827270508,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.71678924560547,43.05244827270508",
+  "yandex_url": "https://yandex.com/maps/?text=Kuaför Ömer&ll=43.05244827270508%2C39.71678924560547&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d2be48eb-4a4b-406f-a317-50508dfc85ab",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Köşem Kuaför",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -2199,6 +2258,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Le Paris",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Sarya Apartan Altı, Ağrı BAROSU Karşısı, Ilhan Sk. No:5/1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.717960357666016,
+  "lng": 43.007511138916016,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.717960357666016,43.007511138916016",
+  "yandex_url": "https://yandex.com/maps/?text=Le Paris&ll=43.007511138916016%2C39.717960357666016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f2bf578f-ba19-447e-a219-a500ea94aff5",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Leyla  Bayan Kuaför",
@@ -2280,6 +2368,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "MYC Erkek Bakım",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Yavuz Mahallesi, Enstitü Caddesi, Endüstri Cd. Gök İş Merkezi No: 2",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.71998596191406,
+  "lng": 43.050384521484375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.71998596191406,43.050384521484375",
+  "yandex_url": "https://yandex.com/maps/?text=MYC Erkek Bakım&ll=43.050384521484375%2C39.71998596191406&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9ef07728-0678-4876-b029-5cf441eb51db",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Maccas",
@@ -3630,7 +3747,8 @@
   "fsq_id": "5891ae55ea1c0d3d7b8fcc0c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b7bffadb-80b2-4698-8020-b1f0d0ba9e28"
  },
  {
   "ad": "kuaför serkan",
@@ -3956,7 +4074,7 @@
   "overture_id": "d9244a05-700e-4d64-9fc9-5c8c3551b0f0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çiçek kuaför",

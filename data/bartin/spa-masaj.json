@@ -26,7 +26,7 @@
   "overture_id": "84b4d5cf-81b7-495c-b301-733875612122",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Gülşah Aslan",
@@ -110,7 +110,7 @@
   "overture_id": "4a383359-2a94-430b-acd7-fef1f2e87734",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel Fin Hamami",
@@ -142,6 +142,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Ozel Fin Hamami",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "masaj",
+  "hizmet_ipuclari": [
+   "massage_therapy"
+  ],
+  "adres": "pere sok no 19",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.47629928588867,
+  "lng": 32.341590881347656,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.47629928588867,32.341590881347656",
+  "yandex_url": "https://yandex.com/maps/?text=Ozel Fin Hamami&ll=32.341590881347656%2C41.47629928588867&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c58d36ad-0c33-4118-b007-5e43fbbffbda",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Yatış Keyfiii",
   "sektor": "spa-masaj",
   "kategori": "spa-masaj",
@@ -167,5 +196,34 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Çaycuma Hamam",
+  "sektor": "spa-masaj",
+  "kategori": "spa-masaj",
+  "alt": "spa",
+  "hizmet_ipuclari": [
+   "spa"
+  ],
+  "adres": "Çaycuma Öğretmenevi ve Akşam Sanat Okulu, Döner Sokak 3, Çaycuma",
+  "il": null,
+  "ilce": "Çaycuma",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.42805862426758,
+  "lng": 32.07212448120117,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.42805862426758,32.07212448120117",
+  "yandex_url": "https://yandex.com/maps/?text=Çaycuma Hamam&ll=32.07212448120117%2C41.42805862426758&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8e86a182-c336-4edc-9c7c-42f7cab88358",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  }
 ]

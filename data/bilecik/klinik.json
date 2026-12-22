@@ -429,7 +429,9 @@
   "fsq_id": "54574a1c498e22fa726d6ef7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "819e342e-b894-41de-a87d-a93bf00f90ff",
+  "alt": "muayenehane"
  },
  {
   "ad": "5 Nolu Asm",
@@ -783,7 +785,7 @@
   "overture_id": "af7e9bed-76d1-4939-8f34-f43f9c88e68a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Altıntas devlet hastanesı",
@@ -2647,7 +2649,7 @@
   "fsq_id": "5927c298bcbf7a0a7dcfb408",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6a8927ca-aa8e-40ac-991f-1e28cb8c6a79",
   "alt": "muayenehane"
  },
@@ -2905,8 +2907,8 @@
   "il": null,
   "ilce": "Bozüyük",
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0228) 314 49 19",
+  "web": "https://bozuyukadsm.saglik.gov.tr/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -2919,7 +2921,8 @@
   "fsq_id": "5d6524e50248aa00083991b5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "066b7e22-cb1d-47b6-bec8-41280ec627f3"
  },
  {
   "ad": "Bozüyük Devlet Hastahanesi Yeşilkent Nöroloji Servisi",
@@ -3410,7 +3413,7 @@
   "overture_id": "d15439cd-182b-4369-824c-2077071a73cf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "By Vezir Erkek Kuaförü",
@@ -3873,7 +3876,36 @@
   "overture_id": "0c93fdd8-9f9a-4554-b9e5-7fcb7bc3d30f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dr.Emin KBB",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Inegol",
+  "il": null,
+  "ilce": "Inegol",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.171714782714844,
+  "lng": 29.50904655456543,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.171714782714844,29.50904655456543",
+  "yandex_url": "https://yandex.com/maps/?text=Dr.Emin KBB&ll=29.50904655456543%2C40.171714782714844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8d9e0da3-9709-4952-8894-52507c042248",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr.Feyzullah İzmidi Aile Sağlığı Merkezi",
@@ -3927,7 +3959,7 @@
   "fsq_id": "521dd09811d2d847f28cf687",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c613a903-0d05-42aa-a4d8-d02f0565a022",
   "alt": "muayenehane",
   "logo": "https://www.duyumak.com.tr/wp-content/uploads/2026/09/duyumak-favicon.png"
@@ -3959,7 +3991,7 @@
   "overture_id": "c199cb60-ffb7-4c54-9d8f-d881f8d3763a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.duyumak.com.tr/wp-content/uploads/2026/09/duyumak-favicon.png"
  },
  {
@@ -4070,7 +4102,7 @@
   "overture_id": "e83161c9-a50a-45d7-97d8-d2774ae9c747",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eflatun Ortak Saglik Guvenlik Birimi",
@@ -4099,7 +4131,7 @@
   "overture_id": "e43b2c86-d80b-4832-9917-474a0ca771f8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Efor/Ekg polikliniği",
@@ -4263,7 +4295,7 @@
   "overture_id": "c820c518-211b-4ad2-994c-d3a84df01e9f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eski Sağlık",
@@ -4346,7 +4378,7 @@
   "overture_id": "a28c61c3-9bb7-45c2-87ce-c7746089451a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Estetisyen",
@@ -4591,7 +4623,7 @@
   "overture_id": "c64d5e67-b5e8-430c-90fa-c9fdb065afe9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gölpazarı 1 Nolu Ashi 💉💊🚑",
@@ -4728,7 +4760,7 @@
   "overture_id": "79589bf5-c758-409e-bb15-3b48d43659da",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hastahane",
@@ -4838,7 +4870,7 @@
   "overture_id": "6b6cbecb-31a9-48c7-a45f-1d45c6b1951a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hitit Seramik A.S. Bozuyuk Fabrikaları",
@@ -4867,7 +4899,7 @@
   "overture_id": "955495c5-1dcc-409c-ab07-8081c766171d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Inegol 3 Nolu Acil Saglık Hizmetleri",
@@ -4896,7 +4928,7 @@
   "overture_id": "3a294896-aaab-44ad-8097-35ebcfa5bfa2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Inegöl Yeni Devlet Hastanesi Acil Servis",
@@ -5250,6 +5282,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Medi-Ta Tıbbi Cihaz Ve Malzemeleri",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Demirtaşpaşa Mahallesi, İnegöl",
+  "il": null,
+  "ilce": "İnegöl",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.meditamedikal.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.096656799316406,
+  "lng": 29.48224449157715,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.096656799316406,29.48224449157715",
+  "yandex_url": "https://yandex.com/maps/?text=Medi-Ta Tıbbi Cihaz Ve Malzemeleri&ll=29.48224449157715%2C40.096656799316406&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "94872898-9dd4-426d-b9d7-5ebe415794d7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Mekece Aile Sağlığı Merkezi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -5303,7 +5364,7 @@
   "overture_id": "d0e19123-1895-4dfa-96f9-43a9a2f80ce1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nolu Doganalp Saglık Ocagı",
@@ -5332,7 +5393,7 @@
   "overture_id": "ff0f76ff-b7f1-415b-8d90-41cb13bc5987",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Numune Eğitim Araştırma Hastanesi Nutrisyon Kliniği",
@@ -5847,7 +5908,7 @@
   "overture_id": "7d040297-893e-44ec-b4b0-41eda8c092c7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Porsuk iş Sağlığı ve Güvenliği Çevre Müşavirlik Özel Eğitim Öğretim Hizmetleri (Bilecik)",
@@ -5903,7 +5964,7 @@
   "overture_id": "97b9ccbe-35f3-4807-a81b-e32fc8e73b8e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Prof.Dr. Çetin OKUYAZ",
@@ -6014,6 +6075,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Seda İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Park Yolu Cd. No:58, İnegöl",
+  "il": null,
+  "ilce": "İnegöl",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.08251953125,
+  "lng": 29.498991012573242,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.08251953125,29.498991012573242",
+  "yandex_url": "https://yandex.com/maps/?text=Seda İşitme Cihazları&ll=29.498991012573242%2C40.08251953125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "adcb61b0-dbcb-4b3a-89a6-40eb60a57791",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Ses Plus İşitme Cihazları Merkezi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -6038,7 +6128,7 @@
   "fsq_id": "5937d8a633627343d7ad2595",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "acb8a265-899f-4d05-8b4d-701159ba745e",
   "alt": "muayenehane"
  },
@@ -6148,7 +6238,7 @@
   "fsq_id": "5875d864e9dad166bda574c8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b07f7bde-3ff8-46f4-ab40-4f780bd71551",
   "alt": "muayenehane"
  },
@@ -6312,7 +6402,7 @@
   "fsq_id": "5268bb81498e4228d4de64fb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5e6a3173-c3a9-4414-8bce-fdad0d5689c4",
   "alt": "muayenehane"
  },
@@ -6452,6 +6542,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Uludağ İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Abdulhamithan cd No : 33 B11",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0228) 202 11 10",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.158607482910156,
+  "lng": 29.9775333404541,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.158607482910156,29.9775333404541",
+  "yandex_url": "https://yandex.com/maps/?text=Uludağ İşitme Cihazları&ll=29.9775333404541%2C40.158607482910156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "12bfb84c-c005-4bdd-ad91-497a43fe9086",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Uzm. Dr. Hüseyin Avni ÇÖL",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -6478,7 +6597,7 @@
   "overture_id": "e040e282-18f8-4302-80ff-ce6080f24c5d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dr. Nurcan Türkoğlu Muayenehanesi",
@@ -6534,7 +6653,65 @@
   "overture_id": "3f734d4a-1610-4416-8549-024dc5ea9228",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Uçel Özel Eğitim ve Rehabilitasyon Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Hazine Sk. No:11, İnegöl",
+  "il": null,
+  "ilce": "İnegöl",
+  "mahalle": null,
+  "telefon": "(0224) 711 00 23",
+  "web": "http://www.ucelozelegitim.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.082027435302734,
+  "lng": 29.494613647460938,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.082027435302734,29.494613647460938",
+  "yandex_url": "https://yandex.com/maps/?text=Uçel Özel Eğitim ve Rehabilitasyon Merkezi&ll=29.494613647460938%2C40.082027435302734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8b1fef93-b4e5-4214-8430-eb1458ff24e7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Verem Savas Dispanseri",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Atatürk Blv. No:5",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0228) 212 10 86",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.14150619506836,
+  "lng": 29.97958755493164,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.14150619506836,29.97958755493164",
+  "yandex_url": "https://yandex.com/maps/?text=Verem Savas Dispanseri&ll=29.97958755493164%2C40.14150619506836&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d31ccf8f-7431-4dee-a3a1-18acb8d0a5df",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Vezirhan Aile Sağlığı Merkezi",
@@ -6617,7 +6794,7 @@
   "overture_id": "d0778c61-53b0-4ca9-9f19-a3f5d5b6473f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "YENİŞEHİR 2 NOLU A.S.H.İ",
@@ -6915,7 +7092,7 @@
   "fsq_id": "59478361b6b04b6c8b35abb8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ffc6bbab-672f-4631-9aaa-58cbd3019796",
   "alt": "muayenehane"
  },
@@ -7383,7 +7560,7 @@
   "overture_id": "600f22c0-ff23-4a83-8754-0bb4172a179d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "emergency",
@@ -8034,7 +8211,7 @@
   "overture_id": "34fcda1a-fd39-4fb0-b681-7de86d85dac5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İnhisar Devlet Hastanesi",
@@ -8199,5 +8376,34 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "كريستال لطب الأسنان",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "كريستال لطب الأسنان, İnegöl",
+  "il": null,
+  "ilce": "İnegöl",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.082977294921875,
+  "lng": 29.516765594482422,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.082977294921875,29.516765594482422",
+  "yandex_url": "https://yandex.com/maps/?text=كريستال لطب الأسنان&ll=29.516765594482422%2C40.082977294921875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d0448221-cb35-4ff3-a13f-0f4f6ebc7ef3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  }
 ]

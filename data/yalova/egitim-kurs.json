@@ -26,7 +26,7 @@
   "overture_id": "a755265e-2220-4ad3-996a-38af0510a640",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ALC Language Laboratory Activities",
@@ -56,6 +56,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "AS SRC Kursu ve Psikoteknik Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Beydemir İşhanı, 23 Nisan Cd. D:12, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 375 66 09",
+  "web": "https://www.assrc.net/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87653350830078,
+  "lng": 29.232662200927734,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87653350830078,29.232662200927734",
+  "yandex_url": "https://yandex.com/maps/?text=AS SRC Kursu ve Psikoteknik Merkezi&ll=29.232662200927734%2C40.87653350830078&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6f0bb051-0e41-4633-bfe3-9390804ce186",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "AYDIN MÜZİK Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Orhan Gazi Caddesi 161, Sultanbeyli",
+  "il": null,
+  "ilce": "Sultanbeyli",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.94371795654297,
+  "lng": 29.298404693603516,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.94371795654297,29.298404693603516",
+  "yandex_url": "https://yandex.com/maps/?text=AYDIN MÜZİK Merkezi&ll=29.298404693603516%2C40.94371795654297&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c64c8bea-c608-40aa-ad82-89385a88f83f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Akademi Sürücü Kursu",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -82,7 +140,7 @@
   "overture_id": "ff037c33-7726-4186-9b42-c53a6c4d04f9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akse Sürücü Kursu",
@@ -111,7 +169,36 @@
   "overture_id": "8c31c025-ab5f-4244-81e9-e0fa8666609c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Aktif Çocuklar Çayırova Özel Eğitim ve Rehabilitasyon Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "267/3. Sk. No:4, Çayırova",
+  "il": null,
+  "ilce": "Çayırova",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://aktifcocuklar.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.83441162109375,
+  "lng": 29.387657165527344,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.83441162109375,29.387657165527344",
+  "yandex_url": "https://yandex.com/maps/?text=Aktif Çocuklar Çayırova Özel Eğitim ve Rehabilitasyon Merkezi&ll=29.387657165527344%2C40.83441162109375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "437211fa-024a-408c-981c-f6cbfc06e6cf",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akın Dil Eğitim Merkezi",
@@ -172,7 +259,7 @@
   "overture_id": "abcf581d-5c2f-4590-b4c7-833c45a5c277",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Alpay Driving Course",
@@ -201,7 +288,7 @@
   "overture_id": "375dfa95-f4f1-4e34-915d-d146b8044846",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Altınova Şenliği",
@@ -229,6 +316,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "American Culture Foreign Language Course",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "İsmet Paşa Cd. No:40, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 483 68 38",
+  "web": "http://www.pendikamerikankultur.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87670135498047,
+  "lng": 29.23334503173828,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87670135498047,29.23334503173828",
+  "yandex_url": "https://yandex.com/maps/?text=American Culture Foreign Language Course&ll=29.23334503173828%2C40.87670135498047&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "db764229-04fa-45fd-952f-1b2b98ba29d0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "American LIFE Gebze",
@@ -262,7 +378,7 @@
   "overture_id": "1c129d48-51b8-4fe9-aeec-87b749d96122",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
@@ -297,7 +413,7 @@
   "overture_id": "31ecc662-d74b-433a-8087-70ab2eb2882c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
@@ -354,7 +470,7 @@
   "fsq_id": "5720e94e498e7499aaeede4c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "bd1ba45c-729e-4a33-a4d6-f71b82279376",
   "alt": "dil-kursu"
  },
@@ -390,7 +506,7 @@
   "overture_id": "cd187de7-6b8e-4e3f-b904-1c78b71521da",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://americanvip.com.tr/upload/settings/logo.webp"
  },
  {
@@ -505,7 +621,7 @@
   "overture_id": "acecb453-89d8-4e30-a5cb-f3b2d57324f8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Arapça Dünyası",
@@ -534,7 +650,7 @@
   "overture_id": "89aa71a3-321d-4387-8510-0f32b92d6453",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Arslan Surucu Kursu",
@@ -566,6 +682,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Arslan Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Coşkun Sok. No 15/1, Tuzla",
+  "il": null,
+  "ilce": "Tuzla",
+  "mahalle": null,
+  "telefon": "(0216) 392 99 34",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.85076141357422,
+  "lng": 29.299955368041992,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.85076141357422,29.299955368041992",
+  "yandex_url": "https://yandex.com/maps/?text=Arslan Sürücü Kursu&ll=29.299955368041992%2C40.85076141357422&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ebfee751-9327-45e3-b914-abec21fab790",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Artistan Sanat Atölyesi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -595,6 +740,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Artı Motorlu Taşıt Sürücüleri Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Dr. Gürol, Dr. Gürol Başaran Sok. No: 3/A, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 595 33 77",
+  "web": "https://artimtsk.tr/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.91411209106445,
+  "lng": 29.297719955444336,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.91411209106445,29.297719955444336",
+  "yandex_url": "https://yandex.com/maps/?text=Artı Motorlu Taşıt Sürücüleri Kursu&ll=29.297719955444336%2C40.91411209106445&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "91fc47d2-2315-4549-bb80-5a5fc2350a7e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Arya Müzik",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -621,7 +795,7 @@
   "overture_id": "c71df208-ce72-406f-a4b5-35534eee7ff1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aspava Eğitim Kurumları",
@@ -679,7 +853,7 @@
   "overture_id": "78ebec17-bdec-4227-8460-fcb4edaf2420",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Autodrom",
@@ -708,7 +882,7 @@
   "overture_id": "4641539e-c15d-4789-9462-7ba925286549",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Avrupa Lisan Sinav Akademisi",
@@ -737,7 +911,123 @@
   "overture_id": "91e66f40-55de-4a78-9006-fa4c90dda253",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Aydınlar Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Batı Mah. Ihlamur Sok. No: 20/78 Çarşı Çadırcı İş Merkezi (Kat: 3), Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 92 01",
+  "web": "http://www.pekaydinlar.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87892532348633,
+  "lng": 29.231990814208984,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87892532348633,29.231990814208984",
+  "yandex_url": "https://yandex.com/maps/?text=Aydınlar Sürücü Kursu&ll=29.231990814208984%2C40.87892532348633&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "77d9545e-758d-4659-a3b3-adc9c776d282",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Bayramlar Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "İsmet Paşa Cd. N:26/1, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.bayramlaregitim.com",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87757110595703,
+  "lng": 29.233089447021484,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87757110595703,29.233089447021484",
+  "yandex_url": "https://yandex.com/maps/?text=Bayramlar Sürücü Kursu&ll=29.233089447021484%2C40.87757110595703&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "bdbb9b9c-0eb3-4818-b0a7-6039c9d81d35",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Better Up Dance",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.betterupdance.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.92887496948242,
+  "lng": 29.307281494140625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.92887496948242,29.307281494140625",
+  "yandex_url": "https://yandex.com/maps/?text=Better Up Dance&ll=29.307281494140625%2C40.92887496948242&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "02267238-d143-4bb0-b3db-292cbe367d9d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Beşyıldız Psikoteknik Değerlendirme Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Adnan Menderes Blv. No:19/5, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.88360595703125,
+  "lng": 29.234987258911133,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.88360595703125,29.234987258911133",
+  "yandex_url": "https://yandex.com/maps/?text=Beşyıldız Psikoteknik Değerlendirme Merkezi&ll=29.234987258911133%2C40.88360595703125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "84343d76-a4d8-45a9-bcbc-d56a2f496e50",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "BilgeDil",
@@ -794,6 +1084,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Black Music Sanat Okulu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Yenişehir Mahallesi, Mustafa Akyol Sokağı, Grup Center İş merkezi Daire:144, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.92778396606445,
+  "lng": 29.30782127380371,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.92778396606445,29.30782127380371",
+  "yandex_url": "https://yandex.com/maps/?text=Black Music Sanat Okulu&ll=29.30782127380371%2C40.92778396606445&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d563a4f8-2615-4ba3-abba-8be060f979de",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Boracan Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Metro Turizm, Ankara Caddesi 355, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://fbf.bz/b/2jz",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.914695739746094,
+  "lng": 29.301694869995117,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.914695739746094,29.301694869995117",
+  "yandex_url": "https://yandex.com/maps/?text=Boracan Sürücü Kursu&ll=29.301694869995117%2C40.914695739746094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5f6e6819-18f6-496d-b08d-3656f0ebb374",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Break Dance Clup",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -847,7 +1195,7 @@
   "overture_id": "a2c5eea2-6cda-4b57-9521-0f132d59bd0a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bro Music Studio Dj Academy",
@@ -876,6 +1224,64 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Can Art Akademi | Pendik | Sanat ve Müzik Okulu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "sanat",
+  "hizmet_ipuclari": [
+   "art_school"
+  ],
+  "adres": "Siltaş Nova Park, Akkaya Sk., Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://canartakademi.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.92408752441406,
+  "lng": 29.305221557617188,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.92408752441406,29.305221557617188",
+  "yandex_url": "https://yandex.com/maps/?text=Can Art Akademi | Pendik | Sanat ve Müzik Okulu&ll=29.305221557617188%2C40.92408752441406&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "fbc4f41b-a503-472f-a831-cf4a35c4df95",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "DNK Müzik ve Sanat Evi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Yenisehir Mahallesi Mustafa Akyol Sokak Belde Avm kat :1 daire101, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 482 51 52",
+  "web": "http://www.dnkmuzikvesanatevi.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.930049896240234,
+  "lng": 29.305686950683594,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.930049896240234,29.305686950683594",
+  "yandex_url": "https://yandex.com/maps/?text=DNK Müzik ve Sanat Evi&ll=29.305686950683594%2C40.930049896240234&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6d11fec1-39bd-4880-93bf-666a6988d46b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Damla Sürücü Kursu",
@@ -907,6 +1313,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Dans Et Beybiii",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Tuzla",
+  "il": null,
+  "ilce": "Tuzla",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.820987701416016,
+  "lng": 29.304677963256836,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.820987701416016,29.304677963256836",
+  "yandex_url": "https://yandex.com/maps/?text=Dans Et Beybiii&ll=29.304677963256836%2C40.820987701416016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "2b5bb04c-24e2-49a8-b062-684e20406be4",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Darıca Osmangazi Sürücü Kursu",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -933,7 +1368,7 @@
   "overture_id": "001b6a09-09c9-40a5-83e4-317e2983d980",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Darıca Psikoteknik",
@@ -962,7 +1397,7 @@
   "overture_id": "5101a076-ef3c-4282-b0d0-a3425623453c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Darıca Sürücü Kursu",
@@ -991,7 +1426,7 @@
   "overture_id": "27dbe260-e6b2-4c94-b987-3a78c9b9961e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denge Src Belgesi, Ody Belgesi, Üdy Belgesi ve SRC Kurye",
@@ -1020,7 +1455,65 @@
   "overture_id": "a153d04a-6633-4501-b91b-22c84baf9e12",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Denge SÜRÜCÜ Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Şehit Mustafa Köse Sokak 4, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 30 29",
+  "web": "http://www.dengeehliyet.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87697982788086,
+  "lng": 29.2620849609375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87697982788086,29.2620849609375",
+  "yandex_url": "https://yandex.com/maps/?text=Denge SÜRÜCÜ Kursu&ll=29.2620849609375%2C40.87697982788086&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0ac865eb-592c-4920-8ecc-bd74ebd6ed5a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Denge SÜRÜCÜ Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Şehit Mustafa Köse Sokak 4, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 30 29",
+  "web": "http://www.dengeehliyet.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87363815307617,
+  "lng": 29.258399963378906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87363815307617,29.258399963378906",
+  "yandex_url": "https://yandex.com/maps/?text=Denge SÜRÜCÜ Kursu&ll=29.258399963378906%2C40.87363815307617&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "86402b38-e962-4798-9b6f-58dad0b25be9",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denge Ulaştırma Hizmetleri (SRC, ODY ve ÜDY) Belgeleri, Eğitim ve Kurs Merkezi",
@@ -1054,7 +1547,94 @@
   "overture_id": "afe3ea4d-7a3b-412b-a018-d1c5058cf5f1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Deniz Sanat Evi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Lise Caddesi 70, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.91632843017578,
+  "lng": 29.286039352416992,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.91632843017578,29.286039352416992",
+  "yandex_url": "https://yandex.com/maps/?text=Deniz Sanat Evi&ll=29.286039352416992%2C40.91632843017578&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "efc5d53b-d06e-4d23-8793-0b02307444aa",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dilko Koleji",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Kartal",
+  "il": null,
+  "ilce": "Kartal",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.8972053527832,
+  "lng": 29.224224090576172,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.8972053527832,29.224224090576172",
+  "yandex_url": "https://yandex.com/maps/?text=Dilko Koleji&ll=29.224224090576172%2C40.8972053527832&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9ba9acb7-f7f0-45f5-b088-0af99f51fa5e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Direksiyondersi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "kadıköy, Ümraniye",
+  "il": null,
+  "ilce": "Ümraniye",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.direksiyonegitimkursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.91730499267578,
+  "lng": 29.256071090698242,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.91730499267578,29.256071090698242",
+  "yandex_url": "https://yandex.com/maps/?text=Direksiyondersi&ll=29.256071090698242%2C40.91730499267578&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "97751edb-338a-4c28-be51-2d3ae30000b8",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elit Yabancı Dil Kursu",
@@ -1081,9 +1661,38 @@
   "fsq_id": "5658420a498e5e36de7a1fb7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c9a07955-e933-45b1-a69a-7ed4fe1836a6",
   "alt": "dil-kursu"
+ },
+ {
+  "ad": "Elçi Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Batı İsmet Paşa Cad, Piramit Sokağı No:2 Kat:1-4, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 390 57 77",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.878421783447266,
+  "lng": 29.232440948486328,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.878421783447266,29.232440948486328",
+  "yandex_url": "https://yandex.com/maps/?text=Elçi Sürücü Kursu&ll=29.232440948486328%2C40.878421783447266&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8a446618-7a44-4c19-907c-790238c05bc2",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Engin Sürücü Kursu",
@@ -1117,7 +1726,65 @@
   "overture_id": "f6b1fd4d-5cb9-4041-b07b-a6bba3cdc1d4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "English Of London",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Adnan Menderes Bulvarı 19, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 54 55",
+  "web": "https://englishoflondon.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.883663177490234,
+  "lng": 29.235092163085938,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.883663177490234,29.235092163085938",
+  "yandex_url": "https://yandex.com/maps/?text=English Of London&ll=29.235092163085938%2C40.883663177490234&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c0835dcc-b7e0-4862-bfa9-f3500b136714",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "English Time Pendik",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Namık Kemal Cd. No:39, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 511 11 14",
+  "web": "https://www.englishtimependik.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.877525329589844,
+  "lng": 29.235410690307617,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.877525329589844,29.235410690307617",
+  "yandex_url": "https://yandex.com/maps/?text=English Time Pendik&ll=29.235410690307617%2C40.877525329589844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d65e9da8-b59f-4e98-b109-f2ad2b580191",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erbaş",
@@ -1173,7 +1840,7 @@
   "overture_id": "1891aaa3-3b52-4a75-b974-0c2b8bab8ce0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erdil Surucu Kursu",
@@ -1202,7 +1869,7 @@
   "overture_id": "9e3a9ac5-03a9-419e-a381-882c6b565f4a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erel Dil Kursu",
@@ -1231,7 +1898,7 @@
   "overture_id": "d645ecc7-7f6d-4172-a138-9510004510df",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erhan Kırca Dance Academy",
@@ -1260,7 +1927,36 @@
   "overture_id": "5a94db1f-a885-4632-8a3e-84fe64da5112",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Eryetişir Reis Denizcilik ve Deniz Bilimcisi Eğitim Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Namık Kemal Cd. Çarşı Camii Karşısı No:25/2, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 99 50",
+  "web": "http://www.gemiadamikursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.877960205078125,
+  "lng": 29.235227584838867,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.877960205078125,29.235227584838867",
+  "yandex_url": "https://yandex.com/maps/?text=Eryetişir Reis Denizcilik ve Deniz Bilimcisi Eğitim Kursu&ll=29.235227584838867%2C40.877960205078125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5532a2ab-79ff-4d68-881a-a8e30a095e0d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Estem Sürücü Kursu Gebze",
@@ -1289,7 +1985,7 @@
   "overture_id": "b03566d3-e376-4ddc-b78b-609c4fb58ebe",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Evora Sanat ve Spor Kulübü Derneği",
@@ -1321,6 +2017,64 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Evora Sanat ve Spor Kulübü Derneği",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "sanat",
+  "hizmet_ipuclari": [
+   "art_school"
+  ],
+  "adres": "Aydıntepe Mah. Beydağı Cad. Evora İstanbul C Parsel, Avlu 1., Tuzla",
+  "il": null,
+  "ilce": "Tuzla",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.instagram.com/evorasanatsporkulubu/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.858097076416016,
+  "lng": 29.299123764038086,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.858097076416016,29.299123764038086",
+  "yandex_url": "https://yandex.com/maps/?text=Evora Sanat ve Spor Kulübü Derneği&ll=29.299123764038086%2C40.858097076416016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "34816e75-747a-436a-932b-b7d62ea69d93",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "GMZ Gelisim",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "İstasyon Cd. No:1, Tuzla",
+  "il": null,
+  "ilce": "Tuzla",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.815948486328125,
+  "lng": 29.303335189819336,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.815948486328125,29.303335189819336",
+  "yandex_url": "https://yandex.com/maps/?text=GMZ Gelisim&ll=29.303335189819336%2C40.815948486328125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "326040c9-8a05-4014-9f42-042d9d594237",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Gebze American Culture Foreign Language Course",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -1347,7 +2101,7 @@
   "overture_id": "3539df8d-4c0b-4b38-8ffd-dd01edd91524",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gebze Batı Kültür Yabancı Dil ve Kariyer Kurumları",
@@ -1376,7 +2130,7 @@
   "overture_id": "4715c203-94dc-4c61-8e45-c6aa654ecebb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gebze Direksiyon Dersi",
@@ -1405,7 +2159,36 @@
   "overture_id": "2c6f8319-7cf6-4112-a442-214fb63ebfe7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Gebze Doğan Psikoteknik ve Değerlendirme Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "1231. Sk. No:11 Kat:2 Daire:7, Gebze",
+  "il": null,
+  "ilce": "Gebze",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.80113220214844,
+  "lng": 29.4355411529541,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.80113220214844,29.4355411529541",
+  "yandex_url": "https://yandex.com/maps/?text=Gebze Doğan Psikoteknik ve Değerlendirme Merkezi&ll=29.4355411529541%2C40.80113220214844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6b734abb-f6cd-4094-b6bd-9c7bcfd0ff44",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gebze Ekol Sürücü Kursu",
@@ -1434,7 +2217,7 @@
   "overture_id": "edf7c3b4-9026-4611-a3a3-1f5e254aba32",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gebze Toefl Kursu",
@@ -1463,7 +2246,7 @@
   "overture_id": "1d84e22e-b1d4-4fde-9607-0052c2ac315d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gelbize Sürücü Kursu",
@@ -1492,7 +2275,7 @@
   "overture_id": "2d21e201-7b6f-4108-9810-6d9236531f17",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gemlik  SRC",
@@ -1582,6 +2365,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Genç Akademik Gelişim Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Akşemseddin Cd No:1, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 378 95 18",
+  "web": "http://www.gencakademik.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.90578079223633,
+  "lng": 29.283241271972656,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.90578079223633,29.283241271972656",
+  "yandex_url": "https://yandex.com/maps/?text=Genç Akademik Gelişim Sürücü Kursu&ll=29.283241271972656%2C40.90578079223633&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e62ece27-e5bf-4e28-9e6b-a24b88759463",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Gerçek Test Sürücü Kursu",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -1608,7 +2420,7 @@
   "overture_id": "76893eb8-e2d3-47f1-a13f-b63f44c6d0ca",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Girbay Surucu Kursu Milli - Beylikbagi",
@@ -1637,7 +2449,7 @@
   "overture_id": "561e779a-2e87-4aa6-abc8-0062246227af",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Guarte Akademi",
@@ -1666,7 +2478,7 @@
   "overture_id": "6f099e18-788e-457f-914a-2bfe90c0eee8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gulay Surucu Kursu",
@@ -1695,7 +2507,7 @@
   "overture_id": "e1450602-6148-4173-bec5-c9862e2a638f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "GÖKÇE SÜRÜCÜ Kursu",
@@ -1724,7 +2536,7 @@
   "overture_id": "b7384cfd-cd73-48ac-a54f-5062010e6711",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Has Orhangazi Surucu Kursu",
@@ -1753,7 +2565,36 @@
   "overture_id": "a279a1ff-56a3-458a-ae6f-1f60dd2bc8c8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Has Orhangazi Surucu Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Yağhane Sokak 16, Orhangazi",
+  "il": null,
+  "ilce": "Orhangazi",
+  "mahalle": null,
+  "telefon": "(0224) 573 36 34",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.491634368896484,
+  "lng": 29.309144973754883,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.491634368896484,29.309144973754883",
+  "yandex_url": "https://yandex.com/maps/?text=Has Orhangazi Surucu Kursu&ll=29.309144973754883%2C40.491634368896484&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ba7809be-24a9-4e0e-b776-85af0a4a3c83",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Heart of English Gebze",
@@ -1782,7 +2623,7 @@
   "overture_id": "563d12a5-bcda-45a1-965c-6a8de7660dae",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hisar Driver's Course",
@@ -1811,7 +2652,7 @@
   "overture_id": "d9255011-ae6d-4265-8352-5595a2e72c5e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hoş Sada Korosu",
@@ -1868,6 +2709,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Intercity Akademi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "İstanbul Park F1 Pisti, Göçbeyli Bulvarı, Tuzla",
+  "il": null,
+  "ilce": "Tuzla",
+  "mahalle": null,
+  "telefon": "(0216) 645 73 21",
+  "web": "http://intercityakademi.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.95254898071289,
+  "lng": 29.40353775024414,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.95254898071289,29.40353775024414",
+  "yandex_url": "https://yandex.com/maps/?text=Intercity Akademi&ll=29.40353775024414%2C40.95254898071289&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "df51c993-3888-45f8-8ac3-835789ecd36d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Just Ingilizce Language Schools Pendik",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Ortanca Cd. No:58, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 511 10 09",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87818908691406,
+  "lng": 29.234718322753906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87818908691406,29.234718322753906",
+  "yandex_url": "https://yandex.com/maps/?text=Just Ingilizce Language Schools Pendik&ll=29.234718322753906%2C40.87818908691406&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3cde3054-f755-4b54-adf9-0a7fb4a837cd",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Kadıköy British Point",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -1894,7 +2793,7 @@
   "overture_id": "f13cfba8-db19-4c0c-a12d-0430afd95ed5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karamürsel Eğitim Merkezi TSK Yabancı Diller Bölüm Bşk.lığı",
@@ -2031,7 +2930,36 @@
   "overture_id": "2a0a4273-0e30-4bdb-acbc-80f5384fb712",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Kavram Özel Öğretim Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Süreyyapaşa Cd 2 A, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 52 54",
+  "web": "http://www.kavramkurs.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.88277053833008,
+  "lng": 29.234155654907227,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.88277053833008,29.234155654907227",
+  "yandex_url": "https://yandex.com/maps/?text=Kavram Özel Öğretim Kursu&ll=29.234155654907227%2C40.88277053833008&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "aad92647-e769-4bfb-b7dd-69f766d533da",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kaçkar Sürücü Kursu",
@@ -2060,7 +2988,7 @@
   "overture_id": "9157aa29-c5ec-4fb8-91ea-114ed229be78",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kaçkar Sürücü Kursu",
@@ -2089,7 +3017,7 @@
   "overture_id": "32a71115-5a48-43ae-8bcd-7a7c55e62a5b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Keman Kursu",
@@ -2119,6 +3047,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Keman Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "sanat",
+  "hizmet_ipuclari": [
+   "art_school"
+  ],
+  "adres": "Rumeli Cd. Matbaacı Osmanbey Sok. Bekiroğlu İş Merkezi, Şişli",
+  "il": null,
+  "ilce": "Şişli",
+  "mahalle": null,
+  "telefon": "(0212) 219 46 77",
+  "web": "http://www.semihaberksoyoperavakfi.org/egitim_keman_muzik_egitimi_dersi_kursu.php",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.877567291259766,
+  "lng": 29.228729248046875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.877567291259766,29.228729248046875",
+  "yandex_url": "https://yandex.com/maps/?text=Keman Kursu&ll=29.228729248046875%2C40.877567291259766&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "570be878-01d1-439f-a48a-3f96c1843713",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Keyfi Piyano Müzik Okulu",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -2145,7 +3102,7 @@
   "overture_id": "27e7f70b-f571-4a54-8d07-331cfdd631ae",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Koban Müzik",
@@ -2174,7 +3131,7 @@
   "overture_id": "6318d9c1-6b92-4787-a508-f26aeab4c71c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Komek Eğitim Merkezi",
@@ -2184,11 +3141,11 @@
   "hizmet_ipuclari": [
    "language_school"
   ],
-  "adres": "Darıca, Darıca",
+  "adres": "Recep Yazıcıoğlu Cd. NO:15 KAT:2, Darıca",
   "il": null,
   "ilce": "Darıca",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0262) 654 27 16",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -2203,7 +3160,123 @@
   "overture_id": "0b6f2ee3-df5a-4d21-ab54-003e1f06fce5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Kurtkoy Kilavuz Surucu Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Ankara Cd. No:428 Kat:3 D:36, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.kilavuzsurucukursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.914737701416016,
+  "lng": 29.302200317382812,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.914737701416016,29.302200317382812",
+  "yandex_url": "https://yandex.com/maps/?text=Kurtkoy Kilavuz Surucu Kursu&ll=29.302200317382812%2C40.914737701416016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "36ec277a-2bd5-4c66-9844-225a87c2781e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Kurtköy Güneş Müzik Sanat Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Osmanlı Bulvarı 15, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.gunesmuziksanat.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.92999267578125,
+  "lng": 29.305923461914062,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.92999267578125,29.305923461914062",
+  "yandex_url": "https://yandex.com/maps/?text=Kurtköy Güneş Müzik Sanat Merkezi&ll=29.305923461914062%2C40.92999267578125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "481844e5-a157-4320-9070-fe1f56d8b435",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Köşk Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Yeni Bağdat Caddesi 308, Gebze",
+  "il": null,
+  "ilce": "Gebze",
+  "mahalle": null,
+  "telefon": "(0262) 643 96 16",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.79536056518555,
+  "lng": 29.421424865722656,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.79536056518555,29.421424865722656",
+  "yandex_url": "https://yandex.com/maps/?text=Köşk Sürücü Kursu&ll=29.421424865722656%2C40.79536056518555&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f6e9e683-faec-4d74-8aa7-a013719d9f66",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Köşk Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Yeni Bağdat Caddesi 308, Gebze",
+  "il": null,
+  "ilce": "Gebze",
+  "mahalle": null,
+  "telefon": "(0262) 643 96 16",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.80959701538086,
+  "lng": 29.388919830322266,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.80959701538086,29.388919830322266",
+  "yandex_url": "https://yandex.com/maps/?text=Köşk Sürücü Kursu&ll=29.388919830322266%2C40.80959701538086&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0aa60b48-2234-4934-9a23-fc2fc96df0ae",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lale Sürücü Kursları",
@@ -2231,6 +3304,122 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Level Akademi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Ankara Cd. No:305, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0850) 888 83 25",
+  "web": "http://www.lvlacademy.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.91257095336914,
+  "lng": 29.298131942749023,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.91257095336914,29.298131942749023",
+  "yandex_url": "https://yandex.com/maps/?text=Level Akademi&ll=29.298131942749023%2C40.91257095336914&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c7364969-e8d1-47d8-bd66-d1885a7301fd",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Lingo Guide Dil Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Yeni Mahalle, Ilgaz Sk. No:2 D:1-2, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 511 22 88",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.881649017333984,
+  "lng": 29.231000900268555,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.881649017333984,29.231000900268555",
+  "yandex_url": "https://yandex.com/maps/?text=Lingo Guide Dil Kursu&ll=29.231000900268555%2C40.881649017333984&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "23ed7cfb-74ca-4837-9d9c-1a08dd850b9b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Mady Dans Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Harmandere Mah., Reyhan Cad. No:46/28, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0850) 550 32 67",
+  "web": "http://madydans.com",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.93568420410156,
+  "lng": 29.319156646728516,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.93568420410156,29.319156646728516",
+  "yandex_url": "https://yandex.com/maps/?text=Mady Dans Kursu&ll=29.319156646728516%2C40.93568420410156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "930fbb2f-c7ad-4c87-bc47-d96e6ffef930",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Mady Dans Kursu Kurtköy / Pendik",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Harmandere, Cumhuriyet Blv. Dumankaya Cadde Sitesi No:12/3 C Blok İç Kapı No: 14, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0850) 550 32 67",
+  "web": "http://madydans.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.930641174316406,
+  "lng": 29.305274963378906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.930641174316406,29.305274963378906",
+  "yandex_url": "https://yandex.com/maps/?text=Mady Dans Kursu Kurtköy / Pendik&ll=29.305274963378906%2C40.930641174316406&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "20151e3e-b720-4c46-abff-c83500fb3346",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mady Dans Kursu Tuzla",
@@ -2264,7 +3453,7 @@
   "overture_id": "c4419fe7-8629-4c9a-a043-254df794f16e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://madydans.com/frontend/images/logo-black.png"
  },
  {
@@ -2293,7 +3482,38 @@
   "fsq_id": "50300953e4b06ef10e281ee5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "f21011a9-b7cb-473f-9804-e76eaa31e3b4",
+  "alt": "muzik"
+ },
+ {
+  "ad": "Melinanç Sanat Atölyesi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "sanat",
+  "hizmet_ipuclari": [
+   "art_school"
+  ],
+  "adres": "Gelibolu Sokak 7A, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.915672302246094,
+  "lng": 29.29564094543457,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.915672302246094,29.29564094543457",
+  "yandex_url": "https://yandex.com/maps/?text=Melinanç Sanat Atölyesi&ll=29.29564094543457%2C40.915672302246094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b82bbaac-d243-4cfd-a402-4c528b1535cc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Miami Class",
@@ -2323,6 +3543,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Motokurye Psikoteknik Belgesi, Kurye Psikoteknik Raporu Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Tazegül Sok. No : 4, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://psikoteknikmerkezi.org/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87696075439453,
+  "lng": 29.26160430908203,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87696075439453,29.26160430908203",
+  "yandex_url": "https://yandex.com/maps/?text=Motokurye Psikoteknik Belgesi, Kurye Psikoteknik Raporu Merkezi&ll=29.26160430908203%2C40.87696075439453&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b07c9af0-ad5c-42f2-a62d-7f22d89223a0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Murat Denizhan Motorsklet Egitim Merkezi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Göçbeyli Bulvarı 1, Tuzla",
+  "il": null,
+  "ilce": "Tuzla",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.950279235839844,
+  "lng": 29.408023834228516,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.950279235839844,29.408023834228516",
+  "yandex_url": "https://yandex.com/maps/?text=Murat Denizhan Motorsklet Egitim Merkezi&ll=29.408023834228516%2C40.950279235839844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3cc2ca6b-b221-46e7-ba9c-6341c44e1dae",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Muzik Kabugu Sanat Egitimi Merkezi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -2349,7 +3627,7 @@
   "overture_id": "eb747823-fae6-44ee-897f-51a92f154a0e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Muzik Keyfi",
@@ -2405,7 +3683,7 @@
   "overture_id": "9e78b974-4679-4b23-85f9-25fedd8f75d2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "My Music Meral Tan",
@@ -2463,7 +3741,7 @@
   "overture_id": "f373bfac-e1ec-4817-85b0-cec3e47312ea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Orhangazi Kapalı Yüzme Havuzu",
@@ -2519,7 +3797,36 @@
   "overture_id": "62943e69-10fc-43b2-92b2-e5ba2c9df4c7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Ova Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "İstiklal Cd. No:11/B, Dilovası",
+  "il": null,
+  "ilce": "Dilovası",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.78608322143555,
+  "lng": 29.54052734375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.78608322143555,29.54052734375",
+  "yandex_url": "https://yandex.com/maps/?text=Ova Sürücü Kursu&ll=29.54052734375%2C40.78608322143555&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c0cff756-fcfa-48dc-bda7-facfab33dfb2",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozdamla Surucu Kursu Kaynarca Subesi",
@@ -2548,7 +3855,7 @@
   "overture_id": "9128bc0b-c68e-48e7-ae46-57691a42f5d1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel Coskunlar Surucu Kursu",
@@ -2577,7 +3884,7 @@
   "overture_id": "0e397a0c-4479-4912-9688-d7b50d4ab1e9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel Goral Motorlu Tasitlar Surucu Kursu",
@@ -2606,7 +3913,65 @@
   "overture_id": "65f51103-c0af-48ea-bab6-67fe5c8763b6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Ozel Oz Kartal Surucu Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Ankara Cd. İbrahim Ağa İş Hanı No:414, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.ozkartal.com.tr/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.91419219970703,
+  "lng": 29.300413131713867,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.91419219970703,29.300413131713867",
+  "yandex_url": "https://yandex.com/maps/?text=Ozel Oz Kartal Surucu Kursu&ll=29.300413131713867%2C40.91419219970703&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "64d9f331-f671-4d51-b45f-156504fd1cde",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Ozel Yeni Fen Surucu Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Ihlamur Sk. No:31 Kat 4, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 390 69 97",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.879547119140625,
+  "lng": 29.233638763427734,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.879547119140625,29.233638763427734",
+  "yandex_url": "https://yandex.com/maps/?text=Ozel Yeni Fen Surucu Kursu&ll=29.233638763427734%2C40.879547119140625&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "af5f8767-5f8f-4406-a14a-0048f13c749e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozgunes Surucu Kursu",
@@ -2635,7 +4000,7 @@
   "overture_id": "a87e8273-95e7-4fb8-9152-68208ad599e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Papyon Dans - Gebze",
@@ -2664,7 +4029,65 @@
   "overture_id": "025dd1c3-8fa4-483d-97ec-d053fe8a85fe",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Papyon Dans Akademi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "1113. Sokak 20, Gebze",
+  "il": null,
+  "ilce": "Gebze",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.798439025878906,
+  "lng": 29.4398193359375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.798439025878906,29.4398193359375",
+  "yandex_url": "https://yandex.com/maps/?text=Papyon Dans Akademi&ll=29.4398193359375%2C40.798439025878906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c5619ebc-9658-4c05-bb9d-65fecb2c78e5",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pefhem",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Yunus Emre Kültür ve Sanat Merkezi, Tevfik Fikret Sokak 2, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87971496582031,
+  "lng": 29.221891403198242,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87971496582031,29.221891403198242",
+  "yandex_url": "https://yandex.com/maps/?text=Pefhem&ll=29.221891403198242%2C40.87971496582031&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d51489ad-7517-4528-899a-29ae7a97d98c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pendik Direksiyon Geliştirme Sürücü Kursu",
@@ -2693,7 +4116,65 @@
   "overture_id": "585d7df8-3bdd-4c4d-8c2f-6394cf813f65",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pendik Direksiyon Sınav Alanı",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Yahya Kemal Beyatlı Cd. No:16, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.92427444458008,
+  "lng": 29.284252166748047,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.92427444458008,29.284252166748047",
+  "yandex_url": "https://yandex.com/maps/?text=Pendik Direksiyon Sınav Alanı&ll=29.284252166748047%2C40.92427444458008&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "683b32cd-cef1-4820-9fa6-53a2981f0e04",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pendik English Pro Language School",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Lokman Hekim Caddesi 35, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.876800537109375,
+  "lng": 29.236581802368164,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.876800537109375,29.236581802368164",
+  "yandex_url": "https://yandex.com/maps/?text=Pendik English Pro Language School&ll=29.236581802368164%2C40.876800537109375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3078dc1f-5625-48ed-be70-eb8bc6dbfe45",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pendik Englishpark Dil Okulları",
@@ -2722,7 +4203,7 @@
   "overture_id": "b4bf782c-2929-4f59-93fc-4f48e110910c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pendik Formül A Sürücü Kursu",
@@ -2751,7 +4232,152 @@
   "overture_id": "444f5283-fb0b-41d3-a7ce-18e6b41b97c6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pendik Merkez Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Hat Boyu Caddesi 44, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 390 03 90",
+  "web": "http://www.pendikmerkezsurucukursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87970733642578,
+  "lng": 29.231346130371094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87970733642578,29.231346130371094",
+  "yandex_url": "https://yandex.com/maps/?text=Pendik Merkez Sürücü Kursu&ll=29.231346130371094%2C40.87970733642578&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5d07c7fd-b245-4fa1-ba0e-576faf670284",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pendik Müzik Akademisi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Karanfil Sokak 39, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.akademipendik.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.877052307128906,
+  "lng": 29.232646942138672,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.877052307128906,29.232646942138672",
+  "yandex_url": "https://yandex.com/maps/?text=Pendik Müzik Akademisi&ll=29.232646942138672%2C40.877052307128906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0102fd8a-82dd-4d7c-bedb-d6981acbfe8c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pendik Müzik Eğitimi Derneği",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Hatboyu Cd. 34/2, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87962341308594,
+  "lng": 29.229637145996094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87962341308594,29.229637145996094",
+  "yandex_url": "https://yandex.com/maps/?text=Pendik Müzik Eğitimi Derneği&ll=29.229637145996094%2C40.87962341308594&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9a22faed-e540-4d3e-9ad4-52cf488f641a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pendik Uzmanlar Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Hatboyu Cd. No:32 K:1, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.uzmanlarsurucukursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.879638671875,
+  "lng": 29.229347229003906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.879638671875,29.229347229003906",
+  "yandex_url": "https://yandex.com/maps/?text=Pendik Uzmanlar Sürücü Kursu&ll=29.229347229003906%2C40.879638671875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5b78048a-3c29-413b-95f3-8d2e359e8138",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pendil English Time",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Ortanca Caddesi 58, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.justenglish.com.tr",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87812042236328,
+  "lng": 29.23482322692871,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87812042236328,29.23482322692871",
+  "yandex_url": "https://yandex.com/maps/?text=Pendil English Time&ll=29.23482322692871%2C40.87812042236328&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7d75e82a-5218-4105-aa0f-644857bd308a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pera Dans ve Sanat Merkezi",
@@ -2765,7 +4391,7 @@
   "ilce": "Yalova Merkez",
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "http://www.yalovadans.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -2778,7 +4404,9 @@
   "fsq_id": "620feec3bb8e8f188298467c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "681561bf-a8a1-4256-a874-6282cfe9cd41",
+  "alt": "dans"
  },
  {
   "ad": "Poyraz Records / Stüdyo & Kayıt",
@@ -2807,7 +4435,36 @@
   "overture_id": "d9e91a22-bb6f-4e08-8604-8973a6b26cf1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Pusula Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Batı Mah.Erol Kaya Cad, Özdil Apt No:60/A, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 483 55 51",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87572479248047,
+  "lng": 29.229631423950195,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87572479248047,29.229631423950195",
+  "yandex_url": "https://yandex.com/maps/?text=Pusula Sürücü Kursu&ll=29.229631423950195%2C40.87572479248047&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "47a02fc6-57be-43cf-a6a7-4d85f1761593",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "SAĞOL DAVUL STÜDYOSU",
@@ -2837,6 +4494,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "SEVİNÇ SÜRÜCÜ KURSU Direksiyon Eğitim Alanı",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Eşref Bitlis Blv. No:2, Sultanbeyli",
+  "il": null,
+  "ilce": "Sultanbeyli",
+  "mahalle": null,
+  "telefon": "(0216) 419 45 45",
+  "web": "https://www.sevincsurucukursu.com/sinavlar/direksiyonsinavi",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.9354362487793,
+  "lng": 29.282958984375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.9354362487793,29.282958984375",
+  "yandex_url": "https://yandex.com/maps/?text=SEVİNÇ SÜRÜCÜ KURSU Direksiyon Eğitim Alanı&ll=29.282958984375%2C40.9354362487793&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "88446bfa-bc22-47d1-b16d-c7116fec2516",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Serenat Sanat Merkezi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -2863,7 +4549,7 @@
   "overture_id": "c2aaac8a-2fd5-4304-b16c-c91e9030491b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Splash Davul Atölyesi",
@@ -2892,7 +4578,7 @@
   "overture_id": "15ae2e6e-5c16-465d-965d-f130e8bf8a83",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Spor salonu",
@@ -2922,6 +4608,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Sur-Em Surucu Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Hatboyu Cd. No:30, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 375 04 46",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87955093383789,
+  "lng": 29.229175567626953,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87955093383789,29.229175567626953",
+  "yandex_url": "https://yandex.com/maps/?text=Sur-Em Surucu Kursu&ll=29.229175567626953%2C40.87955093383789&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "bebab5b5-d543-4332-a052-a4f7e21e2248",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Süper Onur Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "20 A/1, Aydınlı Yolu Cd No: 20/A, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.yenifensurucukursu.com.tr/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.88199996948242,
+  "lng": 29.236724853515625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.88199996948242,29.236724853515625",
+  "yandex_url": "https://yandex.com/maps/?text=Süper Onur Sürücü Kursu&ll=29.236724853515625%2C40.88199996948242&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6fb7f9ae-c70c-4416-afae-0c3a47344238",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "T.C. MEB Özel Gebze Sanat Akademisi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -2948,7 +4692,7 @@
   "overture_id": "19fbf78c-64f8-4c7b-be84-b5865bae6170",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "T.C. MEB Özel Martı Sanat Akademi Kursu",
@@ -2977,7 +4721,7 @@
   "overture_id": "498a49e2-ae32-4bb9-86a9-0333b6a3fc42",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "T.C. MEB Özel Mutlukent Sanat Akademisi",
@@ -3006,7 +4750,7 @@
   "overture_id": "0c1352f5-6347-4741-81a8-16771462ef55",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "TC MEB Ozel Genc Zirve Surucu Kurslari",
@@ -3035,7 +4779,7 @@
   "overture_id": "ab0c3451-dd7a-43a5-9010-923e3d0739c8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "TUFEM DANS Genclik ve Spor Kulubu",
@@ -3064,7 +4808,94 @@
   "overture_id": "6598dab5-bba6-427a-91a0-370f0fc9dbce",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Tercih Eğitim Özel Öğretim Kurslari",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Ihlamur Sk. No:28, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.879241943359375,
+  "lng": 29.233095169067383,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.879241943359375,29.233095169067383",
+  "yandex_url": "https://yandex.com/maps/?text=Tercih Eğitim Özel Öğretim Kurslari&ll=29.233095169067383%2C40.879241943359375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3364ef2d-fdbb-4cb7-b869-f0b92c451949",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Time Dil Akademi",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Bahçelievler mahallesi Aydınlıyolu caddesi, Fulya Sk. No:1 kat:2, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.881439208984375,
+  "lng": 29.23914337158203,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.881439208984375,29.23914337158203",
+  "yandex_url": "https://yandex.com/maps/?text=Time Dil Akademi&ll=29.23914337158203%2C40.881439208984375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9c0afcee-a01b-45ed-af49-1e3bad77ac0b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Time Dil Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Bahçelievler mahallesi Aydınlıyolu caddesi, Fulya Sk. No:1 kat:2, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 91 54",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.881439208984375,
+  "lng": 29.23906135559082,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.881439208984375,29.23906135559082",
+  "yandex_url": "https://yandex.com/maps/?text=Time Dil Kursu&ll=29.23906135559082%2C40.881439208984375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b5f28ff6-d8c5-4352-a682-30d895d0b333",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tiyatro Roza",
@@ -3093,7 +4924,7 @@
   "overture_id": "a2763362-599a-48c8-b25d-199031cd90d6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "To Dance Stüdyo",
@@ -3122,7 +4953,7 @@
   "overture_id": "1d6b93f0-cb62-4516-a049-507f723c9f4c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Toktaş Merkez Sürücü Kursu",
@@ -3151,7 +4982,7 @@
   "overture_id": "7442e3d9-7a15-4dc7-bccc-c571f84a2a68",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Toktaş Sürücü Kursu",
@@ -3180,7 +5011,36 @@
   "overture_id": "bc8a6689-407d-4c54-a125-92231300e97d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Trafik Akademi Sürücü Kursu Malzemeleri",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "101B, Süreyyapaşa Cd, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 473 55 55",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.8860969543457,
+  "lng": 29.219898223876953,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.8860969543457,29.219898223876953",
+  "yandex_url": "https://yandex.com/maps/?text=Trafik Akademi Sürücü Kursu Malzemeleri&ll=29.219898223876953%2C40.8860969543457&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "34855ad8-7849-4518-8168-1b26d3d9501c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tubanin Harikalar Diyarı",
@@ -3209,7 +5069,7 @@
   "overture_id": "e6043ca4-009b-415e-83d5-a1f698dca8cd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tufag",
@@ -3266,7 +5126,7 @@
   "overture_id": "b9868381-c699-4dec-9e51-050a8a39d124",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tuzla Genç Zirve Sürücü Kursu",
@@ -3295,7 +5155,7 @@
   "overture_id": "8fdbbed9-bec0-483e-89c7-8da1d2a49623",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tuzla Yayla Toktaş Sürücü Kursu",
@@ -3324,7 +5184,7 @@
   "overture_id": "d6fd8bf6-4366-4c20-b670-d94852e5def8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tuzla Şifa Sürücü Kursu",
@@ -3353,7 +5213,36 @@
   "overture_id": "636212ac-e599-48ed-8b2d-bf6b8f73eecb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Tuzlader",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Sümer Sk. 2, Tuzla",
+  "il": null,
+  "ilce": "Tuzla",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.81802749633789,
+  "lng": 29.3021297454834,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.81802749633789,29.3021297454834",
+  "yandex_url": "https://yandex.com/maps/?text=Tuzlader&ll=29.3021297454834%2C40.81802749633789&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "cf93baa7-041d-401e-b330-ec23d0f4f11b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "UK English Dil Kursu",
@@ -3383,6 +5272,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Vis Services - Viss Yurtdışı Eğitim Danışmanlık",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Yeşilbağlar Mah. Selvili Sk. Helis Beyaz Ofis A Blok No:2/1 Kapı No: 31, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 389 89 44",
+  "web": "http://www.viss.com.tr/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.89394760131836,
+  "lng": 29.227611541748047,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.89394760131836,29.227611541748047",
+  "yandex_url": "https://yandex.com/maps/?text=Vis Services - Viss Yurtdışı Eğitim Danışmanlık&ll=29.227611541748047%2C40.89394760131836&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0934e9c6-b328-40bb-a270-57c9e396185d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "YALOVA GELİŞİM TİYATROSU ve SANAT EVİ",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -3409,7 +5327,7 @@
   "overture_id": "e0672252-4e3e-4dd5-9f2a-69739f44c7bc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yalova Akın Dil Egitim",
@@ -3438,7 +5356,7 @@
   "overture_id": "70894c58-9b2b-45e4-8c1b-0340be0e5cc0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yalova Amerikan Kültür",
@@ -3494,7 +5412,7 @@
   "overture_id": "6d0d6ad2-410c-4373-825f-def323e70a2f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yalova Dans Kursu",
@@ -3605,7 +5523,7 @@
   "overture_id": "50c2e6d0-716e-40c7-8571-1372ebfa9cc0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yalova Sürücü Kursu",
@@ -3632,7 +5550,7 @@
   "fsq_id": "5ce34faaf0b490002cb72a25",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "204ea085-6a6f-45ad-9b48-a8c5a9742563",
   "alt": "surucu-kursu"
  },
@@ -3663,7 +5581,7 @@
   "overture_id": "e10ee9a0-343c-48c4-87d0-1db334070502",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yalova Özel Ders İstasyonu",
@@ -3692,7 +5610,7 @@
   "overture_id": "4a7d7d00-e9b5-4106-859b-d22ccfa501e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yalova İngilizce Kültür Dil Kursu",
@@ -3721,7 +5639,7 @@
   "overture_id": "786b21f9-de76-4a49-8078-4b9c9b3be9e2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Ara Surucu Kursu",
@@ -3750,7 +5668,7 @@
   "overture_id": "bc33cfb3-d7cb-465b-abb9-d122e67367fe",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Yigit Surucu Kursu",
@@ -3779,7 +5697,7 @@
   "overture_id": "2d6ab7f0-ee5c-4b36-ba6e-f63d5a9eb718",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yeni Öz Gür Sürücü Kursu",
@@ -3808,7 +5726,7 @@
   "overture_id": "acff6f72-8447-4821-a759-5ba6b46bb6d0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yönder Kurs Mutlukent",
@@ -3837,7 +5755,7 @@
   "overture_id": "4eec2160-abc8-453b-9168-97e864476363",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yürüyen Köşk Dans Ve Müzik Okulu",
@@ -3866,7 +5784,7 @@
   "overture_id": "95838154-f7e7-42f8-b7f8-d0abe4d149a5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yürüyen Köşk Kültür Sanat Akademisi",
@@ -3946,10 +5864,39 @@
   "yandex_url": "https://yandex.com/maps/?text=Yıldızlar Sürücü Kursu&ll=29.43951988220215%2C40.8080940246582&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "8aedf472-3808-4c6b-9791-0b59301cf0b4",
+  "overture_id": "01dcd233-050e-422d-be02-93f2aff081b9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Zirve Surucu Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "23 Nisan Cd. No:28, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 491 08 88",
+  "web": "http://www.pendikehliyet.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87696838378906,
+  "lng": 29.23373794555664,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87696838378906,29.23373794555664",
+  "yandex_url": "https://yandex.com/maps/?text=Zirve Surucu Kursu&ll=29.23373794555664%2C40.87696838378906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "dffa8d6a-7c11-4cc6-8204-9541c9502836",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "americanlıf Gebze",
@@ -3983,7 +5930,7 @@
   "overture_id": "c6bddcbb-b353-443b-871a-8ade8b10a605",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
@@ -4121,7 +6068,36 @@
   "overture_id": "f45b3bfc-182f-4039-bdb5-1858c0dc9396",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Çizgi Eğitim Kurumları",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Orhan Bey Cd. 97A, Orhangazi",
+  "il": null,
+  "ilce": "Orhangazi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.49522018432617,
+  "lng": 29.30923080444336,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.49522018432617,29.30923080444336",
+  "yandex_url": "https://yandex.com/maps/?text=Çizgi Eğitim Kurumları&ll=29.30923080444336%2C40.49522018432617&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7efef9fe-915c-4e38-ae65-080f180b34c0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çınar Sürücü Kursları",
@@ -4178,6 +6154,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Çınar Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "23 Nisan Caddesi 12, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.8764762878418,
+  "lng": 29.23267936706543,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.8764762878418,29.23267936706543",
+  "yandex_url": "https://yandex.com/maps/?text=Çınar Sürücü Kursu&ll=29.23267936706543%2C40.8764762878418&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "88fd27aa-c283-43c0-81c2-98501736144f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "ÖZel Yildiz Orhangazİ M.T.S.K.",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -4204,7 +6209,7 @@
   "overture_id": "26e7f035-61e6-4fd6-9dc5-200d11de57a2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Öz Efe Sürücü Kursu",
@@ -4233,7 +6238,7 @@
   "overture_id": "0e06e4a0-d1c0-4de9-b3b0-4deb814a199c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Ahmet Gültekin Sanat Kursu",
@@ -4263,6 +6268,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "Özel Beş Yıldız Src Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Safa Cd. No:25-1, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 378 34 34",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.91195297241211,
+  "lng": 29.28238868713379,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.91195297241211,29.28238868713379",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Beş Yıldız Src Kursu&ll=29.28238868713379%2C40.91195297241211&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6d9b9bc8-0d89-46e9-baba-5e02702924ff",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Köşk Sürücü Kursu (Gebze)",
@@ -4349,7 +6383,7 @@
   "overture_id": "c962f88d-d365-4dbd-bf50-3c69af9a18cd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Yalova Çınar Sürücü Kursu",
@@ -4378,7 +6412,7 @@
   "overture_id": "8491a344-3355-4413-bfff-61acb77d5ed1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Yıldız Dağ Sürücü Kursu Gemlik",
@@ -4436,7 +6470,7 @@
   "overture_id": "5f605be2-698c-4502-b90f-acf42a22170d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Şahin Sürücü Kursu",
@@ -4492,7 +6526,7 @@
   "overture_id": "e841a8f0-263c-4879-8891-feacd01bd1d5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Üçhan Sürücü Kursu",
@@ -4519,7 +6553,7 @@
   "fsq_id": "5ff9656183f8904fe5e398b9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "83108fc9-f0e3-4e5f-8005-63cb869bb567",
   "alt": "surucu-kursu"
  },
@@ -4577,6 +6611,93 @@
   "overture_id": "2710b220-040b-4c2b-b856-10a283f930a2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Şafak Müzik",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "muzik",
+  "hizmet_ipuclari": [
+   "music_school"
+  ],
+  "adres": "Hatboyu Cd. No:30 Kat:2, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.safakmuzik.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.87948226928711,
+  "lng": 29.229124069213867,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.87948226928711,29.229124069213867",
+  "yandex_url": "https://yandex.com/maps/?text=Şafak Müzik&ll=29.229124069213867%2C40.87948226928711&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7858435d-19c6-4263-80f8-554bac39e3f7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Şampiyon Sürücü Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "surucu-kursu",
+  "hizmet_ipuclari": [
+   "driving_school"
+  ],
+  "adres": "Barbaros Hayrettinpaşa Caddesi 100, Pendik",
+  "il": null,
+  "ilce": "Pendik",
+  "mahalle": null,
+  "telefon": "(0216) 307 13 13",
+  "web": "https://www.sampiyonsurucukursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.90747833251953,
+  "lng": 29.2536563873291,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.90747833251953,29.2536563873291",
+  "yandex_url": "https://yandex.com/maps/?text=Şampiyon Sürücü Kursu&ll=29.2536563873291%2C40.90747833251953&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "64072485-4ca5-4cb0-a34b-f6063a397290",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "اكادمية ليدر في يلوا",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "Arabacılar Sokak 15",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.65651321411133,
+  "lng": 29.252294540405273,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.65651321411133,29.252294540405273",
+  "yandex_url": "https://yandex.com/maps/?text=اكادمية ليدر في يلوا&ll=29.252294540405273%2C40.65651321411133&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0e8c1921-87ee-4698-866c-d74909571fd0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  }
 ]

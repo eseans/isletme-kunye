@@ -186,7 +186,9 @@
   "fsq_id": "560cf9af498ed01e5ccd1441",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "86bdb25d-ec29-4f69-8d77-9d00b1e6b452",
+  "alt": "muayenehane"
  },
  {
   "ad": "112",
@@ -485,7 +487,7 @@
   "overture_id": "d88b4279-ed35-4f68-8a8a-1e75aa7ca232",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "6.Kat Dahiliye Servisi",
@@ -703,7 +705,7 @@
   "overture_id": "4774601a-a28e-43fc-a312-1a9ee25921ef",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Acil Köşeleri",
@@ -1028,7 +1030,7 @@
   "fsq_id": "4fcd900ae4b06137d55955d4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "47da2268-5097-4c3a-8ff7-6994676048ef",
   "alt": "muayenehane"
  },
@@ -1086,7 +1088,36 @@
   "overture_id": "a40750bf-19aa-4cc8-866f-e782940f7c8a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Alaca Devlet Hastanesi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Cengiz Topel Caddesi 124",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.54423904418945,
+  "lng": 34.94745635986328,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.54423904418945,34.94745635986328",
+  "yandex_url": "https://yandex.com/maps/?text=Alaca Devlet Hastanesi&ll=34.94745635986328%2C40.54423904418945&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6591f876-45e1-4ea6-b852-7871eed9a7b0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Alaca Devlet Hastanesi Genel Cerrahi Polikliniği",
@@ -1385,7 +1416,7 @@
   "overture_id": "b995dc4e-e806-4ed2-a841-ebd7acbbad41",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Arinna ÖZEL Güvenlik",
@@ -1414,7 +1445,7 @@
   "overture_id": "0a035922-c173-442b-b551-214d6fd3654d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ata Aile Sağlığı Merkezi",
@@ -1578,7 +1609,7 @@
   "overture_id": "c31bc6cd-5a5d-4cd8-b473-e896637296f1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aydıncık Baydiğin Asm",
@@ -1749,11 +1780,11 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d177941735"
   ],
-  "adres": null,
+  "adres": "Şenyurt 2. Sk.",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0364) 221 20 08",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -1767,7 +1798,9 @@
   "fsq_id": "4d33f2e65c2db60c0ea2cf6c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e85f22db-87ba-47b3-8a17-b717cd9a7b87",
+  "alt": "muayenehane"
  },
  {
   "ad": "Bahçelievler Sağlık Ocağı",
@@ -2232,7 +2265,7 @@
   "overture_id": "ac198a2a-0c0a-41ea-b016-1810602c8287",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Buharaevler Sağlık Ocağı",
@@ -2505,6 +2538,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Corum Hacettepe Isitme Cihazlari Satis ve Uygulama Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Cenk Apartmanı, Yeniyol mahallesi gazi caddesi cenk apartmanı29/3, Gazi Cd. 29/3",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.hacettepeisitme.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.550785064697266,
+  "lng": 34.9565315246582,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.550785064697266,34.9565315246582",
+  "yandex_url": "https://yandex.com/maps/?text=Corum Hacettepe Isitme Cihazlari Satis ve Uygulama Merkezi&ll=34.9565315246582%2C40.550785064697266&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "97679e69-17e0-445a-ad3e-2a9ec89d057a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Corum Hastanesi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -2558,7 +2620,7 @@
   "overture_id": "395f8d3a-9d41-4166-b103-162f20b3dbb9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Corum Hitit Universitesi Egitim Ve Arastirma",
@@ -2587,7 +2649,7 @@
   "overture_id": "b59434b3-4278-4a77-83e9-bb69129ba62b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Corum Ili  Kamu Hastaneleri Birligi Kurumu Genel Sekreterligi",
@@ -2617,6 +2679,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Corum Ilkduyum Isitme Cihazlari Satis ve Uygulama Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Gazi Caddesi No:17/5 Mahmut Akaydın İş Merkezi 1.Kat",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.ilkduyumisitme.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.55044937133789,
+  "lng": 34.955718994140625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.55044937133789,34.955718994140625",
+  "yandex_url": "https://yandex.com/maps/?text=Corum Ilkduyum Isitme Cihazlari Satis ve Uygulama Merkezi&ll=34.955718994140625%2C40.55044937133789&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "67a16da3-a99a-4b79-b629-eb133e047efa",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Corum Ozel Buhara Diyaliz",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -2641,7 +2732,7 @@
   "fsq_id": "5551eb58498e177c1679cc84",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ada4662a-2e57-4aac-ac6f-7916d5da6f65",
   "alt": "muayenehane"
  },
@@ -2699,7 +2790,7 @@
   "overture_id": "6668ff56-c21e-4d5e-9459-2c337f90c7fc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DYBÜ",
@@ -3186,7 +3277,7 @@
   "fsq_id": "5e272599daee0b000892ed26",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "830f2464-8961-4ab0-a407-e061167cd23d"
  },
  {
@@ -3379,7 +3470,7 @@
   "overture_id": "4d14e534-103b-4e84-a4df-9b79deb9ffc0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dodurga devler hastanesi",
@@ -3516,7 +3607,7 @@
   "overture_id": "ed4ae8a9-c54e-4f96-9f31-0d23e34bbff6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Özgür Koçkar Klinliği",
@@ -3543,7 +3634,7 @@
   "fsq_id": "5c612ef2029a5500390194d7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a9a84f02-ba69-4ae8-8eb5-66270e7066f6",
   "alt": "muayenehane"
  },
@@ -3574,7 +3665,7 @@
   "overture_id": "0948dae8-c844-4de7-8df9-9eb57856c446",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt Ekrem Altınörs",
@@ -3603,7 +3694,7 @@
   "overture_id": "0fa3dcad-d848-4af9-935b-30462e8fcd6c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DvTomo",
@@ -3875,7 +3966,36 @@
   "overture_id": "889c3849-3097-4b45-81ae-e17ee888c61e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Elit İşitme Cihazları Satış ve Uygulama Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Çamlık Cd. No:34/B",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.55476760864258,
+  "lng": 34.96998596191406,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.55476760864258,34.96998596191406",
+  "yandex_url": "https://yandex.com/maps/?text=Elit İşitme Cihazları Satış ve Uygulama Merkezi&ll=34.96998596191406%2C40.55476760864258&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b5307083-183e-4ddd-b9aa-a6c336bb555a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elit İşitme Merkezi",
@@ -4316,7 +4436,7 @@
   "overture_id": "f077ce3f-9e32-4a7e-b98a-bbaee34316f9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizik Tedavi Üniesi",
@@ -4642,7 +4762,7 @@
   "overture_id": "f528d032-5cc1-4f1b-957b-6b8faaf76ff9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Genesis Poliklinik",
@@ -5375,7 +5495,7 @@
   "overture_id": "5ffbc465-41af-4d71-9504-8840934e3502",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hasan Paşa Devlet Hastanesi Acil",
@@ -6163,7 +6283,7 @@
   "fsq_id": "56165919498e673d34becbe4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "913a70c7-839d-4808-a984-2b29650079ec",
   "alt": "muayenehane"
  },
@@ -6274,6 +6394,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Hitit İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "ANKARA CADDESİ NO:14, Alaca",
+  "il": null,
+  "ilce": "Alaca",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.16909408569336,
+  "lng": 34.84016036987305,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.16909408569336,34.84016036987305",
+  "yandex_url": "https://yandex.com/maps/?text=Hitit İşitme Cihazları&ll=34.84016036987305%2C40.16909408569336&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0bf4e391-1e37-47b0-9630-c8b19fa38380",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hititevler asm",
@@ -6679,7 +6828,7 @@
   "fsq_id": "520769f311d263e52b7a3360",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4e693428-395c-4312-a205-f16757f0a3d7",
   "alt": "muayenehane"
  },
@@ -6791,7 +6940,7 @@
   "overture_id": "e19dfdf2-6bdc-4a73-87d1-99a590cd59be",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Konaklı Sağlık Ocagı",
@@ -6846,6 +6995,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Kule İşitme Cihazları Satış ve Uygulama Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "YENİYOL MAH. HÜRRİYET MEYDANI 17/A ÇORUM/MERKEZ",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.54964828491211,
+  "lng": 34.95391082763672,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.54964828491211,34.95391082763672",
+  "yandex_url": "https://yandex.com/maps/?text=Kule İşitme Cihazları Satış ve Uygulama Merkezi&ll=34.95391082763672%2C40.54964828491211&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6fe35eb9-e0c5-4a5e-b603-3a8ab6c71acc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kunduzhan Aile Sağlığı Merkezi",
@@ -7606,7 +7784,7 @@
   "overture_id": "e6c40006-43cb-44ca-a760-012c55b5bd69",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mr Ünitesi",
@@ -7660,7 +7838,7 @@
   "fsq_id": "56165153498e3bd23b0afec4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c41837fd-cca5-4305-a034-d554595b73d5"
  },
  {
@@ -8044,7 +8222,7 @@
   "overture_id": "fd8bf43a-602b-42ea-ae84-b320366ae817",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ortaköy Devlet Hastanesi",
@@ -9453,6 +9631,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Toplum Sagligi Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Yavuz Cd., Bayat",
+  "il": null,
+  "ilce": "Bayat",
+  "mahalle": null,
+  "telefon": "(0364) 381 30 28",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.64044189453125,
+  "lng": 34.25996017456055,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.64044189453125,34.25996017456055",
+  "yandex_url": "https://yandex.com/maps/?text=Toplum Sagligi Merkezi&ll=34.25996017456055%2C40.64044189453125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f3b0ae92-c23f-4257-95d5-a625944ad99d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Tuars  Medikal San. Tic. Ltd. Sti",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -9559,7 +9766,7 @@
   "fsq_id": "51778dbbe4b0429598aa4d5a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cfa1fd24-df7f-4bfe-87fe-009d41f100f9",
   "alt": "muayenehane"
  },
@@ -11317,7 +11524,7 @@
   "fsq_id": "54bcca19498e8e0eafeb2623",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "35940627-ed27-488f-bd48-258909cd649b",
   "alt": "muayenehane"
  },
@@ -11348,7 +11555,7 @@
   "overture_id": "7f743224-e797-42fb-9990-0f1df6ba8d66",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ÇORUM Hacamat",
@@ -11377,7 +11584,7 @@
   "overture_id": "c78d14f2-ee31-4286-8fed-9259b419af1b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ÇORUM HİTİT DİYALİZ MERKEZİ",
@@ -11783,7 +11990,7 @@
   "fsq_id": "52db6eb411d220878d41be74",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a1ceba77-3bc0-4ce7-8b06-1c50a8a881cc",
   "alt": "muayenehane"
  },
@@ -11813,6 +12020,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Çorum Ses İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Camikebir Sk. No:1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0364) 213 17 51",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.55131149291992,
+  "lng": 34.95309829711914,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.55131149291992,34.95309829711914",
+  "yandex_url": "https://yandex.com/maps/?text=Çorum Ses İşitme Cihazları&ll=34.95309829711914%2C40.55131149291992&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f0ce37ae-230e-4ee8-b801-9a4a6a081c80",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çorum Ssk Hastanesi",
@@ -12462,7 +12698,7 @@
   "overture_id": "279e0901-cd6a-4b97-bf94-16f3aa6b2a81",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel İzlem Ortak Sağlık ve Güvenlik Birimi",
@@ -12599,7 +12835,7 @@
   "overture_id": "cbd3793e-ae19-487f-b595-a3fb8b4225b2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "çorum estetik diş labaratuvarı",
@@ -12954,6 +13190,64 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "ŞEnol Ecza Ve ItrİYat Deposu",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Gazi 16. Sokak 2A",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0364) 212 21 86",
+  "web": "http://www.senolitriyat.com.tr/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.55015563964844,
+  "lng": 34.958187103271484,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.55015563964844,34.958187103271484",
+  "yandex_url": "https://yandex.com/maps/?text=ŞEnol Ecza Ve ItrİYat Deposu&ll=34.958187103271484%2C40.55015563964844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9eb0f35f-0e16-4de1-ae43-d0de15b0cdfe",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Şamlioğlu İşitme Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Merkez, Çamlık Cd. No:36/A",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0364) 221 96 62",
+  "web": "http://www.samliogluisitme.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.5548095703125,
+  "lng": 34.970306396484375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.5548095703125,34.970306396484375",
+  "yandex_url": "https://yandex.com/maps/?text=Şamlioğlu İşitme Merkezi&ll=34.970306396484375%2C40.5548095703125&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "99ea9580-d4b5-4dce-a11f-4098f987fc34",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Şamlıoğlu İşitme Cihazları Cadde Şubesi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -12980,7 +13274,7 @@
   "overture_id": "2b540836-21c8-48f5-ae8f-a67e3d53144b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şamlıoğlu İşitme Merkezi",
@@ -13118,6 +13412,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Şule İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Yeniyol Mah. Gazi Cad. Hamoğlu İşhanı Kat:2 No:3/206-b, Çorum",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0364) 213 74 73",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.550201416015625,
+  "lng": 34.95482635498047,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.550201416015625,34.95482635498047",
+  "yandex_url": "https://yandex.com/maps/?text=Şule İşitme Cihazları&ll=34.95482635498047%2C40.550201416015625&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "69941436-3bc6-47b6-9c55-5820f85bd049",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "👀",

@@ -623,7 +623,7 @@
   "fsq_id": "52775237498e1444e262dfca",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0b446b7d-fdc7-4144-a46c-9effb23ad708",
   "alt": "muayenehane"
  },
@@ -789,7 +789,7 @@
   "overture_id": "e280f3d8-2d5f-4a32-aefb-c646fd4038e0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gumushane Devlet Hastanesi Fizik Tedavi",
@@ -985,7 +985,7 @@
   "overture_id": "5fe7670b-24b7-4a04-b41c-c25f13f29f10",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gümüşhane Bakım ve Rehabilitasyon Merkezi",
@@ -2448,7 +2448,7 @@
   "overture_id": "0056eb6b-8f8e-47ee-8a7a-089151f0d093",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yenidoğan Yoğun Bakım Ünitesi/Gümüşhane Devlet Hastanesi",
@@ -3043,6 +3043,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Şiran Aile Sağlık Mer.",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Alucra Cd., Şiran",
+  "il": null,
+  "ilce": "Şiran",
+  "mahalle": null,
+  "telefon": "(0456) 511 75 49",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.18874740600586,
+  "lng": 39.12382888793945,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.18874740600586,39.12382888793945",
+  "yandex_url": "https://yandex.com/maps/?text=Şiran Aile Sağlık Mer.&ll=39.12382888793945%2C40.18874740600586&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f26476fc-224a-4736-9754-491e57420fca",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şiran Devlet Hastanesi",

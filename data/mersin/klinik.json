@@ -1133,7 +1133,7 @@
   "overture_id": "604da94f-af60-4805-9dcc-7a4c9d125a3e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "AKSAY SAĞLIK TİC.LİM.ŞTİ",
@@ -1270,7 +1270,7 @@
   "overture_id": "b85d09ec-7b16-402b-9724-acd4ef5ae40b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "A_su Ozon Ve Oksijen Merkezi",
@@ -1299,7 +1299,7 @@
   "overture_id": "f2624494-b9dc-4a5b-a5f9-5f9423a54985",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Academy Apartment",
@@ -2166,7 +2166,7 @@
   "overture_id": "dba86e4a-0821-4ef8-b56c-1f09e7bec524",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akbelen 70.yıl ASM",
@@ -2220,7 +2220,9 @@
   "fsq_id": "526e23bb498e8765d871b641",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "67ea201c-521b-4ee5-a8ad-ad163b2173f8",
+  "alt": "muayenehane"
  },
  {
   "ad": "Akbelen aile sağlığı merkezi",
@@ -2735,7 +2737,7 @@
   "overture_id": "ae1f91b9-9fa4-4f42-b5e1-93f1636435b6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akdeniz Sağlık Hizmetleri",
@@ -3358,7 +3360,7 @@
   "fsq_id": "51f64fe6e4b079110b567d20",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "031bed1b-29bf-47fa-8ba3-0a3e10ec37f6",
   "alt": "muayenehane"
  },
@@ -3443,7 +3445,7 @@
   "overture_id": "4bc3fd7f-a378-4ce2-9858-da91f6cd5487",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ameliyathane",
@@ -4039,7 +4041,7 @@
   "fsq_id": "4f143595e4b00420571f1287",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4c29ee87-d281-405f-81c7-57480b8a74c4",
   "alt": "muayenehane"
  },
@@ -4394,7 +4396,7 @@
   "overture_id": "7e1cd7f5-0a7c-4c7e-81f7-f779254a521e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aysa Ayak Sağlığı ve Güzellik Merkezi",
@@ -5348,7 +5350,7 @@
   "fsq_id": "55e808bf498e8bc8df0b50a8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6905799e-66f7-4a52-8af0-53141ad3af9b",
   "alt": "muayenehane"
  },
@@ -5379,7 +5381,7 @@
   "overture_id": "19245e58-b64f-44c3-a208-9353737ea925",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bel Fıtıkçı Ali Rıza Hoca",
@@ -5544,6 +5546,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Beyaz Isitme Cihazlari",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Yeni Devlet Hastanesi Karşısı, Tekke, Türkmenistan Cd, 3745 Sk No:2 Kat:1 D:2, Tarsus",
+  "il": null,
+  "ilce": "Tarsus",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.91421890258789,
+  "lng": 34.913021087646484,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.91421890258789,34.913021087646484",
+  "yandex_url": "https://yandex.com/maps/?text=Beyaz Isitme Cihazlari&ll=34.913021087646484%2C36.91421890258789&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "be0275c7-f1f8-490e-bebc-a3d54bd8e3c7",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Beyaz Işık Diş Polikliniği Mersin",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -5575,7 +5606,7 @@
   "overture_id": "ecdff917-f069-4723-a76d-2d5d4fb5fa65",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://beyazisik.com/wp-content/uploads/2020/07/beyazisik.logo_.png"
  },
  {
@@ -5686,7 +5717,7 @@
   "overture_id": "855f8534-0487-48c3-a979-9d4af9224eba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bilgen Medikal",
@@ -5933,7 +5964,7 @@
   "overture_id": "d057f492-5c72-4ddd-8fcb-bd7ef45e7f35",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Botan Sağlık Kabini",
@@ -6179,7 +6210,7 @@
   "overture_id": "f658698b-eb35-4e4c-82ed-84f257be683c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Burhan Optik",
@@ -6237,7 +6268,7 @@
   "overture_id": "29d1915b-2dce-4988-a16e-d890f291335b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bölge Eğitim Hastanesi",
@@ -6455,7 +6486,7 @@
   "overture_id": "f4155daa-2cb3-438d-a704-7338191b02d9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Can Veteriner Kliniği",
@@ -6620,6 +6651,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Cengiz Aile Sağlık Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "5644. Sk., Akdeniz",
+  "il": null,
+  "ilce": "Akdeniz",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.8151741027832,
+  "lng": 34.639190673828125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.8151741027832,34.639190673828125",
+  "yandex_url": "https://yandex.com/maps/?text=Cengiz Aile Sağlık Merkezi&ll=34.639190673828125%2C36.8151741027832&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7196b329-d655-453d-8142-b8ecb4085e82",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Cerrahoğlu Eczanesi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -6700,7 +6760,7 @@
   "overture_id": "5b08f596-44ba-4c18-b5a9-6cd7a3976f7d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "City Hopital Yeni Doğan Servisi",
@@ -7270,7 +7330,7 @@
   "fsq_id": "5268fe87498e6b5556421fc8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cf9c199d-8cb1-49ad-a378-c68e69cb9503",
   "alt": "muayenehane"
  },
@@ -7463,7 +7523,7 @@
   "overture_id": "bb302402-c7f6-4e1e-bf40-70d28efa66b2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dentinal Ağız Ve Diş Sağlığı Merkezi",
@@ -7598,7 +7658,7 @@
   "fsq_id": "5397eec3498ef43913ab694b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1b2ec4ca-b577-4399-8416-b78f3f1ec85c"
  },
  {
@@ -7682,6 +7742,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Derya İşitme Cihazları Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Mimar Sinan Cd Paradise Homes Sitesi No:24/BD, Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://deryaisitme.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.78627395629883,
+  "lng": 34.53971862792969,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.78627395629883,34.53971862792969",
+  "yandex_url": "https://yandex.com/maps/?text=Derya İşitme Cihazları Merkezi&ll=34.53971862792969%2C36.78627395629883&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7af0d57f-cc8d-48e3-a554-31496de3cd36",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Destek Ve Kalite Hiz.Mudurlugu",
@@ -7980,7 +8069,7 @@
   "overture_id": "7108d4b6-b482-40a4-954a-113c9ee7705d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dilek'in Polikliniği",
@@ -8063,7 +8152,7 @@
   "overture_id": "fa5b3264-619e-4b7d-9e52-b3270bfb49fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dis Hekimi Mehmet Can Yilmaz",
@@ -8090,7 +8179,7 @@
   "fsq_id": "57b1a570498e73b5d2cdb3a7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "34a9c6c1-a146-415e-a24f-0a2b890b2da2"
  },
  {
@@ -8199,7 +8288,7 @@
   "fsq_id": "57345552498efee527f84dfb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f1455646-58f9-4a27-8027-bdcd3efa6a62"
  },
  {
@@ -8229,7 +8318,7 @@
   "overture_id": "cc984c94-a48f-41ee-9fa9-66d7166983af",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diyetisyen Elif Kestek Özer",
@@ -8261,7 +8350,7 @@
   "fsq_id": "65259f35115e7e588e49b7e9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cf5d54d0-9b58-49c1-8bbc-ded20cabe2b9"
  },
  {
@@ -8372,7 +8461,7 @@
   "overture_id": "d85c9418-a954-4620-a201-494e4c6c017c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Arife Yıldırım",
@@ -8399,7 +8488,7 @@
   "fsq_id": "5963872e610f0449bda2d29c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7bd3f275-1e3b-4382-9977-82c26e269a0a",
   "alt": "muayenehane"
  },
@@ -8428,7 +8517,7 @@
   "fsq_id": "580b7885d67c5cee104663f3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "45ff3e0c-8b0f-4219-aee9-3f8738ea3d31"
  },
  {
@@ -8593,7 +8682,7 @@
   "overture_id": "31e1db39-f37f-47b0-bb74-bcb9825d5e9f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Murat Turan",
@@ -8730,7 +8819,7 @@
   "overture_id": "94d4c1c0-86d9-4dc8-810f-1fc051973da2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Diş Hekimi Şerife Nur Yazar",
@@ -9139,7 +9228,7 @@
   "overture_id": "341ec5ce-93ec-4441-8208-87f6e88ddf5d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doç. Dr. Burak Erden Otolaryngoloy",
@@ -9166,7 +9255,7 @@
   "fsq_id": "69b5269ff46f2a03fd2e6c5d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5289e916-c29d-4a17-a325-a24a51d2228f",
   "alt": "muayenehane"
  },
@@ -9224,7 +9313,7 @@
   "overture_id": "ae5d8b79-2b66-48d6-b2e1-c1c332f5e5a6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doç. Dr. Mehmet Akif Diri",
@@ -9280,7 +9369,7 @@
   "overture_id": "68701ee8-cbfe-4422-88ae-aae806b7a3e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doç. Dr. Murat Çapanoğlu",
@@ -9309,7 +9398,7 @@
   "overture_id": "5929dae5-1e44-4a72-be4b-b8fa6340e96a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doç.Dr.Gültekin ALTINTAŞ Muayenehanesi",
@@ -9660,7 +9749,7 @@
   "fsq_id": "66d1c8fc6098fe2bbb913ab6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ff27e90a-e1cd-4054-8003-ed06f3a3dacd",
   "alt": "muayenehane"
  },
@@ -9691,7 +9780,7 @@
   "overture_id": "3b11f734-2b3c-4a6c-be7b-47a7e09ffa0d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr Bilgin kara",
@@ -9747,7 +9836,7 @@
   "overture_id": "3365f7b9-918a-4a08-9590-400ba155422d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr Kenan Uysal Office",
@@ -9801,7 +9890,7 @@
   "fsq_id": "52692d9811d25224b322fef0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "899b97a2-1e9b-4f9e-8207-f721a2fe6d05"
  },
  {
@@ -10102,7 +10191,7 @@
   "overture_id": "a7aaaa48-12dc-4833-8849-6fc2d0a1529a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Abbas Taşdemir",
@@ -10129,7 +10218,7 @@
   "fsq_id": "655075d42ff8635f56496a34",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ee540b2d-2cad-4cc2-b830-23a9620e4b4b",
   "alt": "muayenehane"
  },
@@ -10241,7 +10330,7 @@
   "overture_id": "3ac0bddc-7dc6-4cda-912e-bf28d2daa5ae",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Cigdem Şanlıalp",
@@ -10270,7 +10359,7 @@
   "overture_id": "f9c0d022-135b-47e8-9064-5eec97a3aac2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Cliniks Estetik Merkezi",
@@ -10327,7 +10416,36 @@
   "overture_id": "352f1e37-9b04-470d-b33b-e46e3bd3f19d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Dr. Doğan Uysal Medikal Estetik Kliniği",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Ekinci Global İş Merkezi eOfis / Güvenevler, 1928 Sk. No:5, 33140, Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://drdoganuysal.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.78828430175781,
+  "lng": 34.58863067626953,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.78828430175781,34.58863067626953",
+  "yandex_url": "https://yandex.com/maps/?text=Dr. Doğan Uysal Medikal Estetik Kliniği&ll=34.58863067626953%2C36.78828430175781&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "67ed725c-92f8-40aa-877a-488270bfc41d",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Duran YALÇIN",
@@ -10437,7 +10555,7 @@
   "overture_id": "cba7039f-32f7-4ccd-9adb-49bc0d89d3c9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Gürkan Aslan",
@@ -10491,7 +10609,7 @@
   "fsq_id": "6731f24b5e5fce59671749a4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c7067748-8b17-4020-a66f-de8eebb6e760",
   "alt": "muayenehane"
  },
@@ -10549,7 +10667,7 @@
   "overture_id": "898b1bae-2620-4922-a8dc-a4ef28561fc7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Hilmi Berkant Tunc",
@@ -10578,7 +10696,7 @@
   "overture_id": "5b210735-1bbb-4414-8993-52e1b2c1ff1d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Işıl Özdemir İle Doğal Yaşam",
@@ -10607,7 +10725,7 @@
   "overture_id": "ae46ff72-43a3-4572-8d6e-6c3f846f3a41",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Kutlay Ozcan",
@@ -10636,7 +10754,7 @@
   "overture_id": "14a639fe-d3d3-47d2-a2f7-e460eae40792",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Leyla Kılınç",
@@ -10717,7 +10835,7 @@
   "fsq_id": "52dcfe5a498ece63b9938fbe",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c19e3a08-5ec3-4736-9f18-4696f17e9591"
  },
  {
@@ -10828,7 +10946,7 @@
   "overture_id": "f4a90bbc-4adb-483a-9fc6-9f626d813739",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Sezer Çiçekli Turgutalp",
@@ -10857,7 +10975,7 @@
   "overture_id": "a0aabb1d-c199-49a8-8063-ff97474c0bb1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Volkan Beden Estetik Cerrahi",
@@ -10913,7 +11031,7 @@
   "overture_id": "e0f79793-8870-47f2-adc1-6f5f2a411172",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Özay Ercan Clinic",
@@ -10940,7 +11058,7 @@
   "fsq_id": "5697770e498e2e77ab12f9f4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cd1a0727-e504-47c6-be6c-92a9116ad6be",
   "alt": "muayenehane"
  },
@@ -10971,7 +11089,7 @@
   "overture_id": "cc5dff81-9f37-4f25-8dfa-76673477cc90",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr. Şükrü GÖNÜL muayenehanesi",
@@ -11135,7 +11253,7 @@
   "overture_id": "5ca4aa75-b40e-474e-b715-ba047ded9205",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr.Ezgi BAYRAKTAR Kliniği",
@@ -11245,7 +11363,7 @@
   "overture_id": "23648ee3-8203-4ee4-af83-fdc7c1a1fc70",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr.Hüseyin Coşar",
@@ -11447,7 +11565,9 @@
   "fsq_id": "546363bc498e8f77da9009d9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "9dd0f54e-dca3-4f5c-bd98-5ba4a357dee9",
+  "alt": "muayenehane"
  },
  {
   "ad": "Dr.Çetin Okuyaz",
@@ -11584,7 +11704,7 @@
   "overture_id": "f36dd922-b70d-4f80-9f1b-c214cbfb3c9a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dt. Kübra Güneş",
@@ -11937,7 +12057,7 @@
   "overture_id": "7bcb2803-7ef0-461e-87fb-9a23e94e9555",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Duymer İşitme Testi Merkezi",
@@ -12264,7 +12384,7 @@
   "overture_id": "488c63e1-9f99-42e4-94aa-15d2bd4935c4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ETS Estetik",
@@ -12293,7 +12413,7 @@
   "overture_id": "78112f5a-9d46-4249-bdce-9daa63f6360b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Easml 9-C",
@@ -12376,7 +12496,7 @@
   "overture_id": "f14e9bd3-b132-40bb-b113-d1be9b6f9e2f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eczane Akgül",
@@ -12486,7 +12606,7 @@
   "overture_id": "376979aa-d237-4540-b582-f10677922ddd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eczane Eylül",
@@ -12570,7 +12690,7 @@
   "overture_id": "049c6a47-13e7-4d76-bd1f-6db3c2b8dc12",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elava Psikoloji",
@@ -12602,7 +12722,7 @@
   "fsq_id": "5bc8441e89b06a002c2b0d25",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "de5116cf-9f88-484d-a417-d147cf6acd27",
   "alt": "muayenehane"
  },
@@ -12633,7 +12753,36 @@
   "overture_id": "bd3bb2c1-be5d-4d8c-849c-99e0df1d6ba2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Elin Isitme Cihazlari Mersin",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "31120. Sk. No:3/1, Mezitli",
+  "il": null,
+  "ilce": "Mezitli",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://elinisitmecihazlari.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.75990295410156,
+  "lng": 34.54306411743164,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.75990295410156,34.54306411743164",
+  "yandex_url": "https://yandex.com/maps/?text=Elin Isitme Cihazlari Mersin&ll=34.54306411743164%2C36.75990295410156&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d5e47d7f-902d-42eb-bde2-177bb1fa01b0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elin İşitme Mersin",
@@ -12824,7 +12973,7 @@
   "overture_id": "386ba3b4-1ad0-430c-aec7-35c0964ef7c3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "En Pozitif Beslenme Kulübü Kilo kontrol Merkezi",
@@ -13177,7 +13326,7 @@
   "overture_id": "387f465a-42c3-4da4-b470-56ed61a103eb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erdemli Devlet Hastanesi Doğumhane",
@@ -13504,7 +13653,7 @@
   "overture_id": "7ed15626-9c00-48be-97ef-8880a45072d9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erdemli SCG Diyet Klinigi",
@@ -13533,7 +13682,7 @@
   "overture_id": "55e11b02-9fda-402c-95fa-e3871e0aabd8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erdemli Sağlıklı Yaşam Merkezi",
@@ -13589,7 +13738,7 @@
   "overture_id": "d320992c-15cd-413d-9513-08730aac9c3a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erdemli Toplum Sağlığı Merkezi",
@@ -13697,7 +13846,9 @@
   "fsq_id": "53777550498e4a4600ec0acc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "50a9a18c-90d0-4559-9543-6855d6e40c9b",
+  "alt": "muayenehane"
  },
  {
   "ad": "Erhan Çerçel Asm",
@@ -13780,7 +13931,7 @@
   "overture_id": "fcb0cca9-e554-48f9-b253-7c2a95680dd1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eser Yüksel - Plastic & Reconstructive Surgery",
@@ -13863,7 +14014,7 @@
   "overture_id": "47ecab15-455c-44be-8462-47e3e8ece4f5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Esteline Güzellik Merkezi",
@@ -13892,7 +14043,7 @@
   "overture_id": "1b7bb09b-fe38-400e-8d44-e53d4aa8bd46",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Estetik Cerrah Opr Dr Vasfi Çelik",
@@ -14008,7 +14159,7 @@
   "fsq_id": "659e57db8b85ce695138d2fb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e2454d3d-8367-4d86-8447-49ea2b94cbd8",
   "alt": "muayenehane"
  },
@@ -14099,7 +14250,7 @@
   "overture_id": "6ada4ec8-dacc-40d7-b64b-82c53efe5455",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eğitim Mersin Farmasi",
@@ -14128,7 +14279,7 @@
   "overture_id": "9eeeee80-67f9-4680-a171-638b7e1c70c3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "FIRAT ZAN DİŞ HEKİMİ",
@@ -14294,7 +14445,7 @@
   "overture_id": "1b9a94d9-b79a-48e0-9c8d-2e3c3cff6655",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fatih Mahallesi Saglik Ocağı",
@@ -14378,7 +14529,36 @@
   "overture_id": "e78a50a0-af5c-4e56-97b7-bd5474bf659e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Fiem Isitme Cihazlari Satis ve Uygulama Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Sait Çiftçi Cd. Kat: 1 No:4, Akdeniz",
+  "il": null,
+  "ilce": "Akdeniz",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.80915451049805,
+  "lng": 34.62089157104492,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.80915451049805,34.62089157104492",
+  "yandex_url": "https://yandex.com/maps/?text=Fiem Isitme Cihazlari Satis ve Uygulama Merkezi&ll=34.62089157104492%2C36.80915451049805&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0c7fca62-e0d2-474a-8c22-be5acffa6ecd",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Figen Sağlık Kabini",
@@ -14461,7 +14641,7 @@
   "overture_id": "f9620c11-63ac-4c0b-92f8-a66868c313c1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizik tedavi",
@@ -14571,7 +14751,7 @@
   "fsq_id": "59b0f684e96d0c78c1246909",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b19f9258-50f7-4d6a-a3bf-d9739c29e614"
  },
  {
@@ -14627,7 +14807,8 @@
   "fsq_id": "6053743fdc897515e35c07e3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "39799145-d430-4da9-b9e5-8a2bba0af0c4"
  },
  {
   "ad": "FizyoEmir Manuel Terapi Merkezi",
@@ -14683,7 +14864,7 @@
   "overture_id": "9ef59594-4e06-417f-a091-5ee9b818216c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "FizyoMix",
@@ -14911,7 +15092,7 @@
   "hizmet_ipuclari": [
    "5744ccdfe4b0c0459246b4af"
   ],
-  "adres": null,
+  "adres": "Yavuz Sultan Selim Bulvarı 91, Erdemli",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -14929,7 +15110,8 @@
   "fsq_id": "5f43da24102f710fb8a6c927",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1dd06e97-5b4c-4154-97ed-f20166e07889"
  },
  {
   "ad": "Fizyoritim Mersin",
@@ -14958,7 +15140,7 @@
   "overture_id": "2681a930-9f0f-4dcf-9bee-683b904cc8e3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyosistem",
@@ -15100,7 +15282,7 @@
   "fsq_id": "65513c16dd5fcf2cb2d05326",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cab1cf8b-1cf8-4373-b8c1-043d5ac9f73f"
  },
  {
@@ -15157,7 +15339,7 @@
   "overture_id": "d50b950e-f97c-4745-a6fe-3d1334b97597",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Form Yaşam Hastanesi Lab.",
@@ -16270,7 +16452,7 @@
   "overture_id": "2e8acb03-c2fc-4a5c-a76c-628fe9333245",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Genel Cerrahi",
@@ -16353,7 +16535,7 @@
   "overture_id": "ea0fc1db-db21-42ce-a0d1-8b55f80a32f4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gençlik Spor Bakanlığı Erdemli Atış Poligonu",
@@ -16733,7 +16915,7 @@
   "overture_id": "8b380a25-b95c-4970-9cd8-b0de3e186a14",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Güleç Eczanesi",
@@ -16949,7 +17131,9 @@
   "fsq_id": "502b5bace4b0e3a4cb9976a6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "f87efd81-5e8b-4ecf-9128-8c00ac78c564",
+  "alt": "muayenehane"
  },
  {
   "ad": "Güney Bakım Merkezi",
@@ -17167,7 +17351,7 @@
   "overture_id": "37158eaa-5fd9-4d1d-9e1f-6dedf9a719ef",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Güzelyayla Sağlık Ocağı",
@@ -17417,7 +17601,7 @@
   "fsq_id": "50d1a3c8e4b0d30ee4fbd1a7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b87bb664-07cd-46ad-838d-d085f6fefa9a",
   "alt": "muayenehane"
  },
@@ -18154,6 +18338,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Holymed MediKal",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Mersin, Akdeniz",
+  "il": null,
+  "ilce": "Akdeniz",
+  "mahalle": null,
+  "telefon": "(0324) 233 14 62",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.801841735839844,
+  "lng": 34.62548065185547,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.801841735839844,34.62548065185547",
+  "yandex_url": "https://yandex.com/maps/?text=Holymed MediKal&ll=34.62548065185547%2C36.801841735839844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "fcdd7ac6-212b-4b14-b4ce-a42b94afad38",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Hospital",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -18289,6 +18502,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Hülya İşitme Cihazları",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "PARADİSE HOMS SİTESİ, Mimar Sinan Cd KAT1 NO 3/2, Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.78561019897461,
+  "lng": 34.53990936279297,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.78561019897461,34.53990936279297",
+  "yandex_url": "https://yandex.com/maps/?text=Hülya İşitme Cihazları&ll=34.53990936279297%2C36.78561019897461&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "dc3386c4-c272-49c7-99df-e7bd0c90c357",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Hüseyin Okan Merzeci Sağlık Ocağı",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -18349,7 +18591,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d196941735"
   ],
-  "adres": null,
+  "adres": "Cumhuriyet M.c Blok Kat:7 No:16, Yenişehir",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -18367,7 +18609,9 @@
   "fsq_id": "5672b126498e7e0d57464a5b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "522da921-9d81-4c04-8dfa-30639acd98a4",
+  "alt": "muayenehane"
  },
  {
   "ad": "IMC Hastanesi Plastik Cerrah",
@@ -18423,7 +18667,7 @@
   "overture_id": "d7d3d490-5ff4-418c-adfc-fc9ee10f6e26",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Icel Santa Med",
@@ -18723,6 +18967,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Jinekolog Opr. Dr. Haci Zeki Uzun, Kadın Hastalıkları ve Doğum Uzmanı",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Forum Karşısı, Gazi Mustafa Kemal Blv. Emel Apt 405/9 B Blok, Kat:5, Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://wa.me/905551980151?countryCode=90&countryName=TR&phoneNumber=5551980151",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.782081604003906,
+  "lng": 34.59225845336914,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.782081604003906,34.59225845336914",
+  "yandex_url": "https://yandex.com/maps/?text=Jinekolog Opr. Dr. Haci Zeki Uzun, Kadın Hastalıkları ve Doğum Uzmanı&ll=34.59225845336914%2C36.782081604003906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "3bcbe153-405e-4f17-907a-53b793f88892",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "KAG Servisi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -18803,7 +19076,7 @@
   "overture_id": "396de1b9-2a3e-4cbd-92dd-cb76b66818d2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kadin Hastaliklari Ve Dogum Hastanesi",
@@ -18967,7 +19240,7 @@
   "overture_id": "e3906565-e5bb-4e21-8d97-421b22743a00",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kadın Hastalıkları&Doğum Uzmanı Muhsin Sırım",
@@ -19104,7 +19377,7 @@
   "overture_id": "cae950f1-9f14-4a11-b4d7-d429a578574a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karacailyas Aile Sağlığı Merkezi",
@@ -19113,12 +19386,12 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d177941735"
   ],
-  "adres": "Karacailyas",
+  "adres": "Kışla Cd. Pk:33115, Akdeniz",
   "il": null,
   "ilce": null,
   "mahalle": null,
   "telefon": "(0324) 221 93 40",
-  "web": null,
+  "web": "http://www.birincibasamak.org/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -19131,7 +19404,9 @@
   "fsq_id": "50516a69e4b0f53cf0639dee",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "2fcb83d1-e508-49a2-a5db-742892586496",
+  "alt": "muayenehane"
  },
  {
   "ad": "Karacailyas Sağlık Ocağı",
@@ -19808,7 +20083,7 @@
   "overture_id": "403d3719-998f-4fb0-a2e2-dc7da3ed11a5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ketem",
@@ -19943,7 +20218,7 @@
   "fsq_id": "537f4022498e0a200b506b22",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3903a407-d1cb-448e-9ba8-101fade76155",
   "alt": "muayenehane"
  },
@@ -20603,7 +20878,7 @@
   "fsq_id": "51f1080b498ea4d94d1510a4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2e0d16e8-6e45-418e-9b23-1913bf7512e1",
   "alt": "muayenehane"
  },
@@ -20688,7 +20963,7 @@
   "overture_id": "4decf875-a308-449f-a47a-c57117bc1492",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Küçük ebe Ftr polikliniği",
@@ -20825,7 +21100,7 @@
   "fsq_id": "65b4e90aea6084203563918c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "673c42f7-70a7-41e6-9654-750be0e4ee95",
   "alt": "muayenehane"
  },
@@ -20968,7 +21243,7 @@
   "overture_id": "bd2ef45a-c78b-4aa4-b9f7-5736f90a0f18",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lana Pharma Ecza Deposu",
@@ -22134,6 +22409,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "MK Estetic Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Barbaros Bulvarı 18, Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.77921676635742,
+  "lng": 34.57693862915039,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.77921676635742,34.57693862915039",
+  "yandex_url": "https://yandex.com/maps/?text=MK Estetic Merkezi&ll=34.57693862915039%2C36.77921676635742&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1c0b1f9e-d572-4e30-bb3e-3a3b3b1b5c3f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "MODERN AKADEMİ CERRAHİ TIP MERKEZİ",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -22540,7 +22844,7 @@
   "overture_id": "037d1920-d9a3-4b2d-95b4-dd9f46f86c8e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medical Palace",
@@ -23139,7 +23443,7 @@
   "overture_id": "03490d41-fff2-4837-84c0-ff59c7a0f6db",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medikal",
@@ -23303,7 +23607,7 @@
   "overture_id": "7c48a416-6772-4657-ac12-b7afa722cb9c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medikalpark Hastanesi",
@@ -23494,7 +23798,7 @@
   "overture_id": "5e321cb6-3b1a-45eb-827c-5ef2a3aa9c30",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medline",
@@ -23549,6 +23853,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Mehmet Adnan Ozcelik Aile Sagligi Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Gazi Mustafa Kemal Blv., Mezitli",
+  "il": null,
+  "ilce": "Mezitli",
+  "mahalle": null,
+  "telefon": "(0324) 341 26 53",
+  "web": "https://www.doktoranadolu.net",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.743961334228516,
+  "lng": 34.523231506347656,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.743961334228516,34.523231506347656",
+  "yandex_url": "https://yandex.com/maps/?text=Mehmet Adnan Ozcelik Aile Sagligi Merkezi&ll=34.523231506347656%2C36.743961334228516&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "81016bf0-9f7d-408b-a131-570a4684f8cb",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mehmet Adnan Ozcelik's Revir",
@@ -23659,7 +23992,7 @@
   "overture_id": "cc27e35f-9334-4b22-a5fe-73cdd93e65a7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mehmet Demirel",
@@ -23688,7 +24021,7 @@
   "overture_id": "61ca37a9-9ac3-4a8d-bba9-c4dbbf125d47",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mehmet Keskin Lastikci",
@@ -23851,6 +24184,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Melek Sağlık Kabini - Mersin",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "156. Cadde 17C, Akdeniz",
+  "il": null,
+  "ilce": "Akdeniz",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://meleksaglikkabini.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.82520294189453,
+  "lng": 34.64253616333008,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.82520294189453,34.64253616333008",
+  "yandex_url": "https://yandex.com/maps/?text=Melek Sağlık Kabini - Mersin&ll=34.64253616333008%2C36.82520294189453&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "27d8aa7e-5fda-44cb-b541-9a23d1262db1",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Melis Estetik Ve Güzellik Kursu",
@@ -24830,7 +25192,7 @@
   "overture_id": "04f20827-7ad2-49af-a35b-c43014658fe6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Ayışığı Polinikligi",
@@ -24966,7 +25328,7 @@
   "fsq_id": "561f7148498eb927ee6ab52a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3729d51b-4b15-4d80-8fa4-1b5f52ee45e4",
   "alt": "muayenehane"
  },
@@ -25809,7 +26171,7 @@
   "overture_id": "25485a70-0a28-4572-95bb-d8f0a298017b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Entegre Şehir Hastanesi Şantiyesi",
@@ -25892,7 +26254,7 @@
   "overture_id": "17d614f3-d448-4fa4-b1ce-8d0b69e9a73f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Fizyoterapi Danışmanlık Merkezi",
@@ -25919,7 +26281,7 @@
   "fsq_id": "62a73dd0e3d4fd65f812000d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9b245555-3d70-41c3-a9f4-c7fc7585a97a"
  },
  {
@@ -26304,7 +26666,7 @@
   "overture_id": "6c1bb55a-c58c-4868-8f1b-5510d4af9fb5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Merkez",
@@ -26385,7 +26747,7 @@
   "fsq_id": "56a0ba34498e8268ac9a344d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cb866514-3776-47cf-add2-8e12840c9b77"
  },
  {
@@ -26416,6 +26778,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "Mersin Nefroloji Diyaliz Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "İstemihan Talay Caddesi 160A, Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": "(0324) 325 70 08",
+  "web": "http://www.mersinnefroloji.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.782920837402344,
+  "lng": 34.55453109741211,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.782920837402344,34.55453109741211",
+  "yandex_url": "https://yandex.com/maps/?text=Mersin Nefroloji Diyaliz Merkezi&ll=34.55453109741211%2C36.782920837402344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "a2ff30e1-c455-49b1-a90d-b63da691ceef",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Niv Göz Merkezi",
@@ -26904,7 +27295,7 @@
   "overture_id": "4e7b790e-5eb0-4eb2-bc49-830004ccd990",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Universitesi Tip Fak. Hastanesi Tibbi Onkoloji",
@@ -26960,7 +27351,7 @@
   "overture_id": "c205c17b-447c-4743-8b73-a340926c0063",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Uzman Medikal",
@@ -27071,7 +27462,7 @@
   "overture_id": "54ce92f5-2f47-40bc-ba4e-b0387979391f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Yenişehir 6 Nolu ASHİ",
@@ -27233,7 +27624,7 @@
   "fsq_id": "56a886d9498e40a938e65dd4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e7bb35c2-c736-40c5-a332-2653d52dfec1",
   "alt": "muayenehane"
  },
@@ -28267,7 +28658,7 @@
   "overture_id": "7a1f5277-0a6e-49c4-aac0-e75be585fb8b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mersin Üniversitesi Tıp Fakültesi Hastanesi Yenidoğan Servisi",
@@ -29543,7 +29934,7 @@
   "overture_id": "edf78807-6c50-4538-880e-492c0ee8e0ba",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Merve Eczanesi",
@@ -29732,7 +30123,7 @@
   "fsq_id": "54afa21a498e561aff585627",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "28c30d34-61aa-495e-a8d1-f0b3fa9c0964",
   "alt": "muayenehane"
  },
@@ -30060,7 +30451,7 @@
   "overture_id": "9000ee75-6240-42b4-b57c-72b0c9f490c5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mezitli Merkez Asm",
@@ -30501,6 +30892,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Modern Tıp",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Hüseyin Okan Merzeci Bulvarı 355/a, Toroslar",
+  "il": null,
+  "ilce": "Toroslar",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.toroslarmoderntip.com.tr/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.818321228027344,
+  "lng": 34.60826873779297,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.818321228027344,34.60826873779297",
+  "yandex_url": "https://yandex.com/maps/?text=Modern Tıp&ll=34.60826873779297%2C36.818321228027344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "20184e93-d19a-4405-95b3-d7f717e3319e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Moment Zemin Beton Test Lab.",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -30662,7 +31082,7 @@
   "overture_id": "14c41620-08db-4dd1-9f88-fd352ee90255",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Murat Medikal ve Solunum Merkezi Mersin",
@@ -30691,7 +31111,7 @@
   "overture_id": "05e0007f-1d53-459c-9295-ac8995b418e3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Musalı Sağlık Evi",
@@ -30774,7 +31194,7 @@
   "overture_id": "1f6c7d9d-28ee-4fbb-b3cb-77ebcdfda6b0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MİTHATPAŞA",
@@ -30963,7 +31383,7 @@
   "fsq_id": "4ebd162ddab44628dbadea3a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6f45b9df-cac9-4141-8b62-70b25d07ac79",
   "alt": "muayenehane"
  },
@@ -31021,7 +31441,7 @@
   "overture_id": "5091ab21-4375-4cdc-b8e1-d5de80e84540",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Narçiçeği Eczanesi",
@@ -31104,7 +31524,7 @@
   "overture_id": "7bc12015-4105-45f1-b790-2322429f0443",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Nefretimle dolu yer",
@@ -31295,7 +31715,7 @@
   "fsq_id": "66ab2d4c5690ce363413ea9e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "222329f5-6e1d-4b00-9ab9-471c7bf3c00f"
  },
  {
@@ -31406,7 +31826,7 @@
   "overture_id": "4da238d0-5f8a-4177-bdc2-7a613a58fd7d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Normway Sağlıklı Yaşam Merkezi",
@@ -31650,7 +32070,7 @@
   "fsq_id": "5dd677fd76efcd0008dc0d44",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a5f5b0cf-f93d-45aa-9dd8-634391c6b1d1",
   "alt": "muayenehane"
  },
@@ -31841,7 +32261,7 @@
   "fsq_id": "5d94788107183d00074137bf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4ac1d478-9b16-4706-88af-9061a59e800e"
  },
  {
@@ -32116,7 +32536,7 @@
   "overture_id": "fb4c778f-b87f-400b-a705-3e40f27fd1e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Arzu Doruk Kadın Hastalıkları ve Doğum Uzmanı",
@@ -32172,7 +32592,7 @@
   "overture_id": "0c21e81b-8195-4265-a187-df7fd18565e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Deniz Gürer",
@@ -32201,7 +32621,7 @@
   "overture_id": "3525e17e-cea8-4d63-ba4f-3c817948adf2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Fatih Kemal Doğan | Ortopedi ve Travmatoloji Muayenehanesi",
@@ -32264,7 +32684,7 @@
   "overture_id": "93a15dd2-ccae-4ebe-be52-4950fbf0d519",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Meriç KAHRAMAN - Estetik Rekonstrüktif ve Plastik Cerrah",
@@ -32296,7 +32716,7 @@
   "fsq_id": "698208991fc5cc6a988b4d91",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "54c2c098-2038-41a0-8285-aed35e4ad802",
   "alt": "estetik"
  },
@@ -32435,7 +32855,7 @@
   "overture_id": "41455be2-fa24-4abd-8e65-9f70e80da810",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Yusuf Çapar Uroloji Sayfası",
@@ -32464,7 +32884,7 @@
   "overture_id": "3aae3e70-3591-495f-8c13-dc325a28dc6d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Yusuf Çapar Uroloji Sayfası",
@@ -32493,7 +32913,36 @@
   "overture_id": "d231cd0f-1207-4ae1-a81f-feb28043dd90",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Op. Dr. Yüksel Baştürk",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "50. Yıl Mah. 2743. Sokak Pektaş Statü Sitesi A Blok No:19A-2, Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": "(0850) 474 46 93",
+  "web": "http://www.yukselbasturk.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.79800033569336,
+  "lng": 34.57803726196289,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.79800033569336,34.57803726196289",
+  "yandex_url": "https://yandex.com/maps/?text=Op. Dr. Yüksel Baştürk&ll=34.57803726196289%2C36.79800033569336&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "044f590b-e85c-4e62-b256-91b89bb3bfea",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Zekiye Aksut",
@@ -32522,7 +32971,7 @@
   "overture_id": "091723cf-4630-42da-8cfb-5da565603ca7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. Çiğdem Şanlıalp Vip Klinik",
@@ -32549,7 +32998,7 @@
   "fsq_id": "54c8e961498e47b43976e88f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5e23fc72-e234-44f9-8959-502627e0d82f",
   "alt": "muayenehane"
  },
@@ -32580,7 +33029,7 @@
   "overture_id": "d148334d-0461-4640-8634-9c4d4c62c76f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op. Dr. İsmet Erat'ın Muayenehanesi",
@@ -32716,9 +33165,38 @@
   "fsq_id": "61bc3977fc3bf22a240bb602",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8794447e-d85a-4c2d-930e-85fb9ed0a597",
   "alt": "muayenehane"
+ },
+ {
+  "ad": "Op.Dr.Banu Atay Akademi Hastanesi Kadın Doğum",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Menteş Mah. Barbaros Cd. 140.Sk No:105 ( Forum AVM 500m Kuzeyi ), Yenişehir",
+  "il": null,
+  "ilce": "Yenişehir",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.banuatay.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.78925704956055,
+  "lng": 34.57135772705078,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.78925704956055,34.57135772705078",
+  "yandex_url": "https://yandex.com/maps/?text=Op.Dr.Banu Atay Akademi Hastanesi Kadın Doğum&ll=34.57135772705078%2C36.78925704956055&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1c47585b-393c-436b-a0e7-256afac012eb",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op.Dr.Başar Dolmuş Kliniği",
@@ -32747,7 +33225,7 @@
   "overture_id": "5a7296c5-e9d3-46fd-a296-344ccf3426f4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op.Dr.Mehmet Mazlum Turgut",
@@ -33044,7 +33522,7 @@
   "fsq_id": "55f28955498e60a6872e8bf9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1591a16a-542d-48dd-a89d-26f656dfc78b",
   "alt": "muayenehane"
  },
@@ -33156,9 +33634,38 @@
   "fsq_id": "5110b9e8e4b0c342a86f63c7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2bcb8502-5241-45ae-9483-d310981c5daa",
   "alt": "muayenehane"
+ },
+ {
+  "ad": "Ozel Diamer Diyaliz Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "G.M.K BLV. No:189/B Mezitli, Mezitli",
+  "il": null,
+  "ilce": "Mezitli",
+  "mahalle": null,
+  "telefon": "(0324) 358 99 99",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.75299072265625,
+  "lng": 34.53641891479492,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.75299072265625,34.53641891479492",
+  "yandex_url": "https://yandex.com/maps/?text=Ozel Diamer Diyaliz Merkezi&ll=34.53641891479492%2C36.75299072265625&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8f7816d9-7a13-4f77-ac0c-1f458aa20dc0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel Diyetisyen Betül Yilmaz",
@@ -33322,7 +33829,7 @@
   "overture_id": "d8917a92-abc5-4a4f-b685-887cdf0c89d1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ozel Onko Mersin Onkoloji Muessesesi",
@@ -33592,7 +34099,7 @@
   "fsq_id": "4fcd91cbe4b04ac5f4ff2e74",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2c36319d-ca7a-49e7-93ca-f1b3963fb014",
   "alt": "muayenehane"
  },
@@ -33731,7 +34238,7 @@
   "overture_id": "acdebe54-f9d0-4ef6-9c4e-c55294a24740",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Parmakkurdu Köyü Sağlık Ocağı",
@@ -34082,7 +34589,7 @@
   "fsq_id": "616028f87fde482686a3255a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "83fb7a6f-4038-4d0f-b329-06220a98e603"
  },
  {
@@ -34137,7 +34644,7 @@
   "fsq_id": "5ed76d7593c7f300079dc2eb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2a4b13d0-8256-4615-b26e-280b03c1230a",
   "alt": "muayenehane"
  },
@@ -34248,6 +34755,64 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Prof Dr. Hayrettin Cengiz ALPAY Muayenehanesi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "ofisium iş merkezi, Mezitli",
+  "il": null,
+  "ilce": "Mezitli",
+  "mahalle": null,
+  "telefon": "(0850) 474 22 80",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.74674606323242,
+  "lng": 34.52647399902344,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.74674606323242,34.52647399902344",
+  "yandex_url": "https://yandex.com/maps/?text=Prof Dr. Hayrettin Cengiz ALPAY Muayenehanesi&ll=34.52647399902344%2C36.74674606323242&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7001871a-da21-4e00-a3d7-83043eb909ca",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Prof Dr. Hayrettin Cengiz ALPAY Muayenehanesi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "ofisium iş merkezi, Mezitli",
+  "il": null,
+  "ilce": "Mezitli",
+  "mahalle": null,
+  "telefon": "(0850) 474 22 80",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.75299072265625,
+  "lng": 34.53641891479492,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.75299072265625,34.53641891479492",
+  "yandex_url": "https://yandex.com/maps/?text=Prof Dr. Hayrettin Cengiz ALPAY Muayenehanesi&ll=34.53641891479492%2C36.75299072265625&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6389cf06-b985-46ed-85a5-936e118781df",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Prof. Doktor Aynur Özge Klinik",
@@ -34438,7 +35003,7 @@
   "fsq_id": "553b4da9498ea35988631f0f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "986e2ef1-ca93-4bcf-83ce-96f02b7ef1f3",
   "alt": "muayenehane"
  },
@@ -34496,7 +35061,7 @@
   "overture_id": "41ddf553-c860-485c-9298-642c0ad3dfda",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Prof. Dr. Feyziye Toros",
@@ -34555,7 +35120,7 @@
   "fsq_id": "6173c296e4829835d8651399",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ca5beb75-b701-4778-93a3-88e0b8153975",
   "alt": "muayenehane"
  },
@@ -34694,7 +35259,7 @@
   "overture_id": "2dcd556d-8c74-4f0f-a742-c971c6136af5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Prof. Dr.Selahittin Çayan Muayehanesi",
@@ -34802,7 +35367,9 @@
   "fsq_id": "5252b62b11d295547e5827c9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "90bdbdff-f26d-4910-89f9-5c4c0fce9136",
+  "alt": "muayenehane"
  },
  {
   "ad": "Prof.Dr. Tahsin Çolak",
@@ -34858,7 +35425,7 @@
   "overture_id": "5522cd84-fd2b-4e6f-a756-62aa7505cc40",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Prof.Dr.Aynur Özqe",
@@ -35020,7 +35587,7 @@
   "fsq_id": "57a86932498ea30d959095c1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f96fb8b3-7713-49f8-9f87-ff6354852bd8",
   "alt": "muayenehane"
  },
@@ -35050,6 +35617,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Protim 1 Isitme Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Toros devlet hastanesi acil karşısı, Yeni mahalle 5328 sokak özbey alp apartmanı, no:1/c, Akdeniz",
+  "il": null,
+  "ilce": "Akdeniz",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.8051643371582,
+  "lng": 34.633758544921875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.8051643371582,34.633758544921875",
+  "yandex_url": "https://yandex.com/maps/?text=Protim 1 Isitme Merkezi&ll=34.633758544921875%2C36.8051643371582&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9ac5a6ca-00eb-4eeb-8034-171e77c9e7bb",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Psikehane- Psikolojik Danışmanlık Merkezi",
@@ -35563,7 +36159,7 @@
   "fsq_id": "4f322d73e4b08cb90cc868ce",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b15a6218-fb81-4af7-a422-10c6e1d936be",
   "alt": "muayenehane"
  },
@@ -35621,7 +36217,7 @@
   "overture_id": "babcf326-2963-4549-a84f-75bd8202c77f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Renova Fizyoterapi / Fzt.Ecenur",
@@ -35653,7 +36249,7 @@
   "fsq_id": "67aa1534391606558fbd114d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "db42a27d-6ea8-4479-8dae-747f80317113"
  },
  {
@@ -35764,7 +36360,7 @@
   "overture_id": "89cd3b52-2fd8-4d0f-9eb0-8f96ecd6b622",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "SENA GÜZELLİK MERKEZİ",
@@ -35845,7 +36441,7 @@
   "fsq_id": "5249521d11d2bb278cb26a00",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "45eac4d4-2f38-4e8f-8c90-2e98053dfbd1"
  },
  {
@@ -36338,7 +36934,9 @@
   "fsq_id": "608b9d209dfe325b4ed7e655",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "f5e24697-e566-4ce3-9e65-f3212544a007",
+  "alt": "muayenehane"
  },
  {
   "ad": "Sağlık Bulvarı",
@@ -37129,7 +37727,7 @@
   "overture_id": "40b43ffd-45ca-43ee-b76a-951be13aec23",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Soyhan Eczanesi",
@@ -37292,7 +37890,7 @@
   "fsq_id": "5616c70f498e26e1cbb977d1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3eaacb9e-3ecf-4dc2-97ad-1e316a6a4bca",
   "alt": "muayenehane"
  },
@@ -37719,8 +38317,8 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
-  "web": null,
+  "telefon": "(0324) 223 82 33",
+  "web": "http://www.mersinhsm.gov.tr/SubelerBirimler.aspx?BirimID=108&BirimAdi=Toroslar",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -37733,7 +38331,9 @@
   "fsq_id": "54898181498ee91d52274ebb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1929902b-4800-467d-ae6b-88b306436243",
+  "alt": "muayenehane"
  },
  {
   "ad": "TRSM - Toros Devlet Hastanesi Toplum Ruh Sağlığı Merkezi",
@@ -37760,7 +38360,7 @@
   "fsq_id": "56419d2438fa7b0164674906",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "eb97f25b-5501-47f3-9759-c046594a5453",
   "alt": "muayenehane"
  },
@@ -37845,7 +38445,7 @@
   "overture_id": "9c2e09de-bfb4-4d48-9ad9-4a8a10b3c337",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tarkan Ozturk Bmw Hastanesi",
@@ -37874,7 +38474,7 @@
   "overture_id": "25aa80bb-9e1b-4efc-b966-6fd483a8ea38",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tarsus 2 No'lu Aile Sağlığı Merkezi",
@@ -38498,7 +39098,7 @@
   "fsq_id": "632d84084cead7566d8737c8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9956c5e8-7d5f-4f3c-8bc9-4d15a899aed0",
   "alt": "muayenehane"
  },
@@ -40262,7 +40862,7 @@
   "overture_id": "6720424b-906e-4f60-9333-dd3d3ed2f0fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Toroslar Engelli Bakım Merkezi",
@@ -40775,7 +41375,7 @@
   "fsq_id": "53fd9626498e491b20b30a17",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d04c43d7-cb0d-4794-9385-164593c6aaae",
   "alt": "muayenehane"
  },
@@ -40860,7 +41460,7 @@
   "overture_id": "3c04325e-8801-4dcf-98cb-94bd990b75a7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Türk Kızılay - Kan Bağış Birimi",
@@ -41486,7 +42086,7 @@
   "overture_id": "2e1cc9d5-64ee-4ed4-9851-220e9f5e2daa",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dr. Bilal Bulut, Dermatoloji Uzmanı ( Botoks, Dudak dolgusu, Mezoterapi, PRP, İp askı, Mersin)",
@@ -41544,7 +42144,7 @@
   "overture_id": "a90e358a-e81b-4ae0-bc09-a61466fa8fcc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dr. Hasan Kılıç - Çocuk Nöroloji Uzmanı",
@@ -41573,7 +42173,7 @@
   "overture_id": "e662ad4d-5902-4e46-8e64-4820ec06c944",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dr. Hatice Bilkur Öztürk",
@@ -41602,7 +42202,7 @@
   "overture_id": "8157bdd1-dd3d-4265-8932-ea92a9ed824f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dr. Nalan Erden",
@@ -41658,7 +42258,7 @@
   "overture_id": "0fbbf01f-dcfa-4a0f-a3a7-9c19d0a5c374",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dr. Seda Kisi, Anesteziyoloji Ve Reanimasyon",
@@ -41687,7 +42287,7 @@
   "overture_id": "448eef1a-7ca8-4172-9154-f8058cc2598a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzm. Dr. Ulaş Güvenç Kliniği",
@@ -41714,7 +42314,7 @@
   "fsq_id": "6152c61a244df46d064ef57d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "98047c84-851c-4a8c-956b-0f6d2901ce8f",
   "alt": "dermatoloji"
  },
@@ -41801,7 +42401,7 @@
   "overture_id": "07c07ef4-bfad-48f8-b76c-4adeb642303d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Doktor Nalan Deniz",
@@ -41830,7 +42430,7 @@
   "overture_id": "cd540410-3b72-431b-9758-6717236db2e0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Dr. Aybuke Tugce Mustan",
@@ -41859,7 +42459,7 @@
   "overture_id": "29cdfac5-3864-4049-aa9e-1bb524bcddce",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Dr. Hatice Kaleli Babaoğlu",
@@ -41888,7 +42488,7 @@
   "overture_id": "7c755545-7066-452a-9a7c-3cc7472fd6eb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uzman Dr. Psikiyatrist Pervin Erdem",
@@ -42084,7 +42684,7 @@
   "overture_id": "5dc548e6-b034-4cb0-8281-116a310ab376",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Uğur Ortopedi",
@@ -42111,7 +42711,7 @@
   "fsq_id": "520f534211d2dd43371b7880",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5514838e-6005-49f2-b40a-07e9c299632e",
   "alt": "muayenehane"
  },
@@ -42142,7 +42742,7 @@
   "overture_id": "c33c94dd-3046-4793-969d-c3e8b9dcac97",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "VIP Kuzey Odasi",
@@ -43611,7 +44211,9 @@
   "fsq_id": "50b36300e4b0e88f49d1a1a6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "fcace0e2-ca24-4cb6-8b28-23c8cf1f982f",
+  "alt": "muayenehane"
  },
  {
   "ad": "Yetişkin Kan Alma",
@@ -44451,7 +45053,7 @@
   "overture_id": "843cd5cb-ab6c-4248-9c5e-4d0caab03c5d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "askimin kalbinde",
@@ -44966,7 +45568,7 @@
   "overture_id": "7ea69eb8-ebf2-4beb-a38d-e9aa4fdd756f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "dermalesya güzellik merkezi",
@@ -45452,7 +46054,7 @@
   "fsq_id": "55bd21fe498e08d9c9ed9683",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "097b587c-6563-48c5-a2e3-117dd1d8092a",
   "alt": "muayenehane"
  },
@@ -45591,7 +46193,7 @@
   "overture_id": "26fa7737-805f-492d-bc5a-c586d6e0ea29",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "dr.ismeterat",
@@ -45620,7 +46222,7 @@
   "overture_id": "99758776-1db4-4464-a54b-4cef532f7488",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "dr.selahattin palamut bakim merkezi",
@@ -45676,7 +46278,7 @@
   "overture_id": "280dda71-63a8-4dc1-a12b-8e5124e8f536",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "dryusufaraz",
@@ -46033,7 +46635,7 @@
   "overture_id": "e6f2485e-fbb9-4201-8c35-922173a1c3ab",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "fizyotip Mezitli",
@@ -46870,7 +47472,7 @@
   "fsq_id": "543cc370498eaf92feaa4407",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "dec97b3e-a663-4fc8-bd0b-857c19ce0d4f",
   "alt": "muayenehane"
  },
@@ -48636,7 +49238,7 @@
   "overture_id": "45fe8b49-597b-4a37-bf74-6fee9ddba056",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "meski merkez su analiz laboratuarı",
@@ -49104,7 +49706,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d104941735"
   ],
-  "adres": null,
+  "adres": "İstiklal Cd. No:91/B, Akdeniz",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -49122,7 +49724,9 @@
   "fsq_id": "51f20956498ebfe522f3ab09",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "8a707d5b-c803-4f2d-b353-9468cc14c8a0",
+  "alt": "muayenehane"
  },
  {
   "ad": "olba med hastanesi",
@@ -49367,7 +49971,7 @@
   "overture_id": "04cf9907-bb48-4e36-8f69-436d24b9b887",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "petmania veteriner",
@@ -50503,7 +51107,7 @@
   "overture_id": "2325bb94-4e38-4d1e-a5a9-f295dece2b8c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "ÇAmlibel AİLe SaĞLiĞI Merkezİ",
@@ -50532,7 +51136,7 @@
   "overture_id": "ec0751c7-4fae-4586-bf70-2dfc19dd472f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çaba Psikolog",
@@ -51427,7 +52031,8 @@
   "fsq_id": "67a939c0028ebf5aa3c9e6b4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "7fa30411-3d1e-4003-a51e-ac0f9e7ef61e"
  },
  {
   "ad": "Ömer Sayar Eczanesi",
@@ -51543,7 +52148,7 @@
   "overture_id": "8e9bb9da-3e28-4935-8c28-2b0b73927681",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özden Sağlıklı Yaşam Kulübü",
@@ -51599,7 +52204,7 @@
   "overture_id": "c402b139-3c75-40f9-a30e-e5e00fa42bc7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Acıbadem Adana Hastanesi",
@@ -51815,7 +52420,7 @@
   "fsq_id": "56e9ae1f498e373968035f7c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "03a33a8c-35ef-46c0-a603-0cad2adbec4a",
   "alt": "muayenehane"
  },
@@ -51871,7 +52476,7 @@
   "fsq_id": "53b103b6498eec2a46ceed83",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7881a998-142f-4ba9-b98c-b37749f67db4",
   "alt": "muayenehane"
  },
@@ -52010,7 +52615,7 @@
   "overture_id": "72228ba6-9b74-4de4-860d-4554440602d4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Duygu Tıp Merkezi",
@@ -52227,7 +52832,7 @@
   "fsq_id": "5029f32de4b0075a193a9bf9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "52361ece-f1c3-475d-abc5-12417c8d75d0"
  },
  {
@@ -52583,7 +53188,36 @@
   "overture_id": "0ec550d7-64b5-4b79-9f3d-0e7c3fbbdbbb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Özel Kızkalesi Sağlık Kabini",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Silifke bulvarı no:45/B, Erdemli",
+  "il": null,
+  "ilce": "Erdemli",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.462703704833984,
+  "lng": 34.14320373535156,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.462703704833984,34.14320373535156",
+  "yandex_url": "https://yandex.com/maps/?text=Özel Kızkalesi Sağlık Kabini&ll=34.14320373535156%2C36.462703704833984&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "542a9aad-05d8-45ec-b23f-61636b0fd7da",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Medline Adana Hastanesi",
@@ -52691,7 +53325,7 @@
   "fsq_id": "5db2a2618e95000008a8516c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "526fbe08-3aa0-4be0-b93a-1b51304167f8",
   "alt": "muayenehane"
  },
@@ -52750,7 +53384,7 @@
   "overture_id": "fc36ee9d-7446-4063-8533-c00547fa3eaa",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Mersin Fizyotıp Fizik Tedavi ve Rehabilitasyon Merkezi",
@@ -52941,7 +53575,7 @@
   "overture_id": "f0dfe0c0-91d6-4d89-a518-2f24c00a0e54",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Mersin Odak Patoloji Ve Sitoloji Laboratuari",
@@ -53159,7 +53793,7 @@
   "overture_id": "f9c59552-f44e-4680-87b5-3a45e90fd80d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Olbamed Hastanesi Fizik Tedavi Ünitesi",
@@ -53432,7 +54066,7 @@
   "overture_id": "f96a6665-e093-4678-a715-5717e3e364b3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Tarsus Maya Göz Merkezi",
@@ -53732,7 +54366,7 @@
   "overture_id": "56fb0d1d-2971-4b26-bb63-b7074c6594eb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel yeni doğuş diş laboratuvar",
@@ -53761,7 +54395,7 @@
   "overture_id": "5a073b1e-a2bb-4436-a9c0-68ceac1b15c8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Ömer Sayar Hastanesi",
@@ -54142,7 +54776,7 @@
   "overture_id": "d0ef9f3e-b002-41a0-8460-eafce2d4dc6e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özgür Yaşam Fiziktedavi",
@@ -54277,7 +54911,9 @@
   "fsq_id": "5aaa64dd16fa0470cf8c32ab",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "91990ae2-9569-4859-b81f-3022c125bafa",
+  "alt": "muayenehane"
  },
  {
   "ad": "Özsa Sağlık Hizmetleri",
@@ -54331,7 +54967,9 @@
   "fsq_id": "52170ed711d22f7a2683d349",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "eac3abed-3f0c-45e6-bdb6-a84370256c65",
+  "alt": "muayenehane"
  },
  {
   "ad": "Ülkü Ünlü Vetetiner Klinik",
@@ -54412,7 +55050,7 @@
   "fsq_id": "54ace65a498ea4e6cff53a56",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b5fc5c91-2876-48a6-aacb-77613ff36f6f",
   "alt": "muayenehane"
  },
@@ -54443,7 +55081,7 @@
   "overture_id": "9a7b31a2-d601-402e-b816-cd2876415c64",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Üç-El Medikal",
@@ -54686,7 +55324,7 @@
   "fsq_id": "5461db3b498e61eb8d9c4e39",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c50f909a-7822-467c-bf6a-4e39062bdc43",
   "alt": "muayenehane"
  },
@@ -54850,7 +55488,7 @@
   "fsq_id": "50fe31e5e4b08ca150b4a00f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "42e0fbb0-1b27-4681-83a6-d2594630e6d0",
   "alt": "muayenehane"
  },
@@ -55016,7 +55654,7 @@
   "overture_id": "2ab0c8a3-994a-432e-803f-308d24e97d5f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İCE medikal",
@@ -55259,7 +55897,7 @@
   "fsq_id": "55d6fb00498e2fa7c0c54d67",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b41a63c0-94c4-42f5-95b5-00892efa6bb3",
   "alt": "muayenehane"
  },
@@ -55562,6 +56200,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Şahmeran Sağlık Kabini",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "2679. Sokak, Tarsus",
+  "il": null,
+  "ilce": "Tarsus",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.instagram.com/sahmeransaglikkabini?igsh=NjBndXh4dmUzb2l6",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.94698715209961,
+  "lng": 34.88482666015625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.94698715209961,34.88482666015625",
+  "yandex_url": "https://yandex.com/maps/?text=Şahmeran Sağlık Kabini&ll=34.88482666015625%2C36.94698715209961&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f7baf396-bb60-4c8e-912f-9b1368b33105",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Şehir Hastanesi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -55669,7 +56336,7 @@
   "overture_id": "a7673a38-be5e-4dce-b0b6-5411263f3154",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Şelale Aile  Sağlığı Merkezi",
@@ -55860,7 +56527,7 @@
   "overture_id": "bbf5665c-65a7-471a-a33e-558f6b8d283f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "şahman eczanesi",
@@ -55968,7 +56635,9 @@
   "fsq_id": "53c5506c498eda2c5c3e4de4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "63f5d863-2435-4dbc-a7e9-fccbacd3780a",
+  "alt": "muayenehane"
  },
  {
   "ad": "şule eczanesi",
@@ -56027,6 +56696,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "اخصائي الجراحة التجميلية الدكتور كنعان قصاب",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Mezitli Sanayi Kooperatif, 33200, Atatürk, Mezitli, Mersin, Türkiye, Mezitli",
+  "il": null,
+  "ilce": "Mezitli",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.76132583618164,
+  "lng": 34.541725158691406,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.76132583618164,34.541725158691406",
+  "yandex_url": "https://yandex.com/maps/?text=اخصائي الجراحة التجميلية الدكتور كنعان قصاب&ll=34.541725158691406%2C36.76132583618164&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d59c3198-60cb-4344-acbe-f221a7cabba9",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "مركز دوغان للأطراف الصناعية تركيا",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -56054,5 +56752,34 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "مركز دوغان للأطراف الصناعية تركيا",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "5026 Sk, Akdeniz",
+  "il": null,
+  "ilce": "Akdeniz",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.doganortopedimedikal.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 36.80795669555664,
+  "lng": 34.62306594848633,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=36.80795669555664,34.62306594848633",
+  "yandex_url": "https://yandex.com/maps/?text=مركز دوغان للأطراف الصناعية تركيا&ll=34.62306594848633%2C36.80795669555664&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "53e00973-51f0-48b9-8be0-ff7c39aaf369",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  }
 ]

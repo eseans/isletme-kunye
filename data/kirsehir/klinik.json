@@ -350,7 +350,7 @@
   "overture_id": "bf77e805-4bea-4f39-8b9b-adba8f35c864",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ahi Evran Aile Sağlık Merkezi",
@@ -512,7 +512,7 @@
   "fsq_id": "50aa8241e4b04d8995bceb10",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "78e16e47-b5fc-416b-b1ee-465d5cc97b1d",
   "alt": "muayenehane"
  },
@@ -623,7 +623,7 @@
   "fsq_id": "58b405abbbec661b46fa148c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "95345fad-3f0e-4d8e-a10f-c29688402c3f",
   "alt": "muayenehane"
  },
@@ -1111,7 +1111,7 @@
   "fsq_id": "533bfec0498e4ec59f482308",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "718f9f9c-0fa1-45f0-b44d-585159f044eb",
   "alt": "muayenehane"
  },
@@ -1196,7 +1196,7 @@
   "overture_id": "1a7c8670-d041-4117-89bc-d81c82377ed0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Boztepe Acil Sağlık Hizmetleri İstasyonu",
@@ -1554,7 +1554,7 @@
   "overture_id": "eccf6360-96f8-40b0-a0d8-218a5ff4fd75",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dr.Deniz Akpınar Ofisi",
@@ -2042,7 +2042,7 @@
   "overture_id": "fac060f7-1acf-4ce0-9697-7d87c887159a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hacettepe Hastane",
@@ -2393,7 +2393,7 @@
   "fsq_id": "5be18f60031320002cfd0350",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2923ff28-520a-433f-8678-971bbfe42e0e",
   "alt": "muayenehane"
  },
@@ -2801,7 +2801,7 @@
   "fsq_id": "579e4278498e7f917bb037e9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5c6115c3-a020-404a-8753-225ada98d892",
   "alt": "muayenehane"
  },
@@ -3264,7 +3264,7 @@
   "overture_id": "77d047bb-a2d9-4d74-8330-e57556e2a744",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kırşehir Eğitim Merkezi Araştırma Hastanesi",
@@ -3780,6 +3780,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Mucur Aile Sağlık Mrk.",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "Enver Paşa Cd. No:573, Mucur",
+  "il": null,
+  "ilce": "Mucur",
+  "mahalle": null,
+  "telefon": "(0386) 812 48 40",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.064998626708984,
+  "lng": 34.37697219848633,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.064998626708984,34.37697219848633",
+  "yandex_url": "https://yandex.com/maps/?text=Mucur Aile Sağlık Mrk.&ll=34.37697219848633%2C39.064998626708984&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6be719cb-fee2-4ebc-a88e-c6a65f6e1769",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Mucur Devlet Hastanesi",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -4022,7 +4051,7 @@
   "overture_id": "3ec38d45-17de-445b-a594-9e5a4315dcaf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ortaköy Devlet Hastanesi Acil Servis",
@@ -4212,6 +4241,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Polat Yiğit",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "1443. Cadde 25B, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://www.drpolatyigit.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.13261795043945,
+  "lng": 33.723602294921875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.13261795043945,33.723602294921875",
+  "yandex_url": "https://yandex.com/maps/?text=Polat Yiğit&ll=33.723602294921875%2C39.13261795043945&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "4640539a-6c1f-444a-b046-0a0da8d49dfc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Prof. Dr. Kemal Akışık Muayenehane",
@@ -5053,7 +5111,7 @@
   "overture_id": "e188b09e-b1c7-41f8-a953-16b924503041",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yavuz Selim Kemik Hastahanesi Acil Servis",
@@ -5191,6 +5249,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Yunus Emre Aile Sağlığı Merkezi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "61. Sk. No:1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0386) 212 40 06",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.14659118652344,
+  "lng": 34.168331146240234,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.14659118652344,34.168331146240234",
+  "yandex_url": "https://yandex.com/maps/?text=Yunus Emre Aile Sağlığı Merkezi&ll=34.168331146240234%2C39.14659118652344&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1380d5f6-5203-42da-8895-d535ef745978",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "ahi evran hastanesi mr",
   "sektor": "klinik",
   "kategori": "klinik",
@@ -5242,7 +5329,9 @@
   "fsq_id": "52525c5c11d2e7976a69596c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "09dc33ec-ba55-4414-a5e7-d9ff68da794b",
+  "alt": "muayenehane"
  },
  {
   "ad": "ameliyathane",
@@ -5512,7 +5601,7 @@
   "fsq_id": "542bf4a0498eeffb1e6afe57",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "28634953-990c-4cfd-bb7b-96ddede5726f",
   "alt": "muayenehane"
  },
@@ -6108,7 +6197,7 @@
   "fsq_id": "4ffd2f38e4b0bbe42c5da7f8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3be00fe2-a710-4fb4-8126-69b5a4bc1d92",
   "alt": "muayenehane"
  },

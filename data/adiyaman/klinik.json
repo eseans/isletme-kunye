@@ -1295,7 +1295,7 @@
   "overture_id": "d5ee8177-bad9-41f5-89a8-ab7f6ce59f47",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Adıyaman Araştıma",
@@ -2461,7 +2461,7 @@
   "overture_id": "f3d679d1-c390-4124-80c8-46d9cd8b5298",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Altınşehir Ağız ve Diş Sağlığı Polikliniği",
@@ -2490,7 +2490,7 @@
   "overture_id": "6ed51f10-ee0a-4d25-b91c-9c8d93c7ce7f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Altınşehir Sağlık Ocağı",
@@ -2517,7 +2517,7 @@
   "fsq_id": "512b56b8e4b0197102e30cb8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4751f737-d335-403a-96a9-27c8da8ec63e",
   "alt": "muayenehane"
  },
@@ -2683,7 +2683,7 @@
   "overture_id": "7192b1ca-f9d1-4a05-90ba-0df2bc4da9df",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aydaş A.Ş",
@@ -2818,7 +2818,9 @@
   "fsq_id": "52667254498ef0312d0f6f57",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "6f8b4b98-16b9-4bb0-b97c-416836a482b3",
+  "alt": "muayenehane"
  },
  {
   "ad": "Besni 112",
@@ -3414,7 +3416,7 @@
   "overture_id": "8138c0e1-9341-4f76-97b2-a39bbf417918",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Cendere OSGB",
@@ -3441,7 +3443,7 @@
   "fsq_id": "566adfd9498e0ea3a3cb8f3c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "356fd848-f838-440e-a892-91f3d98e37d6",
   "alt": "muayenehane"
  },
@@ -3687,6 +3689,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Doğan Tanriverdi",
+  "sektor": "klinik",
+  "kategori": "klinik",
+  "alt": "muayenehane",
+  "hizmet_ipuclari": [
+   "doctors_office"
+  ],
+  "adres": "703. Sokak 12",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.761356353759766,
+  "lng": 38.27151870727539,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.761356353759766,38.27151870727539",
+  "yandex_url": "https://yandex.com/maps/?text=Doğan Tanriverdi&ll=38.27151870727539%2C37.761356353759766&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "1ff47a1a-cf38-4c3e-84a1-94b754b09f80",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doğanşehir Gövdeli Asm",
@@ -4126,7 +4157,7 @@
   "overture_id": "6ffa5044-6d43-4061-b7a2-ee021774f36c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://esdentgold.com.tr/wp-content/uploads/2023/12/cropped-favicon-2.png"
  },
  {
@@ -4209,7 +4240,8 @@
   "fsq_id": "5c7128c1646e38002cb73e28",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "b3475abc-24a7-4ed0-a7df-35eda8333e8e"
  },
  {
   "ad": "Fizyomed Adıyaman",
@@ -4223,7 +4255,7 @@
   "ilce": null,
   "mahalle": null,
   "telefon": null,
-  "web": null,
+  "web": "http://www.instagram.com/fizyomed.adiyaman",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -4236,7 +4268,8 @@
   "fsq_id": "60d08143dbc9365fec8a8133",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "42854111-30f4-4f5a-865b-890a0aa8b05c"
  },
  {
   "ad": "Fresenius Medical Care",
@@ -4778,7 +4811,7 @@
   "overture_id": "31f56446-f7ea-48c3-beb0-6d6c10e83858",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Göçeri Devlet Hastanesi Acil Servis",
@@ -4834,7 +4867,7 @@
   "overture_id": "e9a85cae-41d7-4759-ba95-a0ef2f80fe69",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hasatane",
@@ -5140,11 +5173,11 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d104941735"
   ],
-  "adres": "Fırat Mahallesi",
+  "adres": "Fırat Mh. Hüseyin Fehmi Fırat Blv. Pk:02400 Kahta/adıyaman, Kahta",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0416) 725 50 80",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -5158,7 +5191,9 @@
   "fsq_id": "54816228498e904ff130ba3a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "23b37507-9bae-48cb-9257-efd72d8e5613",
+  "alt": "muayenehane"
  },
  {
   "ad": "Kahta 1 Nolu Asm",
@@ -5403,7 +5438,7 @@
   "overture_id": "597a8f41-866f-4595-bd91-3b88b598c91a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kahta Devlet Hastanesi Yenidoğan Yoğun Bakım",
@@ -5703,7 +5738,7 @@
   "overture_id": "dcb177bd-46f4-433c-9840-840bfb4442e4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MG Kulak İşitme Cihazları",
@@ -5840,7 +5875,7 @@
   "overture_id": "7b225bb1-5c4a-40ea-8965-82c88e24af26",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Medlife",
@@ -5923,7 +5958,7 @@
   "overture_id": "16beedf7-1213-496f-8adb-78b905507a30",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Metin Çalışır Dişeti Uzmanı",
@@ -6087,7 +6122,7 @@
   "overture_id": "a05fc147-ad02-4acd-830e-29c4ac9c5971",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op.Dr.Gülfer Ergün Klinik",
@@ -6116,7 +6151,7 @@
   "overture_id": "be7fef47-1cb8-4266-a453-21d4c1ccd693",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Op.dr.mehmet Salıcı Muayenesi",
@@ -6360,7 +6395,7 @@
   "fsq_id": "5d3037316a927a0008d400b9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a5c9b4b8-1aa1-44ce-8edd-3827c6ba03d4"
  },
  {
@@ -6444,7 +6479,7 @@
   "overture_id": "6014b605-1537-41c1-8633-c1cd977bdc8a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Samsat Devlet Hastanesi",
@@ -6879,7 +6914,7 @@
   "overture_id": "3d7cb053-f7cb-4b8f-8084-ff890c46aa14",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Türk Kızılayı (1868)",
@@ -7043,7 +7078,7 @@
   "overture_id": "19a65f21-5f62-41d1-9b68-adda9bc8ad03",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yasemin Eczanesi",
@@ -7234,7 +7269,7 @@
   "overture_id": "ea5129cc-4a14-49bc-b699-0aaf05360795",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yonca Özel Eğitim Ve Rehabilitasyon Merkezi",
@@ -7614,7 +7649,7 @@
   "overture_id": "33aa0606-d21d-4c18-9957-e27a922c7787",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "celikhandh",
@@ -8480,7 +8515,7 @@
   "fsq_id": "4eae7a4cf7906795c41d00a2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "a8de3c4a-91bd-45dc-aa6a-b3fa55a81c64",
   "alt": "muayenehane"
  },

@@ -137,7 +137,7 @@
   "overture_id": "2d6cbfe1-716e-4098-b9f0-2e6f1d1d6112",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "20. Cadde Dans Okulu",
@@ -164,7 +164,9 @@
   "fsq_id": "56b8d9e3498ea44625d135ee",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "2a3298d2-05b4-4494-a1a1-483dec7051f2",
+  "alt": "dans"
  },
  {
   "ad": "405'in dibi",
@@ -218,7 +220,9 @@
   "fsq_id": "651d392e1d1d7e18966891d7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ebc7e94b-7709-4f97-81c7-49c58d231f77",
+  "alt": "surucu-kursu"
  },
  {
   "ad": "Akademi Surucu Kursu",
@@ -247,7 +251,7 @@
   "overture_id": "7404143c-2ac2-4c17-97e3-857fbed6a49a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akademiden Dans Stüdyosu",
@@ -277,6 +281,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "Akademiden Dans Stüdyosu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dans",
+  "hizmet_ipuclari": [
+   "dance_studio"
+  ],
+  "adres": "Madlen, 884. Sokak 11/B, Pamukkale",
+  "il": null,
+  "ilce": "Pamukkale",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.772361755371094,
+  "lng": 29.087003707885742,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.772361755371094,29.087003707885742",
+  "yandex_url": "https://yandex.com/maps/?text=Akademiden Dans Stüdyosu&ll=29.087003707885742%2C37.772361755371094&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ae47ee96-9e33-4689-b209-15830a73d9fc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akademi̇k Bati Di̇lleri̇",
@@ -332,7 +365,7 @@
   "overture_id": "0c533135-aadf-49e0-ad21-c0f739c6c064",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Alfa Kişisel Gelişim Kursu",
@@ -359,8 +392,8 @@
   "fsq_id": "59d5e35f59c4230178d0c7a0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
-  "overture_id": "ceb613a9-82df-4821-99a2-bd1c3de35456",
+  "son_gorulme": "2026-12-22",
+  "overture_id": "a2926e41-5def-4c3e-87df-85368d8f5730",
   "alt": "dil-kursu"
  },
  {
@@ -395,7 +428,7 @@
   "overture_id": "5ed456f1-c870-4aa9-82b7-19b306de47a6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://cdn.americanlife.com.tr/wp-content/uploads/2024/10/logo-500px.jpg"
  },
  {
@@ -425,7 +458,7 @@
   "overture_id": "45121c28-663c-433b-95e3-42e9926a78f3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Asil Sürücü Kursu",
@@ -452,7 +485,9 @@
   "fsq_id": "50533affe4b0e95b0db9c49e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "8c0f8349-f394-4c20-bf82-4468474b8d4d",
+  "alt": "surucu-kursu"
  },
  {
   "ad": "Asya Sürücü Kursu",
@@ -486,7 +521,7 @@
   "overture_id": "06974d79-c82b-48e7-8f73-e711eb056141",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ata Sürücü Kursu",
@@ -652,7 +687,7 @@
   "overture_id": "f46791ba-f33e-4b7f-b894-bc3c7a6cbed7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Bemar Kariyer & British Town Dil Okulları",
@@ -713,8 +748,37 @@
   "overture_id": "25233a7d-c6b1-4a7e-9fc9-4cdc279511f6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://framerusercontent.com/images/DMuK03yAJtSW8RX7ecyUtDp0s.png"
+ },
+ {
+  "ad": "Buldan Özel Öğretim Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Gönül Cd. No:28, Buldan",
+  "il": null,
+  "ilce": "Buldan",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.04481887817383,
+  "lng": 28.834836959838867,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.04481887817383,28.834836959838867",
+  "yandex_url": "https://yandex.com/maps/?text=Buldan Özel Öğretim Kursu&ll=28.834836959838867%2C38.04481887817383&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "d87620fc-b12a-48cd-825d-f7fd14b00669",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Cambridge Language Centre",
@@ -743,7 +807,7 @@
   "overture_id": "be846e67-2de7-42ed-9086-6a930aa0976f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Cankurtaran Sürücü Kursu",
@@ -855,7 +919,7 @@
   "fsq_id": "5e5c36e236dfe400082df6e1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "772c261a-8e5d-49ab-8319-c35e82674cbd",
   "alt": "muzik"
  },
@@ -889,7 +953,7 @@
   "fsq_id": "56161d3a498ec3fc649e6d0c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "logo": "https://amerikankultur.com/assets/images/Akdlogo.png",
   "overture_id": "46690484-f2e0-4646-9bab-c14582b815bc",
   "alt": "dil-kursu"
@@ -951,7 +1015,7 @@
   "fsq_id": "505ae792e4b08096cad7599f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b93b4732-6b34-47c6-9a74-f16af8b10337",
   "alt": "muzik"
  },
@@ -982,7 +1046,7 @@
   "overture_id": "ac88b3f9-804e-4ed8-bd0b-fcf9bd5060e6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denizli Dans",
@@ -1014,7 +1078,7 @@
   "fsq_id": "5bcdc67bde3bbf002dc6a3cf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "301f6732-56c1-4032-887a-1ad50f4c83f0",
   "alt": "dans"
  },
@@ -1099,7 +1163,7 @@
   "overture_id": "c72b85cb-9e12-45de-876a-e0eadd9b7935",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denizli Eski Tekel Deposu",
@@ -1262,7 +1326,9 @@
   "fsq_id": "5a8c9de6b1538e2820f62d9d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "9c536ccc-75ef-47b1-bd2e-a287fc7b9191",
+  "alt": "surucu-kursu"
  },
  {
   "ad": "Denizli Seçkin Sürücü Kursu",
@@ -1291,7 +1357,7 @@
   "overture_id": "53d352f0-3c2c-4d0a-b44b-e492d96ae474",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denizli Sürücü Kursu",
@@ -1319,6 +1385,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Denizli TAC Yabancı Dil Kursu",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "dil-kursu",
+  "hizmet_ipuclari": [
+   "language_school"
+  ],
+  "adres": "28. Sk. No:17 AA, Merkezefendi",
+  "il": null,
+  "ilce": "Merkezefendi",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://denizliyabancidilkursu.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.758026123046875,
+  "lng": 29.0421199798584,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.758026123046875,29.0421199798584",
+  "yandex_url": "https://yandex.com/maps/?text=Denizli TAC Yabancı Dil Kursu&ll=29.0421199798584%2C37.758026123046875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0ee9ffe3-fa64-4d65-8faa-7cf646ab2a31",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Denizli Yüzme Külübü İrtibat Birosu",
@@ -1465,7 +1560,7 @@
   "fsq_id": "634162e43bd242323267de0b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "32509038-a456-4c0c-addc-a1cd7c44ae8f",
   "alt": "dans"
  },
@@ -1548,7 +1643,9 @@
   "fsq_id": "58fdb24a9deb7d03111dafad",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "0ac9d71c-6d6b-4b84-928a-8f840c54012c",
+  "alt": "muzik"
  },
  {
   "ad": "Do Re Mi Müzik ve Bale Kursu",
@@ -1577,7 +1674,7 @@
   "overture_id": "fd6f2c61-4dd4-4a9c-b6f3-669dcb36fea4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dolphin Academy Yüzme Havuzu",
@@ -1659,7 +1756,7 @@
   "fsq_id": "514c8659e4b046ee8ecaeef1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4a4b80a9-60b6-4496-95d5-d68ae7b415b1",
   "alt": "surucu-kursu"
  },
@@ -1744,7 +1841,7 @@
   "overture_id": "ce95b916-5ae2-4766-b5fa-b7a6be27dde8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "EPA | Kampüs Şubesi",
@@ -1864,7 +1961,7 @@
   "overture_id": "028ececa-40b8-4994-82d1-fb021c8c0083",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eduspire Education | Denizli Yurtdışı Eğitim Danışmanlığı ve VIP İngilizce Özel Ders",
@@ -1893,7 +1990,7 @@
   "overture_id": "3f694a92-ab94-494e-903e-ff60d32a18cb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eglence",
@@ -2003,7 +2100,7 @@
   "overture_id": "0b3d1245-7075-4511-8845-61120b8d05fd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "English Office",
@@ -2030,7 +2127,7 @@
   "fsq_id": "51a200a6498e6dbb46016ad4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "763660c8-aa9d-4715-a5fd-1109bec737a3",
   "alt": "dil-kursu"
  },
@@ -2059,7 +2156,7 @@
   "fsq_id": "5d1b63146d22da002fb15af9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d7c5f62c-f794-4f57-8e55-299f91122e69",
   "alt": "dil-kursu"
  },
@@ -2117,7 +2214,7 @@
   "overture_id": "c86c8bac-b39b-4a4f-b016-d634a0aff4d6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Erol Çifçi Müzik Akademisi",
@@ -2146,7 +2243,7 @@
   "overture_id": "f9ae535f-18e2-420c-9f24-6d608d8a2866",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Etefennili English Schools",
@@ -2256,7 +2353,7 @@
   "overture_id": "451c7081-c5cf-4a6c-89b6-1d619ef1fe53",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gugu Art",
@@ -2312,7 +2409,7 @@
   "fsq_id": "51404f59e4b0663157569ac1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b615fde9-e72f-4b4b-8835-d2293c55e615",
   "alt": "surucu-kursu"
  },
@@ -2375,7 +2472,7 @@
   "overture_id": "ddaba0dd-76bf-49a8-90ab-4dc987539305",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.guvensurucukursu.com.tr/wp-content/uploads/2026/10/cropped-favicon512x512-180x180.png"
  },
  {
@@ -2406,6 +2503,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Hatice çerkesli",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "çakmak mah. 127 sok. Musa çvş. apt. merkezefendi, Merkezefendi",
+  "il": null,
+  "ilce": "Merkezefendi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.78924560546875,
+  "lng": 29.014015197753906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.78924560546875,29.014015197753906",
+  "yandex_url": "https://yandex.com/maps/?text=Hatice çerkesli&ll=29.014015197753906%2C37.78924560546875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "a359ed17-27c7-4705-b374-1b765aa7e80a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Hayat Müzik Evi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -2430,7 +2556,7 @@
   "fsq_id": "4fe982cce4b0f2679d95e225",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "66979df3-f5cd-427f-afb1-d935cb65c6db",
   "alt": "muzik"
  },
@@ -2447,7 +2573,7 @@
   "ilce": "Merkezefendi",
   "mahalle": null,
   "telefon": "(0258) 211 17 87",
-  "web": null,
+  "web": "http://www.hayatmuzikevi.com/",
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
@@ -2461,7 +2587,7 @@
   "overture_id": "98b85c5b-53f2-4442-8a38-e4465a50a2a2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Helen Doron Early English (Buldan)",
@@ -2542,7 +2668,7 @@
   "fsq_id": "591abdc135d3fc28e86725d8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "62518d11-c0a4-444c-ac55-724f43b89b15",
   "alt": "surucu-kursu"
  },
@@ -2571,7 +2697,7 @@
   "fsq_id": "524314af11d2ac88727ef890",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cc9befd7-d824-4ef5-9b52-4b15773be26a",
   "alt": "surucu-kursu"
  },
@@ -2634,7 +2760,7 @@
   "overture_id": "bd78375b-d1e5-4db2-b3ef-f5b468ee37d2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kaleici Surucu Kursu",
@@ -2663,7 +2789,7 @@
   "overture_id": "3744d604-5daf-457a-ae90-0cef38a58883",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kaleici Surucu Kursu Direksiyon Egitim Alani",
@@ -2692,7 +2818,7 @@
   "overture_id": "3047d469-96bb-4a80-b234-85e1845844ab",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karacasu Sürücü Kursu",
@@ -2748,7 +2874,7 @@
   "overture_id": "17530ab2-ea00-4c2c-84ac-1f807d809db4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Karekalem Dil",
@@ -2775,7 +2901,7 @@
   "fsq_id": "59d0a7d94f0e580a9b5d7fc9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "daa712ba-6767-4273-a941-d29ca6265eb3",
   "alt": "dil-kursu"
  },
@@ -2833,7 +2959,7 @@
   "overture_id": "a84c12d6-b20e-4ebe-8037-b8dcd46daaf2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Laodikya Dans Merkezi",
@@ -2887,7 +3013,9 @@
   "fsq_id": "522d956a11d25e984cf47c6f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "086e386f-b6b9-4799-9ddd-2f32b16215fd",
+  "alt": "dans"
  },
  {
   "ad": "Lider Sürücü Kursu",
@@ -2916,7 +3044,7 @@
   "overture_id": "fc9a84f0-5938-4b56-9b6f-0430ef44d214",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Lider Sürücü Kursu Direksiyon Sınav Alanı",
@@ -3004,7 +3132,7 @@
   "overture_id": "bf3e17ea-af98-47e5-953f-3c7c6c40935e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://static.wixstatic.com/media/3d1967_373e8094a14b484f8b34694112541ede%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/3d1967_373e8094a14b484f8b34694112541ede%7Emv2.png"
  },
  {
@@ -3115,7 +3243,7 @@
   "overture_id": "2a08070d-4c76-4701-873c-612189157348",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mine & Serkan",
@@ -3144,7 +3272,7 @@
   "overture_id": "9845f88f-2c4b-4f4a-9802-2ad03cda87c4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mini Kampüs Çoçuk Klübü",
@@ -3172,6 +3300,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Ms. Supcin Egitim Danismanlik",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "Yunus Emre Cd. No:29, Merkezefendi",
+  "il": null,
+  "ilce": "Merkezefendi",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.78273010253906,
+  "lng": 29.03327178955078,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.78273010253906,29.03327178955078",
+  "yandex_url": "https://yandex.com/maps/?text=Ms. Supcin Egitim Danismanlik&ll=29.03327178955078%2C37.78273010253906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "080626e9-3d6d-4f3b-80aa-8d3e4a2e4739",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Müzik Eğitimi Anabilim Dalı",
@@ -3205,7 +3362,7 @@
   "fsq_id": "4f43b933003939486b99d471",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "06a57319-9163-45c3-a16a-aa8fe9d60835",
   "alt": "muzik"
  },
@@ -3267,6 +3424,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Nry DaniŞManlik Merkezİ",
+  "sektor": "egitim-kurs",
+  "kategori": "egitim-kurs",
+  "alt": "etut",
+  "hizmet_ipuclari": [
+   "tutoring_service"
+  ],
+  "adres": "719 Sk Albayrak Suit Apt Kat: 1 D: 6, Merkezefendi",
+  "il": null,
+  "ilce": "Merkezefendi",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://nrykocluk.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.78902816772461,
+  "lng": 29.033851623535156,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.78902816772461,29.033851623535156",
+  "yandex_url": "https://yandex.com/maps/?text=Nry DaniŞManlik Merkezİ&ll=29.033851623535156%2C37.78902816772461&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "def15284-1d59-402a-8798-0f05af023540",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Opus Müzik Akademi",
   "sektor": "egitim-kurs",
   "kategori": "egitim-kurs",
@@ -3293,7 +3479,7 @@
   "overture_id": "5e135fd4-74b7-448c-a75f-b72088caf62e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Orkestra Dersliği (124)",
@@ -3377,7 +3563,7 @@
   "overture_id": "99f28369-e8b1-481c-b6ba-60b7cee303fe",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "PAHOY Latin Danslari",
@@ -3516,7 +3702,9 @@
   "fsq_id": "5d9c9beb16de900008206ae9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "e9cf09a0-fc89-4fa1-9365-24c69055fd07",
+  "alt": "dans"
  },
  {
   "ad": "Pahoy - Tuana Dans",
@@ -3545,7 +3733,7 @@
   "overture_id": "d5ca458f-deab-41e0-97ae-35ae764b8221",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Pahoy Dance Studio",
@@ -3572,7 +3760,7 @@
   "fsq_id": "524efba811d21afb71e83488",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fd170aea-0c3a-4bad-9d78-28d9bbb235d5",
   "alt": "dans"
  },
@@ -3684,7 +3872,7 @@
   "overture_id": "65564a4d-b7ee-43cf-aa45-dfbdbadda75f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Piyano Müzik Akademi",
@@ -3794,7 +3982,7 @@
   "overture_id": "de8a40c4-dcd7-4c16-81f2-b99fa7a5edfe",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ritmik Dans",
@@ -3821,7 +4009,7 @@
   "fsq_id": "4f70b57be4b074c929233940",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "ebc90f2c-f212-44d9-8e3b-47a513460bce",
   "alt": "dans"
  },
@@ -3877,7 +4065,7 @@
   "fsq_id": "5ba0bbb344f41900254e7691",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "eab06b64-eaf6-4f4f-8535-3b56924d317c",
   "alt": "dil-kursu"
  },
@@ -3911,7 +4099,7 @@
   "fsq_id": "5c544548a30619002cb73258",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d2d5433c-287b-493b-9750-6f75738f002c",
   "alt": "muzik"
  },
@@ -3940,7 +4128,7 @@
   "fsq_id": "562a40d1498e286559104f22",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3acb4de9-9074-4c3f-919a-4e2ebfe8f04c",
   "alt": "surucu-kursu"
  },
@@ -4110,7 +4298,7 @@
   "overture_id": "cb9f40ec-4e90-4026-b376-d5c0fbe1596e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Saygı Sürücü Kursu",
@@ -4139,7 +4327,7 @@
   "overture_id": "6a5dac31-7b0a-4c89-802e-5857dae51950",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sem Global Language School",
@@ -4166,7 +4354,7 @@
   "fsq_id": "5b45c99ff8cbd4002c07df0a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "601b9b30-8950-4cb5-925d-9232e95579be",
   "alt": "dil-kursu"
  },
@@ -4229,7 +4417,7 @@
   "overture_id": "473be144-63f0-4199-a917-becb2c1c7556",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Seçkin Sürücü",
@@ -4258,7 +4446,7 @@
   "overture_id": "9572b072-2875-41b8-adf7-22bf1e05c7e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sueno Dans Akademisi",
@@ -4393,7 +4581,7 @@
   "fsq_id": "60aa381bcde0554d0772dd1d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "68286471-8584-4d9e-a507-03cb9498dc72",
   "alt": "surucu-kursu"
  },
@@ -4451,7 +4639,7 @@
   "overture_id": "4c929fd5-12f0-41d2-be16-333b6df83220",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "United Language Consulting",
@@ -4535,7 +4723,7 @@
   "overture_id": "a039e8ac-ce1a-43ee-91ee-a9decc36c8a9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Volkan Surucu Kursu",
@@ -4564,7 +4752,7 @@
   "overture_id": "b18addf2-7cde-4fa8-a9b0-420f6410e2f5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Voltaj Müzik Evi",
@@ -4620,7 +4808,7 @@
   "overture_id": "dcecaf47-be1c-4f7e-9dfc-2b41511df228",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "YDS Academy Denizli Şubesi",
@@ -4654,7 +4842,7 @@
   "overture_id": "218b1a1d-062e-4b2a-b5b2-5bcde712ecdc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://ydsacademy.com/wp-content/uploads/2018/05/yds-logo-01-1.png"
  },
  {
@@ -4822,7 +5010,7 @@
   "overture_id": "ddc19c38-0c6c-411e-8000-b744d4838593",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yenişehir Spor Merkezi",
@@ -4849,7 +5037,7 @@
   "fsq_id": "53a83d76498e7784d19bca9d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d7d36f6a-8c09-41ea-9c23-c3612efdd9c2"
  },
  {
@@ -4933,7 +5121,7 @@
   "overture_id": "7387bda6-24b6-47d1-93d1-cebf1d91fd87",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Z.E maT Eğitim Bürosu",
@@ -5026,7 +5214,7 @@
   "overture_id": "c36aad94-b46a-4493-869b-8f4055505591",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Zumbaa",
@@ -5215,7 +5403,7 @@
   "fsq_id": "5d012179c0cacb002c7eaa60",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "37e9c4da-7ad7-45f1-874c-6b92af8604fd",
   "alt": "surucu-kursu"
  },
@@ -5414,7 +5602,7 @@
   "overture_id": "2a241249-12a9-4fb8-84e9-8eae2c4b165c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Denizli Sürücü ve SRC Kursu",
@@ -5495,7 +5683,7 @@
   "fsq_id": "5be0351fe1f0aa002c2d9133",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "387200e7-8eec-4d02-8f18-b7ffc9e63d4f",
   "alt": "surucu-kursu"
  },
@@ -5526,7 +5714,7 @@
   "overture_id": "36f03069-343d-47e7-b40d-3ca9309af49d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel Mavi Tebeşir Eğitim Kurumu",
@@ -5587,7 +5775,7 @@
   "overture_id": "d9b56358-c4dd-40de-b85b-15c1b4f4d7ab",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
   "logo": "https://www.parlamuzikakademisi.com.tr/wp-content/uploads/parla-muzik-akademisi-icon.png"
  },
  {
@@ -5622,7 +5810,7 @@
   "overture_id": "84d319a2-2f65-421e-a62a-30aac05bd49b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özel İleri Dil Kursu",
@@ -5678,7 +5866,7 @@
   "overture_id": "591b57ca-3770-4ba3-a4c7-36e7acfd76ac",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Özçınar Sürücü Kursu",
@@ -5707,7 +5895,7 @@
   "overture_id": "457682c0-b71c-48db-a814-2579705bbd10",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Öğretmenler Odasi",
@@ -5761,7 +5949,7 @@
   "fsq_id": "50c61538e4b0bde4ab0dc233",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6d055e41-8eb9-4080-b94f-abf55d0a0419",
   "alt": "dans"
  },
@@ -5792,7 +5980,7 @@
   "overture_id": "7cd7ebc5-1f86-4370-9abe-c2923436e4e5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İlk Çetin Sürücü Kursu",
@@ -5819,7 +6007,7 @@
   "fsq_id": "52c6f16d498ea5efcc52bbad",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "1ce97c83-5ba3-4a2c-b0e7-1d967e2ffe2c",
   "alt": "surucu-kursu"
  },
@@ -5877,6 +6065,6 @@
   "overture_id": "7233341f-86a7-4689-b214-4f9c5fd368f4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  }
 ]

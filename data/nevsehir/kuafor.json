@@ -132,7 +132,8 @@
   "fsq_id": "5c18e7fd121384002cffdb9e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "0e846a19-1181-441a-9a09-5745d2422c5e"
  },
  {
   "ad": "Ali Baba",
@@ -565,7 +566,8 @@
   "fsq_id": "557ef69d498e430a4fa1794f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d6749b17-c097-4973-bd11-702b76f211e7"
  },
  {
   "ad": "Açelya Erkek Kuaförü",
@@ -621,7 +623,7 @@
   "overture_id": "5d8fe6f3-f4c3-43a6-9eec-ba9a6b1e2612",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Aşir Özcan Hair Saloon",
@@ -634,7 +636,7 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0384) 502 02 01",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -648,7 +650,8 @@
   "fsq_id": "68de3f986fee3b693f707608",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "72251ec9-7712-4254-b7e1-88fbadb42f12"
  },
  {
   "ad": "B&M Berber Muhammed",
@@ -810,7 +813,7 @@
   "fsq_id": "57f635f6498edd73505d5dc0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fbddaafd-799e-4b39-ac0c-eb2d63f63af8",
   "alt": "berber"
  },
@@ -1003,7 +1006,7 @@
   "overture_id": "f5fc1dff-58bf-4100-a61f-81fa92b5ae76",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Barber Doğan (Ledobay)",
@@ -1057,9 +1060,38 @@
   "fsq_id": "5af836d0e97dfb0039363176",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d0cf8082-2424-48e9-b1cf-2839776d0bd1",
   "alt": "berber"
+ },
+ {
+  "ad": "Barber's Club",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": "berber",
+  "hizmet_ipuclari": [
+   "barber"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.64434051513672,
+  "lng": 34.83391189575195,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.64434051513672,34.83391189575195",
+  "yandex_url": "https://yandex.com/maps/?text=Barber's Club&ll=34.83391189575195%2C38.64434051513672&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c364b819-58d1-4eba-b5d2-d8db77fa47f3",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Barber's Shop Alper",
@@ -1143,6 +1175,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Barış Türkmen Hair Artist",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "kapadokya kuaför, Erenler caddesi, Serhat Sk.",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.63567352294922,
+  "lng": 34.73374938964844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.63567352294922,34.73374938964844",
+  "yandex_url": "https://yandex.com/maps/?text=Barış Türkmen Hair Artist&ll=34.73374938964844%2C38.63567352294922&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "a12eff9e-6448-4c72-b9db-d0000144ec55",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Bay & Men Erkek Kuaförü",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -1167,7 +1228,7 @@
   "fsq_id": "5231da20498ef98d2891ed66",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6ddb6869-9e05-411b-a70c-2f1efdbbb89a",
   "alt": "berber"
  },
@@ -1225,7 +1286,7 @@
   "overture_id": "fb492bb5-20af-4af0-9191-ef8e6fb1023f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Başak Güzellik Merkezi",
@@ -1308,7 +1369,7 @@
   "overture_id": "96b370e4-90c8-4784-aebf-f68fa1c9a2bd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Berber Akın",
@@ -1335,7 +1396,7 @@
   "fsq_id": "5b2268778a6f17002cebf7ce",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "adaaf79e-24bd-4c17-8418-2b05f1327e8d",
   "alt": "berber"
  },
@@ -1391,7 +1452,7 @@
   "fsq_id": "5efb7a545c1b990008ffa115",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "df6cdcc2-d658-4328-8b03-9a035e67791c",
   "alt": "berber"
  },
@@ -1852,7 +1913,7 @@
   "fsq_id": "59aee085febf314589e82576",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0cf00c12-291e-4898-97ed-92831d1a7665",
   "alt": "berber"
  },
@@ -1881,7 +1942,7 @@
   "fsq_id": "5a70591942d8c2036ca532f9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "740064a6-95c6-4c28-bd77-8aa61004fa78",
   "alt": "berber"
  },
@@ -1993,7 +2054,7 @@
   "overture_id": "9ed38c59-211b-486f-9122-3798979d0a1f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Birol Erkek Kuaförü",
@@ -2130,7 +2191,7 @@
   "fsq_id": "569f7a5f498e239b63d73dbb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2c8bc37f-e9b7-4db4-bcee-d41fc37b6dfd",
   "alt": "berber"
  },
@@ -2243,7 +2304,7 @@
   "overture_id": "3585bb26-33a7-41ac-8933-94b3a4d8470f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "By Volkan Erkek Kuaförü ve Güzellik Merkezi",
@@ -2270,7 +2331,8 @@
   "fsq_id": "55eea5d3498e36ccff3a3977",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "f0eba14d-4a44-437d-8207-0997da68e898"
  },
  {
   "ad": "Bygürbüz Kuafor",
@@ -2540,7 +2602,7 @@
   "fsq_id": "58b5b630109dfe249452d418",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "64483769-4a5e-446e-b23d-331a4f8ca043",
   "alt": "berber"
  },
@@ -2623,7 +2685,7 @@
   "fsq_id": "596a3ef83c858d0ea79f805f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "75802196-720b-4912-8538-a55a255cb37e"
  },
  {
@@ -2786,7 +2848,7 @@
   "fsq_id": "52471a3911d23c6133ed1af4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "bd81c4f7-011f-4c94-9fdc-0fd572ec59d7",
   "alt": "berber"
  },
@@ -2979,7 +3041,7 @@
   "overture_id": "be7f3c70-bd1e-4204-a6e7-f4ba9a642c7a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Doruk kuafor",
@@ -3006,7 +3068,7 @@
   "fsq_id": "4e639a5e45ddda352a10def3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "dd2bcb17-3e4d-458d-a9c0-cf738fb61327"
  },
  {
@@ -3115,7 +3177,7 @@
   "fsq_id": "60ba3ac832e95e3841b72ee0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "06fdd80d-36b0-45d8-8363-36cb9f499e91"
  },
  {
@@ -3251,7 +3313,7 @@
   "fsq_id": "5808e30438fa370f8145b1f3",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "d6696c8a-b3a0-46d8-9890-bbe12ca1cdb3"
  },
  {
@@ -3307,6 +3369,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Elfida erkek kuaföru",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Zümrüt Sk. No:3, 50140, Acıgöl",
+  "il": null,
+  "ilce": "Acıgöl",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.55039596557617,
+  "lng": 34.50918197631836,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.55039596557617,34.50918197631836",
+  "yandex_url": "https://yandex.com/maps/?text=Elfida erkek kuaföru&ll=34.50918197631836%2C38.55039596557617&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7c60b981-065d-4b18-9755-24c668fffd7a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Elit Berber",
@@ -3478,11 +3569,11 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d110951735"
   ],
-  "adres": null,
+  "adres": "Ragıp Üner Mah. Vefa Küçük Cad. No:72",
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "(0384) 214 30 10",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -3496,7 +3587,8 @@
   "fsq_id": "5666c844498eb724342d9439",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "4b4e5da3-1774-4886-af61-97f651c98593"
  },
  {
   "ad": "Erencan Sac Tasarim & Guzellik Salonu 2",
@@ -3632,7 +3724,8 @@
   "fsq_id": "6a5758c2446d3330f0a06771",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "d384f7b9-1f65-42fa-9f0c-8c833f193f2e"
  },
  {
   "ad": "Etis Bayan Kuaforu",
@@ -3661,7 +3754,7 @@
   "overture_id": "deec56de-6d39-4baa-af55-316b7b51e8b2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Eva Güzellik Salonu",
@@ -3798,7 +3891,7 @@
   "overture_id": "f4af9bfa-42af-450d-9fd5-ee296919ffe1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fatma Güzelliğin Adresi",
@@ -3935,7 +4028,7 @@
   "overture_id": "f09124c3-0357-460f-afe1-1e79cb008953",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Florya Hair Design",
@@ -4286,7 +4379,7 @@
   "fsq_id": "5602a1c2498ec91a5b06a1e6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "36522a58-9c1f-4215-b7af-b5f41f67c66f",
   "alt": "berber"
  },
@@ -4342,7 +4435,8 @@
   "fsq_id": "54832162498eb2675044e2bc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "db4c928d-a127-438e-8844-5b1906a98a89"
  },
  {
   "ad": "Gözde Bayan Kuaförü",
@@ -4592,7 +4686,7 @@
   "overture_id": "5d5fd7e3-0a2c-4845-ba78-738fb0a40654",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hakbir Kuaför",
@@ -4757,6 +4851,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Havalı Bayan Kuaförü",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Cumhuriyet Mahallesi Eski Sanayi Caddesi, Halk Bankası Arkası No:22, Ürgüp",
+  "il": null,
+  "ilce": "Ürgüp",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.63018035888672,
+  "lng": 34.91398239135742,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.63018035888672,34.91398239135742",
+  "yandex_url": "https://yandex.com/maps/?text=Havalı Bayan Kuaförü&ll=34.91398239135742%2C38.63018035888672&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0a5f371a-6cf1-4697-994b-e09c9ffd1b16",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Hayalim Kuaför Salonu",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -4863,7 +4986,7 @@
   "fsq_id": "51557f8ce4b06f694a42005a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9d1d1145-eccc-4aa4-bf4e-38e471d77608"
  },
  {
@@ -5244,7 +5367,7 @@
   "fsq_id": "55474df3498eb2e753fd660f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "c034badf-f4be-46e2-ac4d-8af40c6d6972",
   "alt": "berber"
  },
@@ -5597,7 +5720,7 @@
   "fsq_id": "51a1ff0a498e4b107633cfd2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8febfa95-dcba-4a52-b0ba-60257f4eb692",
   "alt": "berber"
  },
@@ -5789,7 +5912,7 @@
   "fsq_id": "550bc31c498ec85c1132f96a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f3ee9549-ad85-421c-88a3-f990d8cc9a98",
   "alt": "berber"
  },
@@ -5927,7 +6050,7 @@
   "fsq_id": "515345a5e4b056356bce829f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5f0f8bfe-a0f2-4de4-9d2d-6bcee20e6c53"
  },
  {
@@ -6091,7 +6214,7 @@
   "fsq_id": "51c18aff498eef4511a726a8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "2a9b1ab7-aa3d-4b4b-b9cc-d09db542e73f",
   "alt": "berber"
  },
@@ -6349,6 +6472,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "Makas Ahmet Erkek Kuaförü",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Akabe Sk. No:14, Acıgöl",
+  "il": null,
+  "ilce": "Acıgöl",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.549407958984375,
+  "lng": 34.508880615234375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.549407958984375,34.508880615234375",
+  "yandex_url": "https://yandex.com/maps/?text=Makas Ahmet Erkek Kuaförü&ll=34.508880615234375%2C38.549407958984375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "fcb2bdd6-2052-4c7c-b55f-55047ba42e6e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Mb Barber Shop",
   "sektor": "kuafor",
   "kategori": "kuafor",
@@ -6402,7 +6554,7 @@
   "overture_id": "d38b65c4-c338-4d96-845d-49f59a885fa9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mehmet Erkek Kuaför Salonu",
@@ -6565,6 +6717,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Mert Erkek Kuaförû",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Atatürk Cd., Derinkuyu",
+  "il": null,
+  "ilce": "Derinkuyu",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://instagram.com/merterkekkuaforu50?igshid=1857u4wmbeut9",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.37522506713867,
+  "lng": 34.733367919921875,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.37522506713867,34.733367919921875",
+  "yandex_url": "https://yandex.com/maps/?text=Mert Erkek Kuaförû&ll=34.733367919921875%2C38.37522506713867&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "b93127ce-de54-4410-9902-850e3b7b8f9c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mert Erkek Kuaförü",
@@ -6862,7 +7043,7 @@
   "fsq_id": "53031701498edc299353f6e2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "6dc4b89d-098a-4640-b9c5-2194db39715e",
   "alt": "berber"
  },
@@ -7788,7 +7969,7 @@
   "overture_id": "1a8d3da8-454d-4ab4-bf87-b8c0d50ff239",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ruya Erkek Kuaförü",
@@ -7896,7 +8077,7 @@
   "fsq_id": "537643eb498e24ca1f728626",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f44894f3-4467-4740-a3f0-a2a9b1e223c2"
  },
  {
@@ -8059,7 +8240,7 @@
   "fsq_id": "5680cdc7498eb543359d0bf4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b640fbed-6b38-4c7a-958b-38fef2b4f3a8"
  },
  {
@@ -8170,6 +8351,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Selim Amca",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Saraçoğlu Sk. no16, Ürgüp",
+  "il": null,
+  "ilce": "Ürgüp",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.63003921508789,
+  "lng": 34.915321350097656,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.63003921508789,34.915321350097656",
+  "yandex_url": "https://yandex.com/maps/?text=Selim Amca&ll=34.915321350097656%2C38.63003921508789&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0ad6b699-8acf-4bdc-9585-5e41912525cb",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Selma Kuafor",
@@ -8304,7 +8514,7 @@
   "fsq_id": "50a377c2e4b08f00ef264ed2",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "67741c0f-9379-40a5-84d3-1060407d4a10"
  },
  {
@@ -8440,7 +8650,7 @@
   "fsq_id": "533fd930498e08f867fa1c25",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "51558289-b499-43c5-adda-79465e7a509a",
   "alt": "berber"
  },
@@ -8451,7 +8661,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d110951735"
   ],
-  "adres": null,
+  "adres": "İstiklal Cd. No:8, Ürgüp",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -8469,7 +8679,8 @@
   "fsq_id": "51a1e73a498e2c766667e796",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "3da5e622-78bc-42e0-811e-53b26a4e8fc8"
  },
  {
   "ad": "Stil Erkek Kuaförü",
@@ -8497,6 +8708,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Sukhse Kuaför",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "hair_salon"
+  ],
+  "adres": "Zübeyde Hanım Cd. No:5/B",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": "(0384) 212 37 38",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.63248825073242,
+  "lng": 34.72930908203125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.63248825073242,34.72930908203125",
+  "yandex_url": "https://yandex.com/maps/?text=Sukhse Kuaför&ll=34.72930908203125%2C38.63248825073242&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "f1d343c3-be38-4f30-bf33-2807a7288a42",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sukhse hair-design Center",
@@ -8658,7 +8898,7 @@
   "fsq_id": "55c36e1c498ee763982b2947",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "0959e842-413f-4511-afec-5e551b38a31e"
  },
  {
@@ -8687,6 +8927,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "The Barber",
+  "sektor": "kuafor",
+  "kategori": "kuafor",
+  "alt": "berber",
+  "hizmet_ipuclari": [
+   "barber"
+  ],
+  "adres": "Sağlık Sk. No:1/5",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 38.644527435302734,
+  "lng": 34.8303337097168,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=38.644527435302734,34.8303337097168",
+  "yandex_url": "https://yandex.com/maps/?text=The Barber&ll=34.8303337097168%2C38.644527435302734&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "e2ddcb5a-1ba2-4afd-926d-937f0880881f",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "The berber",
@@ -9069,7 +9338,7 @@
   "overture_id": "30ffb042-d578-45ae-9b19-d2622829b7cc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Wip Clas Erkek Kuaförü",
@@ -9398,7 +9667,7 @@
   "fsq_id": "53956d77498e6b862b54937d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "5a259779-f18b-4268-a41a-fca7c65af6f6",
   "alt": "berber"
  },
@@ -9563,7 +9832,7 @@
   "fsq_id": "511949b8e4b02eba02e3aaf4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "69742ee0-5b28-4381-b6d6-dc06652fcaff"
  },
  {
@@ -9726,7 +9995,7 @@
   "fsq_id": "58a332dfabc6d602e8663b98",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7064319b-c9f1-4ee1-8588-0387e004a08d",
   "alt": "berber"
  },
@@ -9836,7 +10105,7 @@
   "fsq_id": "545b482b498eddc2598e2a5d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3cedbbca-a8fb-492f-a20e-d4dcb6a1c68f"
  },
  {
@@ -9918,7 +10187,7 @@
   "fsq_id": "53edda41498ef80605d428fd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b9de089b-e3d2-43ba-a3e2-8a9a089721ad"
  },
  {
@@ -10055,7 +10324,7 @@
   "fsq_id": "5237301d11d2cc7debcf3287",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "3c40bb81-1114-46ab-818f-dcfb9a9febf5",
   "alt": "berber"
  },
@@ -10273,7 +10542,7 @@
   "fsq_id": "51bf658e498e24fd1fabc2d0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f23c4760-4330-4c81-b7c5-d8e389997949"
  },
  {
@@ -10464,7 +10733,7 @@
   "fsq_id": "5593fc4e498eb0983463b1a9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "4cd7a56f-45d1-42c6-bc07-3a396b5c1de9"
  },
  {
@@ -10600,7 +10869,7 @@
   "fsq_id": "5733268a498e6ac64485c5ac",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "e9f81848-9bb9-42e6-8f3a-283a6074c53f"
  },
  {
@@ -10872,7 +11141,7 @@
   "fsq_id": "5550933a498e4a08fa9e91f7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "56ee7659-f15d-49c4-9789-84b9be01d2f6"
  },
  {
@@ -10900,7 +11169,7 @@
   "fsq_id": "4f3fc888e4b0d66d1f7b6aae",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8127b8e1-d39a-4554-9e63-b0b01809736c",
   "alt": "berber"
  },
@@ -11039,7 +11308,7 @@
   "overture_id": "ea5e3d1b-4b90-4a2c-8b9b-47ee859ad4ee",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Çağrı berber salonu",
@@ -11174,7 +11443,7 @@
   "fsq_id": "5380c480498e1b7adfbdd564",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "7f9f459f-1244-43b2-8361-8968aec496e3"
  },
  {

@@ -26,7 +26,7 @@
   "overture_id": "0d725bb2-9ac5-4c16-bf0e-96bca7d9e536",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "2Z Sport Club",
@@ -136,7 +136,7 @@
   "overture_id": "37964c00-cb58-4cfa-97b1-e1f6e0e7be69",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Adrianapoli MK",
@@ -165,7 +165,7 @@
   "overture_id": "557d6179-1f7b-48d5-85bf-6281765fec26",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Akademik Sport Center",
@@ -330,7 +330,7 @@
   "overture_id": "e2d4e5ac-7388-44fc-b310-d2e44fef0e53",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Alico Pehlivan Spor Merkezi",
@@ -385,7 +385,7 @@
   "fsq_id": "4f575b41e4b0c3b3a7fea76a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "735879e7-324e-4bbb-9914-5375b4134a06",
   "alt": "fitness"
  },
@@ -468,7 +468,7 @@
   "fsq_id": "581a036d042fc77f2de2218d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "38ed45c4-a9bc-44ac-a184-e3a7ebb19c76",
   "alt": "pilates"
  },
@@ -688,7 +688,7 @@
   "overture_id": "5f536682-39b8-4c2a-bff6-b6ebd12a7da6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Av7 GYM",
@@ -879,7 +879,7 @@
   "overture_id": "bc9e4131-2181-4bbf-9695-3758a30da083",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "B-fit Kadınların Spor ve Yaşam Merkezi",
@@ -937,6 +937,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "BODY POWER ROCKS",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "İstasyon mah",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.65279006958008,
+  "lng": 26.590166091918945,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.65279006958008,26.590166091918945",
+  "yandex_url": "https://yandex.com/maps/?text=BODY POWER ROCKS&ll=26.590166091918945%2C41.65279006958008&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "c7551f15-9b73-4c8a-8507-ec81612aa3aa",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Barankaya Spor Tesisleri",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
@@ -991,6 +1020,35 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05"
+ },
+ {
+  "ad": "Beykent Spor Salonu",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Edirne Beykent Okulları",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.6518669128418,
+  "lng": 26.587495803833008,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.6518669128418,26.587495803833008",
+  "yandex_url": "https://yandex.com/maps/?text=Beykent Spor Salonu&ll=26.587495803833008%2C41.6518669128418&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "757ca561-27df-4e10-9d67-9de099478fd0",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Blue 22 Fitness salonu",
@@ -1073,7 +1131,7 @@
   "overture_id": "a483a1f9-9b3f-445f-a598-59228fc4c1a9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Collezium Fitness & Sports Center",
@@ -1184,7 +1242,36 @@
   "overture_id": "75bb6a60-cb41-482d-9f31-013e5d9064ee",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "DSİ Fitness Salonu",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Dsi 11. Sube Müdürlüğü Istasyon Caddesi Fatih Sultan Mehmet Sokak No:1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.66462326049805,
+  "lng": 26.571157455444336,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.66462326049805,26.571157455444336",
+  "yandex_url": "https://yandex.com/maps/?text=DSİ Fitness Salonu&ll=26.571157455444336%2C41.66462326049805&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "4fb4dad9-f845-466a-afae-0f0c4e5bf664",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "DSİ Spor Kulübü",
@@ -1211,7 +1298,7 @@
   "fsq_id": "518516e4498e3b8c745bc575",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "cc314042-8c81-4bd3-930d-6c4233e72e8c",
   "alt": "fitness"
  },
@@ -1269,7 +1356,7 @@
   "overture_id": "fd7a90ec-820b-4b52-ab07-dfc4d7c05aae",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Delfin Fitness Gym",
@@ -1325,7 +1412,7 @@
   "overture_id": "3fefc362-ed7d-4c01-8a0f-f8a50e014e23",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Dsi Spor Kulübü CrossFit Salonu",
@@ -1406,9 +1493,38 @@
   "fsq_id": "5db9b3cdee6a8d0008d83a92",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "699dcc7f-1b5c-4191-a204-568e12faf963",
   "alt": "pilates"
+ },
+ {
+  "ad": "Edirne DSİ Spor Kulübü",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Faith Mehmet Sk. No:1 D:1",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.666229248046875,
+  "lng": 26.571775436401367,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.666229248046875,26.571775436401367",
+  "yandex_url": "https://yandex.com/maps/?text=Edirne DSİ Spor Kulübü&ll=26.571775436401367%2C41.666229248046875&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "03f631f6-340a-4125-9ce8-b3caae206097",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Doğa Sporları Kulübü",
@@ -1434,10 +1550,10 @@
   "yandex_url": "https://yandex.com/maps/?text=Edirne Doğa Sporları Kulübü&ll=26.589717864990234%2C41.655517578125&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "8645249b-2180-4bbe-8efb-f2b35dccf94c",
+  "overture_id": "bacebf44-ef4b-4cb0-9c4e-90e5b78971c5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Dragon SPOR Kulubü",
@@ -1466,7 +1582,7 @@
   "overture_id": "f8f575a8-5a59-4c9a-8dd4-8ac73fa862dc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Gençlik Hizmetleri ve Spor il Müdürlüğü Açık Tenis Kortlari",
@@ -1520,7 +1636,7 @@
   "fsq_id": "5310a3ce498ec58e1722f771",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "9ed4777e-fef1-4781-bb43-2b77f3d54f46",
   "alt": "fitness"
  },
@@ -1603,7 +1719,7 @@
   "fsq_id": "56c4515acd10e2faf990f235",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8b364888-323a-4f1f-a03d-c1dc48e59468",
   "alt": "fitness"
  },
@@ -1634,7 +1750,7 @@
   "overture_id": "9fd9306b-f654-4bf0-bd52-4e89344bde1a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Kick Boks",
@@ -1663,7 +1779,7 @@
   "overture_id": "66aed54f-f0a9-4bfd-b405-fd85bcc90d0e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Kick Boks ve Mücadele Sporları Kulübü",
@@ -1692,7 +1808,7 @@
   "overture_id": "bbc1e3a8-c631-43af-9d54-02edaabd4e51",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Kız Spor Salonu",
@@ -1748,7 +1864,7 @@
   "overture_id": "bc85d2d5-57de-46b3-937f-954d2b68e7ca",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Mücadele Sk. Kickbox Fhight Club",
@@ -1804,7 +1920,7 @@
   "overture_id": "f5013f94-8d0f-4a44-b93d-c5348912ffc9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Pilates Cimnastik Anne Çocuk Spor Merkezi",
@@ -1833,7 +1949,7 @@
   "overture_id": "55dc39cd-22f6-4a88-aa27-b47e01d5f096",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirne Sosyal Bilimler Spor salonu",
@@ -1917,7 +2033,7 @@
   "overture_id": "6b10be9d-04cf-4866-b748-5f723bca3917",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Edirnespor Gk Tesisleri",
@@ -1946,7 +2062,7 @@
   "overture_id": "730ffc07-3104-4eb6-9a7f-a726cd5e373a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ekrem Demiray Boks Salonu",
@@ -1975,7 +2091,7 @@
   "overture_id": "21a16717-0acb-414e-9ed0-63e68fa7d124",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Ekrem Demiray Karate Salonu",
@@ -2002,7 +2118,7 @@
   "fsq_id": "52b94a50498e9997713c24a1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "52766692-0b2a-4789-8ede-59aecf8b2e6d",
   "alt": "fitness"
  },
@@ -2139,7 +2255,7 @@
   "fsq_id": "5c9cc0f025fb7b002cd2bc6b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "f97c83a9-ddeb-452d-a8fd-f57dc7060045",
   "alt": "yoga"
  },
@@ -2197,7 +2313,7 @@
   "overture_id": "63deba00-f3b9-4c90-804e-ee7b799bfee2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "EvaPilatesStudio",
@@ -2229,6 +2345,35 @@
   "alt": "fitness"
  },
  {
+  "ad": "FIT CLUP",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Ofis Geçidi Sokak",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.84653091430664,
+  "lng": 26.629444122314453,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.84653091430664,26.629444122314453",
+  "yandex_url": "https://yandex.com/maps/?text=FIT CLUP&ll=26.629444122314453%2C40.84653091430664&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6efc7662-e4aa-44ae-997c-4716ccd2c748",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "FSM Kapalı Spor Salonu",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
@@ -2256,6 +2401,35 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "FSM Kapalı Spor Salonu",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": null,
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.669620513916016,
+  "lng": 26.57079315185547,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.669620513916016,26.57079315185547",
+  "yandex_url": "https://yandex.com/maps/?text=FSM Kapalı Spor Salonu&ll=26.57079315185547%2C41.669620513916016&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "ab5a210d-6221-494f-8cc8-a1b0c049f5e4",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fatih Sultan Mehmet Ortaokulu Kapalı Spor Salonu",
@@ -2311,7 +2485,7 @@
   "overture_id": "dbac001e-036c-4dd6-8fcf-86d49f3abdc0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fit Box Edirne",
@@ -2340,7 +2514,7 @@
   "overture_id": "ca0c0abd-3b81-4cd4-8b58-d63ee33885a3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fit-Nas Bayan Spor Merkezi",
@@ -2369,7 +2543,7 @@
   "overture_id": "ecaf48c9-dfeb-49ba-8e10-7d0dd28f33e1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "FitNeSs",
@@ -2425,7 +2599,36 @@
   "overture_id": "fe1be038-72ad-41f9-b44d-9d56d0b2a0c1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Fitness CLUP",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Küplü, Küplü",
+  "il": null,
+  "ilce": "Küplü",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.10880661010742,
+  "lng": 26.3745174407959,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.10880661010742,26.3745174407959",
+  "yandex_url": "https://yandex.com/maps/?text=Fitness CLUP&ll=26.3745174407959%2C41.10880661010742&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8e784e9f-44aa-47c9-a779-d6534f588f41",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "G&D&Ö Fitness",
@@ -2508,7 +2711,7 @@
   "overture_id": "a8720bf7-0172-4e71-a9d6-a4ed1a0e3fcd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Gazi Sport Center",
@@ -2616,7 +2819,9 @@
   "fsq_id": "5a6a0467ff1902620f1bd322",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "ccb94d23-4606-44c5-ac3b-f3c516a22d48",
+  "alt": "fitness"
  },
  {
   "ad": "Golden Life Gym",
@@ -2780,7 +2985,7 @@
   "overture_id": "41e36a1a-f9d4-405d-b4a6-c29532cfde5d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Hybrid Fitness&Pilates Studio",
@@ -2809,7 +3014,7 @@
   "overture_id": "81e56d19-5d4a-43f8-961e-81e4b30a1395",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "K.a.a.y.o. Tenis Masası",
@@ -2901,7 +3106,7 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d176941735"
   ],
-  "adres": "İstasyon Mahallesi Krizantem Sokak Kuterkent Sitesi",
+  "adres": "Krizantem Sokak 4C",
   "il": null,
   "ilce": null,
   "mahalle": null,
@@ -2919,7 +3124,9 @@
   "fsq_id": "50b740f0e4b01e2f214de89a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "3d35829f-da1f-4a97-a010-21ee48903c3e",
+  "alt": "fitness"
  },
  {
   "ad": "Kuzucu Koyu Kahvesi",
@@ -2945,10 +3152,10 @@
   "yandex_url": "https://yandex.com/maps/?text=Kuzucu Koyu Kahvesi&ll=26.812442779541016%2C41.50699234008789&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "899b0432-2fef-42a6-95e6-7e1dd0303561",
+  "overture_id": "8e426bc3-9d22-4569-8440-6e1a6def7ede",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kyk Selimiye Spor Salonu",
@@ -3056,7 +3263,7 @@
   "fsq_id": "53eb8dea498e202795937b84",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "91b19816-d903-4ab9-9420-0448c42c83b2",
   "alt": "fitness"
  },
@@ -3087,7 +3294,7 @@
   "overture_id": "3f5e472a-cc54-4380-86b1-1b9f1f6d13ee",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Kırkpınar Tenis Kortu",
@@ -3224,7 +3431,7 @@
   "overture_id": "b53e41b3-de5b-4538-9974-80b76a605c4f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Love Me Fitness Salonu",
@@ -3278,7 +3485,7 @@
   "fsq_id": "67a3922620b3e3526e8ed02f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "baf57797-a54f-4412-8b44-5851081c729a",
   "alt": "fitness"
  },
@@ -3363,7 +3570,7 @@
   "overture_id": "d6a3abd9-218e-46e9-a8d5-620f6ec2f551",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MMA Federasyonu Edirne IL Temsilciliği",
@@ -3392,7 +3599,7 @@
   "overture_id": "2e5ed0cb-a27e-4535-8517-8f05c9c4c635",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MUTANT",
@@ -3448,7 +3655,9 @@
   "fsq_id": "5140bf26e4b0363e1d62330c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "5458ff3b-890b-4c3d-85ec-f1441651b671",
+  "alt": "fitness"
  },
  {
   "ad": "Margi Hotel Spor&Havuz",
@@ -3531,7 +3740,7 @@
   "overture_id": "d65f9f40-2b94-40d7-adb4-0b3c24423a91",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mimar Sinan Tenis Kortu",
@@ -3587,7 +3796,7 @@
   "overture_id": "6879a03b-e697-4418-8bb7-61962bb2f21e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Muratçalı Köyü",
@@ -3616,7 +3825,65 @@
   "overture_id": "d6780829-d04f-43fa-861b-e16cf6448633",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Mutant Spor Center",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Göl Evi, Bülent Ecevit Caddesi 3",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.676849365234375,
+  "lng": 26.55561637878418,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.676849365234375,26.55561637878418",
+  "yandex_url": "https://yandex.com/maps/?text=Mutant Spor Center&ll=26.55561637878418%2C41.676849365234375&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "6d2f1583-8871-44a5-8651-4e4accc2b24c",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Mutant Spor Center",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Göl Evi, Bülent Ecevit Caddesi 3",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.66670608520508,
+  "lng": 26.596317291259766,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.66670608520508,26.596317291259766",
+  "yandex_url": "https://yandex.com/maps/?text=Mutant Spor Center&ll=26.596317291259766%2C41.66670608520508&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "9eee6418-f04d-4502-b2d5-32ca10e3781e",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mutant Sports Center",
@@ -3724,7 +3991,7 @@
   "fsq_id": "5096ab6ce4b02645e042adc1",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "edac2a5f-3975-4b44-a456-062a9eb5b0bc",
   "alt": "fitness"
  },
@@ -3753,7 +4020,7 @@
   "fsq_id": "5c658f844ac28a002bf37dbb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "8aa965e0-8163-4887-85f3-10b8b449547e",
   "alt": "fitness"
  },
@@ -3784,7 +4051,7 @@
   "overture_id": "7cf797f9-5d8c-46a0-bff4-4101198ce011",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Onİki DevAdam Uzunköprü",
@@ -3813,7 +4080,7 @@
   "overture_id": "9d3f7ace-624e-42cc-b72b-bf1838376cdd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Osmanlı Sahiii",
@@ -3842,7 +4109,7 @@
   "overture_id": "ea8c2339-3cba-42d2-a390-86e5487c3a0f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Parva Gradus",
@@ -3871,7 +4138,7 @@
   "overture_id": "0f8d9c46-21d4-4d11-a571-ad2f58db3d43",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Peköz Apart Spor Salonu",
@@ -3979,7 +4246,9 @@
   "fsq_id": "507831d5e4b08350eb6c3298",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "1f353529-86c0-4fbc-8924-932b5022bcb2",
+  "alt": "fitness"
  },
  {
   "ad": "Prime Studio Edirne",
@@ -4008,7 +4277,7 @@
   "overture_id": "05a2e69b-b187-4978-adf0-e736e98526d9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Queens Pilates Edirne",
@@ -4035,7 +4304,7 @@
   "fsq_id": "581da1821338633a8577c986",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "b447b4f0-3121-4d08-99ed-49a00c9b8f02",
   "alt": "fitness"
  },
@@ -4066,7 +4335,7 @@
   "overture_id": "527126ac-a5d2-4e56-8970-9f930dd2d219",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Rys LiveLife Fitness & Spa",
@@ -4177,7 +4446,7 @@
   "overture_id": "98f6705d-e0b7-4932-b1ba-e35a578202c6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Seda Balkan Studio",
@@ -4206,7 +4475,7 @@
   "overture_id": "d88103b0-efec-487a-bc2b-6390c0f53417",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Selin Evler Fitness Center",
@@ -4287,7 +4556,9 @@
   "fsq_id": "54fde3fb498eebc2068b1d3b",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-22",
+  "overture_id": "3fbea5c5-858e-43e3-83fa-f64b8a0df0be",
+  "alt": "fitness"
  },
  {
   "ad": "Serhad Çocukları Edirnespor Taraftarlar Derneği",
@@ -4316,7 +4587,7 @@
   "overture_id": "44cdc256-08f4-4916-9d8e-220505f013ea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sevinç Rezidans Spor Salonu",
@@ -4370,7 +4641,7 @@
   "fsq_id": "56cb6b92498e9ce2cc57a1a9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "197e66cf-6d46-40d6-a002-f2703130f7ff",
   "alt": "fitness"
  },
@@ -4482,7 +4753,7 @@
   "overture_id": "d2fac1fa-8fde-414f-932e-b8faaa942a47",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sports Room",
@@ -4538,7 +4809,7 @@
   "overture_id": "a43851de-c93b-4c3c-a534-acefae182b53",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Sıkıcı",
@@ -4594,7 +4865,7 @@
   "overture_id": "7f543baa-8cee-42ec-ad3e-439ba64e7445",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "TEMAS - Trakya Edirne Martial Arts Studio",
@@ -4623,7 +4894,7 @@
   "overture_id": "c6ae3f8e-7bf3-4398-95c1-34aac90640c5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Taşkın Cafe",
@@ -4710,6 +4981,35 @@
   "son_gorulme": "2026-11-26"
  },
  {
+  "ad": "Totofit Sport Center/toot cafe kitchen",
+  "sektor": "spor-salonu",
+  "kategori": "spor-salonu",
+  "alt": "fitness",
+  "hizmet_ipuclari": [
+   "gym"
+  ],
+  "adres": "Atatürk mahallesi abdiipekci caddesi, mahAbdi İpekçi Caddesi mevlana aprt No:43 D:43 dukkan",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 41.67184829711914,
+  "lng": 26.593589782714844,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=41.67184829711914,26.593589782714844",
+  "yandex_url": "https://yandex.com/maps/?text=Totofit Sport Center/toot cafe kitchen&ll=26.593589782714844%2C41.67184829711914&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7450fdf7-59ba-4f83-97c6-802800d9b9d6",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Totovit",
   "sektor": "spor-salonu",
   "kategori": "spor-salonu",
@@ -4736,7 +5036,7 @@
   "overture_id": "aa5f2233-7e6a-45e8-b91b-f11a213d6415",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trakya Gebe Egitim Merkezi",
@@ -4765,7 +5065,7 @@
   "overture_id": "1948e283-b0ef-4946-b065-bea23ec7c0f7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trakya Hard Core Fitness Clup",
@@ -4822,7 +5122,7 @@
   "overture_id": "68edd08c-0c44-4bed-a3ae-a49c6441c833",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trakya Uzakdoğu Sporları Gençlik ve Spor Kulübü Dernegi",
@@ -4851,7 +5151,7 @@
   "overture_id": "d6d695f5-07ee-4736-9a3a-e4b18aa8fc63",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Trakya Üniversitesi BESYO Tennis Courts",
@@ -4961,7 +5261,7 @@
   "overture_id": "f795a8fd-def2-411c-9976-315609a2b58a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "UAL Spor Salonu",
@@ -5015,7 +5315,7 @@
   "fsq_id": "5444de2d498e12eec6b52018",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "fde5e1f2-109f-43c1-96d2-c4eff8dac96b",
   "alt": "fitness"
  },
@@ -5100,7 +5400,7 @@
   "overture_id": "69efe076-5342-47f9-b392-a86e059f36ed",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "WusHu KungFu Edirne",
@@ -5129,7 +5429,7 @@
   "overture_id": "b3366979-aa8e-49c4-8790-82a49334cb39",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yess.Co",
@@ -5192,7 +5492,7 @@
   "overture_id": "10f83996-1bbc-4b6a-b8d0-62886bb22c40",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yoga Zamanı",
@@ -5221,7 +5521,7 @@
   "overture_id": "9f0f7452-9ba0-4030-a070-c0ff2c6d77f3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Yogastudion",
@@ -5304,7 +5604,7 @@
   "overture_id": "4a1a8193-b9e2-4df3-8eaf-12393e25b6ec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "b-fit",
@@ -5414,7 +5714,7 @@
   "overture_id": "6ce0e94b-c5af-4520-b555-e829d233ccde",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "güray fit center",
@@ -5442,7 +5742,7 @@
   "fsq_id": "57e53a33498e3518a175560f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05",
+  "son_gorulme": "2026-12-22",
   "overture_id": "13dba80a-49aa-48e8-a1b5-fed3a05e2e04",
   "alt": "fitness"
  },
@@ -5771,7 +6071,7 @@
   "overture_id": "051b58b0-6f53-45ef-bae4-1f783d079854",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İlknur Kobaş Judo Salonu",
@@ -5800,7 +6100,7 @@
   "overture_id": "8287e7e4-9276-468e-af9d-63cc95266b03",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "İnce Sport Mal.",

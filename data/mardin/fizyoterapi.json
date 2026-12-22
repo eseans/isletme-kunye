@@ -26,7 +26,7 @@
   "overture_id": "65dff4a3-ae56-4a77-aa5a-bec434944ccb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "FizyoMar & GTOS Terapi Nusaybin",
@@ -55,7 +55,7 @@
   "overture_id": "ce89ea6b-f1eb-4bcc-86c5-fbc3c54b9b21",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "FizyoTerapia  Sağlıklı Yaşam & Manuel Terapi Merkezi",
@@ -84,7 +84,7 @@
   "overture_id": "892bd3db-c80b-4c98-b057-7c88b64a69f7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Fizyobil Fizik Tedavi ve Sağlıklı Yaşam Merkezi",
@@ -113,7 +113,7 @@
   "overture_id": "dbb77cb7-9dba-435e-9ccb-66f2b9c6a4a4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Mardin Fizik Tedavi",
@@ -142,7 +142,7 @@
   "overture_id": "62311df0-a009-4752-9f27-44f1c7972d4e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-11-26"
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "MardinPark Hastanesi Yatan Hasta Servisi",
@@ -199,5 +199,34 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-11-26"
+ },
+ {
+  "ad": "Sağlam Fizyolife Danışmanlık Merkezi",
+  "sektor": "fizyoterapi",
+  "kategori": "fizyoterapi",
+  "alt": null,
+  "hizmet_ipuclari": [
+   "physical_therapy"
+  ],
+  "adres": "Mardin Caddesi 8, Kızıltepe",
+  "il": null,
+  "ilce": "Kızıltepe",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 37.19328689575195,
+  "lng": 40.58768844604492,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=37.19328689575195,40.58768844604492",
+  "yandex_url": "https://yandex.com/maps/?text=Sağlam Fizyolife Danışmanlık Merkezi&ll=40.58768844604492%2C37.19328689575195&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "084485df-c530-4a33-8850-25b8774e068a",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
  }
 ]
