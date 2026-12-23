@@ -4268,7 +4268,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://fbf.bz/b/1O9",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -4281,7 +4286,8 @@
   "overture_id": "9c48aa79-68c4-4639-ab39-fe109975285a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Perili Bay Resort Healt&Spa",

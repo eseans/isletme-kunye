@@ -191,7 +191,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://irfankoca.com/iletisim/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/doc.dr.irfankoca"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -204,7 +209,8 @@
   "overture_id": "a14bf6bb-a78e-4ec9-b744-8c443774b12c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://irfankoca.com/wp-content/uploads/2022/01/irfan-koca-logo-buyuk.png"
  },
  {
   "ad": "Myfizyopilates Manuel Terapi ve Sağlıklı Yaşam Merkezi",

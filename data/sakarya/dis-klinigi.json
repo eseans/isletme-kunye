@@ -1123,7 +1123,12 @@
   "mahalle": null,
   "telefon": "(0264) 274 85 05",
   "web": "https://dentgroup.com.tr/dentgroup-sakarya-adapazari/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentgroup_clinics"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1136,7 +1141,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "b4edf9d0-fb22-420d-95d2-b3b647c44420"
+  "overture_id": "b4edf9d0-fb22-420d-95d2-b3b647c44420",
+  "logo": "https://dentgroup.com.tr/assets/image/dg-20-logo.webp"
  },
  {
   "ad": "DentSakarya",

@@ -2137,7 +2137,12 @@
   "mahalle": null,
   "telefon": "(0366) 497 52 33",
   "web": "http://fbf.bz/b/58f",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2150,7 +2155,8 @@
   "overture_id": "8cc7294a-d339-47f4-832d-38b29ebdcf16",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Hanönü 29 Nolu Aile Sağlığı Merkezi",

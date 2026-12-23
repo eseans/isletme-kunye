@@ -2570,8 +2570,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://vetmia.com.tr",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vetmiaveteriner"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.07064,
@@ -2582,7 +2587,8 @@
   "fsq_id": "66a0a3954d230e7eef16f7fd",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://vetmia.com.tr/assets/img/vetmia/logo/logo.webp"
  },
  {
   "ad": "Vetworld Group - Hayvansal Yem Katkı ve Vitamin Ürünler",

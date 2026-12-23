@@ -7005,7 +7005,12 @@
   "mahalle": null,
   "telefon": "(0256) 612 98 03",
   "web": "http://www.sacmodasi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kuafor_ugur_kusadasi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7018,7 +7023,8 @@
   "overture_id": "dd32c558-9c53-41db-8efe-5ce75e003262",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://sacmodasi.com/wp-content/uploads/2015/03/face.png"
  },
  {
   "ad": "Barber Shop",

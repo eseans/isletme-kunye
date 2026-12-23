@@ -12,7 +12,12 @@
   "mahalle": null,
   "telefon": "(0232) 505 90 90",
   "web": "http://www.3kdentalklinik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/3kdentalklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -25,7 +30,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "658de516-a447-4212-a168-4f985ea5388c"
+  "overture_id": "658de516-a447-4212-a168-4f985ea5388c",
+  "logo": "http://www.3kdentalklinik.com/wp-content/uploads/2020/09/cropped-3K-Logo-180x180.gif"
  },
  {
   "ad": "A.Güvenç GÜRSOY",
@@ -966,7 +972,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.dentistkusadasi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentist.kusadasi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1160,7 +1171,12 @@
   "mahalle": null,
   "telefon": "(0256) 234 09 04",
   "web": "https://dentgroup.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentgroup_clinics"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1173,7 +1189,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "f432a3b9-9ee9-41fa-a867-32543384d065"
+  "overture_id": "f432a3b9-9ee9-41fa-a867-32543384d065",
+  "logo": "https://dentgroup.com.tr/assets/image/dg-20-logo.webp"
  },
  {
   "ad": "Dent Island",
@@ -1188,7 +1205,12 @@
   "mahalle": null,
   "telefon": "(0256) 613 40 13",
   "web": "https://www.dentislandkusadasi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentisland.kusadasii"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1201,7 +1223,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "035bd6f2-df7c-4e76-b121-165a6a13ac94"
+  "overture_id": "035bd6f2-df7c-4e76-b121-165a6a13ac94",
+  "logo": "https://dentislandkusadasi.com/assets/uploads/4c548f6ae6d9716a417c112a14026272.svg"
  },
  {
   "ad": "Dent Island Kusadasi",
@@ -1296,14 +1319,19 @@
   "hizmet_ipuclari": [
    "4bf58dd8d48988d178941735"
   ],
-  "adres": null,
+  "adres": "Zafer Mah. Ortaç Sk. No: 43-45 BA/BB",
   "il": null,
   "ilce": null,
   "mahalle": null,
   "telefon": "(0232) 543 12 12",
   "web": "https://www.dentalogos.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentalogosizmir"
+   }
+  ],
+  "calisma_saatleri": "Pzt-Cum: 09:00-19:00; 09:00-19:00; Kapalı",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.231598,
@@ -1315,7 +1343,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "f6aec5ca-826c-4861-95e1-a70d8d7edb12"
+  "overture_id": "f6aec5ca-826c-4861-95e1-a70d8d7edb12",
+  "logo": "https://www.dentalogos.com.tr/assets/frontend/img/logo/logo.png"
  },
  {
   "ad": "Dental Clinic Mehmet Akşen",
@@ -1519,7 +1548,7 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902166064499",
   "web": "https://dentasay.com",
   "sosyal": [
    {
@@ -10397,7 +10426,8 @@
   "overture_id": "28cc2480-a93f-45db-b449-07140ed30e90",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
  },
  {
   "ad": "Ozel Onay Agiz Ve Dis Sagligi Poliklinigi",

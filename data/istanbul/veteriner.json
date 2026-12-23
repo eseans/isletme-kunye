@@ -82,7 +82,8 @@
   "overture_id": "4846bcf2-4626-428f-8959-4a259c34531e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.parastorage.com/client/pfavico.ico"
  },
  {
   "ad": "5. Levent Veteriner Kliniği",
@@ -496,7 +497,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "7df012c0-bb00-4c70-8e64-d551b86d74ee"
+  "overture_id": "7df012c0-bb00-4c70-8e64-d551b86d74ee",
+  "logo": "https://axis.vet/wp-content/uploads/2026/02/cropped-axis-logo.webp"
  },
  {
   "ad": "AYDINLI VETERİNER KLİNİĞİ",
@@ -1046,7 +1048,12 @@
   "mahalle": null,
   "telefon": "(0216) 422 37 88",
   "web": "http://fbf.bz/b/4zX",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1059,7 +1066,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "f84cca16-14fb-4ff7-89b6-3eb26909b591"
+  "overture_id": "f84cca16-14fb-4ff7-89b6-3eb26909b591",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Akademivet",
@@ -1435,7 +1443,12 @@
   "mahalle": null,
   "telefon": "(0216) 312 99 55",
   "web": "http://fbf.bz/b/8rD",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1447,7 +1460,8 @@
   "fsq_id": "4fce7ca9e4b0ac5f60862ee4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Alfa Veteriner Kliniği",
@@ -1692,7 +1706,12 @@
   "mahalle": null,
   "telefon": "(0212) 889 06 67",
   "web": "http://fbf.bz/b/3ZU",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1704,7 +1723,8 @@
   "fsq_id": "4fcd570fe4b08a3d2dde7255",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "All Animal",
@@ -1911,7 +1931,12 @@
   "mahalle": null,
   "telefon": "(0216) 391 33 31",
   "web": "http://fbf.bz/b/6Nr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1923,7 +1948,8 @@
   "fsq_id": "4fce10b2e4b056c3a03f9808",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Altunoluk Veteriner Kliniği",
@@ -2051,7 +2077,12 @@
   "mahalle": null,
   "telefon": "(0216) 410 77 70",
   "web": "http://fbf.bz/b/3Z0",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2063,7 +2094,8 @@
   "fsq_id": "4fcd56ace4b0e3e7a409a605",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Altıntepe Bio-Vet",
@@ -2293,8 +2325,13 @@
   "mahalle": "Suadiye Mahallesi",
   "telefon": "(0216) 411 40 77",
   "web": "https://www.anatoliapet.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/anatoliahayvanhastanesi"
+   }
+  ],
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.9646003,
@@ -2305,7 +2342,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "20c372f5-1e31-4f90-89dc-c733118a2b06"
+  "overture_id": "20c372f5-1e31-4f90-89dc-c733118a2b06",
+  "logo": "https://www.anatoliapet.com/images/logo.png"
  },
  {
   "ad": "Anemon Veteriner Kliniği",
@@ -2952,7 +2990,12 @@
   "mahalle": null,
   "telefon": "(0212) 232 05 26",
   "web": "http://fbf.bz/b/4lB",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2964,7 +3007,8 @@
   "fsq_id": "4fc8ec15e4b0c2090e6a32f4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Animalia",
@@ -3742,7 +3786,12 @@
   "mahalle": null,
   "telefon": "(0212) 587 88 06",
   "web": "http://fbf.bz/b/3Z7",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3755,7 +3804,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "f6dace3e-47b4-401a-bee4-07aa6966e41c"
+  "overture_id": "f6dace3e-47b4-401a-bee4-07aa6966e41c",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Arborvet",
@@ -6266,7 +6316,12 @@
   "mahalle": null,
   "telefon": "(0212) 783 15 88",
   "web": "http://fbf.bz/b/4rY",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -6278,7 +6333,8 @@
   "fsq_id": "4fc8eea6e4b0e92d60612864",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Azra Veterinary Clinic",
@@ -7067,7 +7123,12 @@
   "mahalle": null,
   "telefon": "(0212) 660 69 02",
   "web": "http://fbf.bz/b/g6E",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7080,7 +7141,8 @@
   "overture_id": "c3e599b9-91a7-401c-a950-8a7c9f72f57d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Bakırköy Pet Veteriner Kliniği",
@@ -7095,7 +7157,12 @@
   "mahalle": null,
   "telefon": "(0212) 542 92 88",
   "web": "http://fbf.bz/b/3ZP",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7107,7 +7174,8 @@
   "fsq_id": "4fcd5707e4b023dee7c55ba0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Bakırköy Veteriner Kliniği",
@@ -7987,7 +8055,12 @@
   "mahalle": null,
   "telefon": "(0212) 263 42 93",
   "web": "http://fbf.bz/b/3ZQ",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7999,7 +8072,8 @@
   "fsq_id": "4fcd5709e4b0d65e8ad90034",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Beethoven veteriner klinigi",
@@ -9019,7 +9093,12 @@
   "mahalle": null,
   "telefon": "(0212) 259 31 88",
   "web": "http://fbf.bz/b/4kJ",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -9032,7 +9111,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "a440b348-128e-469a-a237-dd9af470471a"
+  "overture_id": "a440b348-128e-469a-a237-dd9af470471a",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Beşiktaş Vetlove Veteriner Kliniği",
@@ -9800,7 +9880,12 @@
   "mahalle": null,
   "telefon": "(0212) 633 56 53",
   "web": "http://fbf.bz/b/4l7",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -9812,7 +9897,8 @@
   "fsq_id": "4fcd70eae4b093adbad4bd08",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Boğazköy Veteriner Kliniği",
@@ -11026,7 +11112,12 @@
   "mahalle": null,
   "telefon": "(0216) 373 85 13",
   "web": "http://fbf.bz/b/4rX",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11038,7 +11129,8 @@
   "fsq_id": "4fc8eea5e4b0686cf755b58d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Center Veteriner Kliniği",
@@ -11399,7 +11491,12 @@
   "mahalle": null,
   "telefon": "(0212) 561 17 45",
   "web": "http://fbf.bz/b/6Kr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -11412,7 +11509,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "27de1313-87d4-4b15-868b-8511ea2145da"
+  "overture_id": "27de1313-87d4-4b15-868b-8511ea2145da",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Citypet Veteriner Tanı ve Tedavi Merkezi",
@@ -12374,7 +12472,8 @@
   "overture_id": "846e928e-0b67-4cf8-94a2-902791a765cd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.megavet.com.tr/apple-touch-icon.png"
  },
  {
   "ad": "Deltavet Veteriner kliniği",
@@ -12893,7 +12992,12 @@
   "mahalle": null,
   "telefon": "(0212) 263 43 29",
   "web": "http://fbf.bz/b/4hO",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -12905,7 +13009,8 @@
   "fsq_id": "4fcd6527e4b030cb0999afe5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Dog and Cat Veteriner Kliniği",
@@ -12921,7 +13026,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://fbf.bz/b/4hO",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -12934,7 +13044,8 @@
   "overture_id": "4dd8dd48-4e98-4846-9ad5-79da14ccb5ac",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Doga Veteriner Klinigi",
@@ -13005,7 +13116,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.doratrakya.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/NONA123"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13017,7 +13133,8 @@
   "fsq_id": "604cc2e6d83a037126ccb887",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://hengonghuat-ampnona.pro/assets/img/nona123-logo.webp"
  },
  {
   "ad": "Dora Veteriner Kliniği",
@@ -13115,7 +13232,12 @@
   "mahalle": null,
   "telefon": "(0216) 388 29 10",
   "web": "http://fbf.bz/b/4zW",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13127,7 +13249,8 @@
   "fsq_id": "4fc7fcc3e4b04ec64aac92f6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Dost Veteriner Klinigi Goksu",
@@ -13374,7 +13497,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "27d3e985-d9b3-42fb-9e66-27c77a358848"
+  "overture_id": "27d3e985-d9b3-42fb-9e66-27c77a358848",
+  "logo": "https://static.wixstatic.com/media/5af941_8e98b56a1d0c4bf89f7dff20f97d0e63%7Emv2.jpeg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/5af941_8e98b56a1d0c4bf89f7dff20f97d0e63%7Emv2.jpeg"
  },
  {
   "ad": "Doğa Veteriner Kliniği",
@@ -13418,7 +13542,12 @@
   "mahalle": null,
   "telefon": "(0216) 385 07 55",
   "web": "http://fbf.bz/b/3Z1",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13430,7 +13559,8 @@
   "fsq_id": "4fc7e6bfe4b000e38e9393d4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Doğa Veteriner Kliniği",
@@ -14704,7 +14834,12 @@
   "mahalle": null,
   "telefon": "(0212) 574 41 42",
   "web": "http://fbf.bz/b/2DL",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -14717,7 +14852,8 @@
   "overture_id": "fbaa047b-2101-4531-aed9-b29d1ef28963",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Elit-Vet Veteriner Kliniği 7/24 ACİL VETERİNER",
@@ -15588,7 +15724,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://bestvetclinic.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/bestvetveteriner_"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -15601,7 +15742,8 @@
   "overture_id": "2a710a96-20b2-4b71-9c38-c17f59675dec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.bestvetclinic.com/wp-content/uploads/2021/08/logo.png"
  },
  {
   "ad": "Esenyurt Güvercin Sevenler Derneği",
@@ -15971,7 +16113,8 @@
   "overture_id": "d13f4b8f-5792-4769-ba33-58bd9dfd3078",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.adak-kurbanlik.com/wp-content/uploads/2019/01/eymenlogo.png"
  },
  {
   "ad": "Eyüp Minerva Veteriner Kliniği",
@@ -16083,7 +16226,8 @@
   "overture_id": "a7a9cac3-81b1-46e7-9b76-c83237f3c0ed",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg"
  },
  {
   "ad": "FOX VETERİNER SAĞLIK MERKEZİ",
@@ -16098,7 +16242,12 @@
   "mahalle": null,
   "telefon": "(0216) 999 00 98",
   "web": "http://foxvet.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/foxveterinerklinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -16111,7 +16260,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "1ef73e6b-b51a-473f-9ba7-e222caef88b0"
+  "overture_id": "1ef73e6b-b51a-473f-9ba7-e222caef88b0",
+  "logo": "http://foxvet.com.tr/apple-icon-57x57.png"
  },
  {
   "ad": "Fabella Veteriner Kliniği",
@@ -16227,7 +16377,8 @@
   "fsq_id": "4f69c383e4b035664e83280e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://static.wixstatic.com/media/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg"
  },
  {
   "ad": "Fatih Dost El Veteriner Kliniği",
@@ -16410,7 +16561,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://faunaveterinerklinigi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/faunaveterinerklinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -16423,7 +16579,8 @@
   "overture_id": "2ffcbf31-59b7-46e5-ad4f-72a5480de78a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media//26259c_0022f2af2cc64e20a6b6607a846e7b72~mv2.png"
  },
  {
   "ad": "Felis Veteriner Kliniği",
@@ -16481,7 +16638,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "8ddcbe9a-135a-4794-8e76-dfea236f0803"
+  "overture_id": "8ddcbe9a-135a-4794-8e76-dfea236f0803",
+  "logo": "http://img1.wsimg.com/isteam/ip/static/pwa-app/logo-default.png/:/rs=w:57,h:57,m"
  },
  {
   "ad": "Feneryolu Veteriner Klinigi",
@@ -16496,7 +16654,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.feneryoluveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/feneryoluveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -16508,7 +16671,8 @@
   "fsq_id": "4e0df3a0fa76d62f44438faf",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.feneryoluveteriner.com/wp-content/uploads/2022/07/kadikoy-24-saat-acik-nobetci-veteriner-hayvan-hastanesi-feneryolu-veteriner-1.png"
  },
  {
   "ad": "Feneryolu Veteriner Polikliniği Dr. Pati",
@@ -17261,7 +17425,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "97146dbd-34f9-4e50-be94-1b841e8a7866"
+  "overture_id": "97146dbd-34f9-4e50-be94-1b841e8a7866",
+  "logo": "https://ggacademia.com/wp-content/uploads/2026/06/cropped-GG-Animal-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%95%84%EC%9D%B4%EC%BD%98-180x180.webp"
  },
  {
   "ad": "G&G Academia Veteriner Polikliniği",
@@ -17926,7 +18091,12 @@
   "mahalle": null,
   "telefon": "(0212) 663 11 23",
   "web": "http://fbf.bz/b/77f",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -17938,7 +18108,8 @@
   "fsq_id": "4fce1475e4b09bf9b17d09e6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Gold Veterinary Clinic",
@@ -18104,7 +18275,12 @@
   "mahalle": "Esentepe Mahallesi",
   "telefon": null,
   "web": "https://goodplaceveterinerklinigi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/goodplaceveterinerklinigi"
+   }
+  ],
   "calisma_saatleri": "24/7",
   "randevu": null,
   "engelli_erisimi": null,
@@ -18115,7 +18291,8 @@
   "osm_url": "https://www.openstreetmap.org/node/14405721146",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-21",
+  "logo": "https://goodplaceveterinerklinigi.com/assets/images/Logo.png"
  },
  {
   "ad": "Gozvet",
@@ -18511,7 +18688,12 @@
   "mahalle": null,
   "telefon": "(0212) 669 84 69",
   "web": "http://fbf.bz/b/4kv",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -18524,7 +18706,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "b8ec5012-3b9b-40f7-abb2-b03d99648f8b"
+  "overture_id": "b8ec5012-3b9b-40f7-abb2-b03d99648f8b",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Gözlüklü Veteriner Kliniği",
@@ -18539,7 +18722,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.gozlukluveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gozlukluveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -18552,7 +18740,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "573223f5-9f34-401a-beb5-744ab5e62309"
+  "overture_id": "573223f5-9f34-401a-beb5-744ab5e62309",
+  "logo": "https://www.gozlukluveteriner.com/wp-content/uploads/2021/07/cropped-gozluklu-logo-icon-180x180.jpg"
  },
  {
   "ad": "Göztepe Veteriner Kliniği",
@@ -18675,8 +18864,13 @@
   "mahalle": "Gülbahar",
   "telefon": null,
   "web": "https://www.gulbagveteriner.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gulbagveterinerklinigi"
+   }
+  ],
+  "calisma_saatleri": "Mo 10:00-20:00; Tu 10:00-20:00; We 10:00-20:00; Th 10:00-20:00; Fr 10:00-20:00; Sa 10:00-20:00; Su 10:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.0759164,
@@ -18687,7 +18881,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "f953f9d5-5db2-4156-8b6a-9dbaab42e381"
+  "overture_id": "f953f9d5-5db2-4156-8b6a-9dbaab42e381",
+  "logo": "https://www.gulbagveteriner.com/wp-content/uploads/2022/06/gulbag-logo-1.webp"
  },
  {
   "ad": "Gültepe Veteriner Kliniği",
@@ -18702,7 +18897,12 @@
   "mahalle": null,
   "telefon": "(0212) 270 13 90",
   "web": "http://www.gultepeveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gultepe.veteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -18714,7 +18914,8 @@
   "fsq_id": "53de5e0f498e52c3d212847d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://gultepeveteriner.com/wp-content/uploads/2023/05/gultepe-veteriner-klinigi-logo.webp"
  },
  {
   "ad": "Gültepe Veteriner Kliniği",
@@ -18730,7 +18931,12 @@
   "mahalle": null,
   "telefon": "(0212) 270 13 90",
   "web": "http://www.gultepeveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gultepe.veteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -18743,7 +18949,8 @@
   "overture_id": "dbbd3039-92d7-45ea-bb1a-21db63898c42",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://gultepeveteriner.com/wp-content/uploads/2023/05/gultepe-veteriner-klinigi-logo.webp"
  },
  {
   "ad": "Gümüsdere Kurban Adak",
@@ -19839,7 +20046,12 @@
   "mahalle": null,
   "telefon": "(0212) 258 24 60",
   "web": "http://fbf.bz/b/8HX",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -19852,7 +20064,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "d89a7c28-8279-408b-a83f-cc93dfe181e9"
+  "overture_id": "d89a7c28-8279-408b-a83f-cc93dfe181e9",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Hayvan Hastanesi",
@@ -19881,7 +20094,8 @@
   "overture_id": "b10ae059-6f02-4d69-9cff-8ff05d33b4ad",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg"
  },
  {
   "ad": "Hayvan Sagligi Burosu",
@@ -20261,7 +20475,12 @@
   "mahalle": null,
   "telefon": "(0216) 479 02 02",
   "web": "http://fbf.bz/b/4rW",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -20274,7 +20493,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ebd1d181-3857-433c-b4d4-6a0dde2c18db"
+  "overture_id": "ebd1d181-3857-433c-b4d4-6a0dde2c18db",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Hobi Kuluçka",
@@ -20412,7 +20632,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.hospetall.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/hospetall"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -21188,7 +21413,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://joiepet.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/joiepetveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -21201,7 +21431,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "3ce452c1-8369-4a9a-a51c-0525ed453665"
+  "overture_id": "3ce452c1-8369-4a9a-a51c-0525ed453665",
+  "logo": "https://joiepet.com/wp-content/uploads/2024/06/cropped-joiepet_logo_favicon-180x180.png"
  },
  {
   "ad": "Joje Veteriner Klinigi",
@@ -22375,7 +22606,12 @@
   "mahalle": null,
   "telefon": "(0212) 325 42 44",
   "web": "http://fbf.bz/b/8Et",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22387,7 +22623,8 @@
   "fsq_id": "4fce9387e4b084fb794a74aa",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Kemer Country Elmayra Veteriner",
@@ -22530,7 +22767,8 @@
   "overture_id": "f9b8fd56-9ee6-4cba-ab85-5cbb1bdb37e3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
  },
  {
   "ad": "Kemerköy Veteriner Kliniği",
@@ -22804,7 +23042,12 @@
   "mahalle": null,
   "telefon": "(0216) 658 72 98",
   "web": "http://fbf.bz/b/4A0",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -22816,7 +23059,8 @@
   "fsq_id": "4fc7fcd3e4b047cf1b096a89",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Klinik",
@@ -23718,7 +23962,12 @@
   "mahalle": null,
   "telefon": "+90 212 291 32 12",
   "web": "https://kutupvet.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kutupvet"
+   }
+  ],
   "calisma_saatleri": "24/7",
   "randevu": null,
   "engelli_erisimi": null,
@@ -23730,7 +23979,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "3c6d52fb-15af-45cf-ac7e-cfd0747de93f"
+  "overture_id": "3c6d52fb-15af-45cf-ac7e-cfd0747de93f",
+  "logo": "https://kutupvet.com/wp-content/uploads/2024/11/icon-300x300.png"
  },
  {
   "ad": "Kutup Veteriner Kliniği",
@@ -23808,7 +24058,7 @@
     "deger": "https://instagram.com/kuzguncuk_veteriner"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 10:00-20:00; Tu 10:00-20:00; We 10:00-20:00; Th 10:00-20:00; Fr 10:00-20:00; Sa 10:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.03587318300532,
@@ -23820,7 +24070,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "9c9032fa-203e-4cfb-aa2e-0838fe929add"
+  "overture_id": "9c9032fa-203e-4cfb-aa2e-0838fe929add",
+  "logo": "https://kuzguncukveteriner.com.tr/images/kuzguncuk-logo-320.png"
  },
  {
   "ad": "Kuçu Koçu",
@@ -24416,9 +24667,14 @@
   "il": null,
   "ilce": "Bayrampaşa",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902126740796",
   "web": "http://www.lariavet.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/lariaveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -24431,7 +24687,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "b3f8bf60-7651-4ebb-845b-afcd104e30fb"
+  "overture_id": "b3f8bf60-7651-4ebb-845b-afcd104e30fb",
+  "logo": "https://www.lariavet.com/images/laria-logo.png"
  },
  {
   "ad": "Lavida Vet Veteriner Kliniği",
@@ -24592,7 +24849,12 @@
   "mahalle": null,
   "telefon": "(0212) 324 05 05",
   "web": "https://leventcityveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/leventcityvet"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -24605,7 +24867,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "d58eafb5-67e0-46fa-98d5-91039a94ef56"
+  "overture_id": "d58eafb5-67e0-46fa-98d5-91039a94ef56",
+  "logo": "https://leventcityveteriner.com/wp-content/uploads/2023/01/iyi-veteriner-logosu-e1680005803979.png"
  },
  {
   "ad": "Levent Koala Veteriner Klinigi",
@@ -24711,7 +24974,12 @@
   "mahalle": null,
   "telefon": "(0212) 324 05 05",
   "web": "https://leventcityveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/leventcityvet"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -24723,7 +24991,8 @@
   "fsq_id": "662f79d7fa9ef21894be2c87",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://leventcityveteriner.com/wp-content/uploads/2023/01/iyi-veteriner-logosu-e1680005803979.png"
  },
  {
   "ad": "Leventcity Veteriner",
@@ -24738,7 +25007,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://leventcityveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/leventcityvet"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -24750,7 +25024,8 @@
   "fsq_id": "6584e148f449ef4449b7ee9c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://leventcityveteriner.com/wp-content/uploads/2023/01/iyi-veteriner-logosu-e1680005803979.png"
  },
  {
   "ad": "Leylek Vet Maltepe Veteriner Kliniği",
@@ -25313,7 +25588,12 @@
   "mahalle": "19 Mayıs Mahallesi",
   "telefon": "(0216) 386 77 52",
   "web": "https://luckypet.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/luckypet.veteriner.klinigi"
+   }
+  ],
   "calisma_saatleri": "Mo-Su 09:30-19:00",
   "randevu": null,
   "engelli_erisimi": null,
@@ -25325,7 +25605,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "74cb367e-4fe2-4913-90c4-a1b72f574d7c"
+  "overture_id": "74cb367e-4fe2-4913-90c4-a1b72f574d7c",
+  "logo": "https://luckypet.com.tr/wp-content/uploads/2021/02/LuckyPetLogoImage100_100.png"
  },
  {
   "ad": "Luckynın cıcı veterınerı",
@@ -26360,7 +26641,12 @@
   "mahalle": null,
   "telefon": "(0216) 347 49 42",
   "web": "http://fbf.bz/b/7rv",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -26372,7 +26658,8 @@
   "fsq_id": "4fce25a1e4b05f3297ba82c0",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "MarsPet Grooming Studio",
@@ -26497,7 +26784,12 @@
   "mahalle": null,
   "telefon": "(0212) 323 33 00",
   "web": "http://www.maslakveterinerklinigi.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/maslakveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -26995,7 +27287,12 @@
   "mahalle": null,
   "telefon": "+902128830878",
   "web": "http://fbf.bz/b/ggI",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -27007,7 +27304,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "984493bf-37a1-4477-9b92-96c337e48845"
+  "overture_id": "984493bf-37a1-4477-9b92-96c337e48845",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Medipark Veteriner Kliniği",
@@ -27234,7 +27532,8 @@
   "osm_url": "https://www.openstreetmap.org/node/4507896220",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-14"
+  "son_gorulme": "2026-12-14",
+  "logo": "https://www.megavet.com.tr/apple-touch-icon.png"
  },
  {
   "ad": "Megavet Veteriner Kliniği",
@@ -27468,7 +27767,12 @@
   "mahalle": null,
   "telefon": "(0212) 260 61 52",
   "web": "http://fbf.bz/b/4rV",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -27480,7 +27784,8 @@
   "fsq_id": "4fc8eea1e4b02e99be8bac13",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Mert Veteriner Kliniği",
@@ -28085,7 +28390,12 @@
   "mahalle": null,
   "telefon": "(0212) 572 35 36",
   "web": "http://fbf.bz/b/4lT",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -28097,7 +28407,8 @@
   "fsq_id": "4fc8ec3ae4b04d3e91f645e8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Minion Veteriner Kliniği",
@@ -28167,7 +28478,12 @@
   "mahalle": null,
   "telefon": "(0216) 428 06 41",
   "web": "http://fbf.bz/b/3Z5",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -28180,7 +28496,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "2a1acda4-66c8-43f1-93ed-fd031734231b"
+  "overture_id": "2a1acda4-66c8-43f1-93ed-fd031734231b",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Minouvet Veteriner Klinigi",
@@ -28224,7 +28541,12 @@
   "mahalle": null,
   "telefon": "(0216) 428 06 41",
   "web": "http://fbf.bz/b/3Z5",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -28236,7 +28558,8 @@
   "fsq_id": "4fcd56b6e4b0d65e8ad8e99c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Mirvet Veteriner Kliniği",
@@ -28409,7 +28732,7 @@
   "il": null,
   "ilce": "Kadıköy",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "02163364696",
   "web": "https://modaveteriner.com",
   "sosyal": [
    {
@@ -28428,7 +28751,8 @@
   "fsq_id": "693e9fb2bfc8db629d15aad9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://modaveteriner.com/wp-content/uploads/2025/03/cropped-logo-moda-veteriner-180x180.png"
  },
  {
   "ad": "ModaVet Veteriner Kliniği",
@@ -28735,7 +29059,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ee1a510c-52ab-4c37-96c3-30c5c4dca789"
+  "overture_id": "ee1a510c-52ab-4c37-96c3-30c5c4dca789",
+  "logo": "https://static.wixstatic.com/media/ddd8a4_730a24bfc82240508eade02ac040a1b9%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ddd8a4_730a24bfc82240508eade02ac040a1b9%7Emv2.jpg"
  },
  {
   "ad": "Multivet Veteriner Klinigi 7/24 Acil",
@@ -29329,7 +29654,12 @@
   "mahalle": null,
   "telefon": "(0212) 593 98 63",
   "web": "http://fbf.bz/b/4i0",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -29341,7 +29671,8 @@
   "fsq_id": "4fcd6542e4b02734d44a048a",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Neşeli Pet Otel",
@@ -29399,7 +29730,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "6a7d5092-2ca1-4f02-9f6d-df798e6cb8a2"
+  "overture_id": "6a7d5092-2ca1-4f02-9f6d-df798e6cb8a2",
+  "logo": "https://static.wixstatic.com/media/44f677_4acf00f2629148ea8a21e444ef16bef1%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/44f677_4acf00f2629148ea8a21e444ef16bef1%7Emv2.png"
  },
  {
   "ad": "Nisantasi Veteriner Klinigi",
@@ -29532,7 +29864,12 @@
   "mahalle": null,
   "telefon": "(0212) 234 73 00",
   "web": "http://fbf.bz/b/4A1",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -29545,7 +29882,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "dde606d4-ad22-4afa-a95c-641e5965b8ac"
+  "overture_id": "dde606d4-ad22-4afa-a95c-641e5965b8ac",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Nişantaşı Veteriner Polikliniği",
@@ -30147,7 +30485,12 @@
   "mahalle": null,
   "telefon": "(0216) 567 10 29",
   "web": "http://fbf.bz/b/7td",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -30159,7 +30502,8 @@
   "fsq_id": "4fce268de4b01ca7e3dc2ed8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Ortakoy bebegin veterineri",
@@ -30676,7 +31020,8 @@
   "fsq_id": "4c3352b0452620a1b75e230f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://papsivet.com/Content/images/papsi-favicon/apple-icon-114x114.png"
  },
  {
   "ad": "Papyon Veteriner Kliniği",
@@ -30724,7 +31069,12 @@
   "mahalle": null,
   "telefon": "(0212) 632 64 68",
   "web": "http://fbf.bz/b/89Y",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -30736,7 +31086,8 @@
   "fsq_id": "4fce5fffe4b0ef380fe9f9d8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Park Pet Shop",
@@ -31256,7 +31607,12 @@
   "mahalle": null,
   "telefon": "(0212) 471 16 75",
   "web": "http://fbf.bz/b/6j3",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -31269,7 +31625,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "19d9b11e-efea-48e5-b4ad-30baa5164fcb"
+  "overture_id": "19d9b11e-efea-48e5-b4ad-30baa5164fcb",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Pati Veteriner Polikliniği",
@@ -32158,7 +32515,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://patitepeveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/patitepeveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -32171,7 +32533,8 @@
   "overture_id": "e4ad4312-bc51-48e0-a08b-5f5ff6d04dea",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://img1.wsimg.com/isteam/ip/a05fabec-70b6-49c5-9c60-a1eb8200fd67/favicon/5447687e-9b47-49dd-994b-03ca58b22f2a.jpg/:/rs=w:57,h:57,m"
  },
  {
   "ad": "Pativet",
@@ -32414,7 +32777,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.pawartpetsalon.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/pawartpetsalon"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -32427,7 +32795,8 @@
   "overture_id": "87890916-b3b1-4a6f-86cf-5d65b2db2a2e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.pawartpetsalon.com/apple-icon.png?f837c87d88581203"
  },
  {
   "ad": "Paw Center Veteriner Kliniği",
@@ -32662,7 +33031,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://pawsco.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/pawssandco"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -32674,7 +33048,8 @@
   "fsq_id": "6946707453d451034dd4d291",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://pawsco.com.tr/wp-content/uploads/2022/06/powsco-logo-v2.webp"
  },
  {
   "ad": "Pawz Up Pet Kuafor",
@@ -34092,7 +34467,12 @@
   "mahalle": null,
   "telefon": "(0216) 410 85 99",
   "web": "http://fbf.bz/b/7uo",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -34104,7 +34484,8 @@
   "fsq_id": "4fce2e2ce4b0083fcc79c7e6",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Pet Nakil",
@@ -34228,8 +34609,13 @@
   "mahalle": null,
   "telefon": "(0212) 259 92 90",
   "web": "http://www.petsmartveteriner.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/petsmartvet"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:30-19:00; Tu 09:30-19:00; We 09:30-19:00; Th 09:30-19:00; Fr 09:30-19:00; Sa 09:30-19:00; Su 09:30-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.052206,
@@ -34241,7 +34627,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "e9b0b77d-fb1d-429d-903f-43420d4d4bce"
+  "overture_id": "e9b0b77d-fb1d-429d-903f-43420d4d4bce",
+  "logo": "https://petsmartveteriner.com/_content/Petsmart.Core/img/site/logo/logo-original.png"
  },
  {
   "ad": "Pet Smart",
@@ -34385,7 +34772,8 @@
   "overture_id": "f37d12e0-b246-404f-9d96-e79951f7b2f1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.parastorage.com/client/pfavico.ico"
  },
  {
   "ad": "Pet Way",
@@ -34565,7 +34953,12 @@
   "mahalle": null,
   "telefon": "(0216) 441 88 63",
   "web": "http://fbf.bz/b/8rs",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -34578,7 +34971,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "7e83cb9e-4776-4856-964a-6f50b475544b"
+  "overture_id": "7e83cb9e-4776-4856-964a-6f50b475544b",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "PetAngel Veteriner Kliniği",
@@ -35160,7 +35554,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.pethomeveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/pethomeveterinerpoliklinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -35398,7 +35797,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "59152aa2-8836-4d51-9e1c-71d362b5d5b7"
+  "overture_id": "59152aa2-8836-4d51-9e1c-71d362b5d5b7",
+  "logo": "http://www.petist.net/wp-content/uploads/2021/12/cropped-ghghghgh-180x180.jpg"
  },
  {
   "ad": "Petit Veteriner Kliniği",
@@ -35454,7 +35854,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "1a9fec33-3aa0-4923-80dc-2f49b080d907"
+  "overture_id": "1a9fec33-3aa0-4923-80dc-2f49b080d907",
+  "logo": "https://secure.gravatar.com/blavatar/b03715c13bf8423fdb95dc165b8b6b212482dcfb26713f1b6fb1b8cd5107449f?s=114"
  },
  {
   "ad": "Petite Veteriner Kliniği",
@@ -35481,7 +35882,8 @@
   "fsq_id": "53e8845e498e7e37f3ed5a07",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://secure.gravatar.com/blavatar/b03715c13bf8423fdb95dc165b8b6b212482dcfb26713f1b6fb1b8cd5107449f?s=114"
  },
  {
   "ad": "Petito",
@@ -35942,7 +36344,12 @@
   "mahalle": null,
   "telefon": "(0212) 873 93 23",
   "web": "https://www.petmania.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/petmaniaveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -35955,7 +36362,8 @@
   "overture_id": "b4baea6d-eb1a-4751-b7fa-86a3c00fffbf",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.petmania.com.tr/wp-content/uploads/2021/02/cropped-WhatsApp-Image-2021-02-19-at-12.43.02-180x180.jpeg"
  },
  {
   "ad": "Petmania Veteriner Klinigi",
@@ -35987,7 +36395,8 @@
   "fsq_id": "4da2c21f22a5f04da0481655",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.petmania.com.tr/wp-content/uploads/2021/02/cropped-WhatsApp-Image-2021-02-19-at-12.43.02-180x180.jpeg"
  },
  {
   "ad": "Petmed Veteriner Kliniği",
@@ -36488,7 +36897,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.petricorvet.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/petricorveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -36516,7 +36930,12 @@
   "mahalle": null,
   "telefon": "(0212) 291 31 01",
   "web": "http://fbf.bz/b/85G",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -36528,7 +36947,8 @@
   "fsq_id": "4fc919ebe4b01d030bc0da78",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Petrium Veteriner Kliniği Bakırköy",
@@ -36543,7 +36963,12 @@
   "mahalle": null,
   "telefon": "(0212) 542 27 77",
   "web": "http://fbf.bz/b/6S5",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -36555,7 +36980,8 @@
   "fsq_id": "4fc84c6ae4b0ab3d65612bac",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Pets Care Center",
@@ -36624,7 +37050,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.petsultimateveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/petsultimate_vetclinik"
+   }
+  ],
   "calisma_saatleri": "Mo-Su 09:00-00:00",
   "randevu": null,
   "engelli_erisimi": null,
@@ -36635,7 +37066,8 @@
   "osm_url": "https://www.openstreetmap.org/node/12151452650",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-21",
+  "logo": "https://www.petsultimateveteriner.com/assets/images/Clinic/logo/apple-touch-icon.png"
  },
  {
   "ad": "Pets Veteriner klinigi",
@@ -36874,8 +37306,13 @@
   "mahalle": null,
   "telefon": "(0212) 259 92 90",
   "web": "http://www.petsmartveteriner.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/petsmartvet"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:30-19:00; Tu 09:30-19:00; We 09:30-19:00; Th 09:30-19:00; Fr 09:30-19:00; Sa 09:30-19:00; Su 09:30-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.05263065584616,
@@ -36886,7 +37323,8 @@
   "fsq_id": "56668eaa498e8aba87f9cc9d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://petsmartveteriner.com/_content/Petsmart.Core/img/site/logo/logo-original.png"
  },
  {
   "ad": "Petstory Evcil Hayvan Magazasi",
@@ -37141,7 +37579,8 @@
   "overture_id": "462bebb3-a6f0-435a-824d-abaf7588ccc4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
  },
  {
   "ad": "Petwell Veteriner Kliniği",
@@ -37267,7 +37706,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://petpouf.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/thelitterrobot"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -37435,7 +37879,12 @@
   "mahalle": null,
   "telefon": "+90 212 267 40 69; +90 212 267 40 70",
   "web": "https://www.planetpetvet.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/planetpet_gayrettepe"
+   }
+  ],
   "calisma_saatleri": "Mo-Sa 09:00-20:00; Su 10:00-18:00",
   "randevu": null,
   "engelli_erisimi": "limited",
@@ -37862,7 +38311,12 @@
   "mahalle": null,
   "telefon": "(0216) 375 31 53",
   "web": "http://fbf.bz/b/4A2",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -37874,7 +38328,8 @@
   "fsq_id": "4fc7fcdfe4b0ab3d6533de08",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Protekt Uğraş Kaynarca",
@@ -38318,7 +38773,8 @@
   "fsq_id": "5c3e66a7054e29002cb1430f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://ranteveteriner.com.tr/wp-content/uploads/2025/09/554-300x300.png"
  },
  {
   "ad": "Red Kit Veteriner Kliniği",
@@ -39246,7 +39702,12 @@
   "mahalle": null,
   "telefon": "(0216) 423 00 45",
   "web": "http://www.eliteveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/eliteveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -39259,7 +39720,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "2d1f9dc4-0ce4-4a55-b208-822ef488c7e7"
+  "overture_id": "2d1f9dc4-0ce4-4a55-b208-822ef488c7e7",
+  "logo": "http://www.eliteveteriner.com/media/2pfjcqzt/favicon-96x96.png"
  },
  {
   "ad": "Sancaktepe Veteriner Kliniği",
@@ -39275,7 +39737,7 @@
   "telefon": "(0216) 622 70 02",
   "web": "http://www.sancaktepeveteriner.com",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo-Sa 09:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.99770843629365,
@@ -39287,7 +39749,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "b9129b20-f63d-43f2-a6ee-122ec82a98aa"
+  "overture_id": "b9129b20-f63d-43f2-a6ee-122ec82a98aa",
+  "logo": "https://www.sancaktepeveteriner.com/assets/logo.png"
  },
  {
   "ad": "Sansli Pati",
@@ -39918,8 +40381,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://marcaveteriner.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/marcaveteriner"
+   }
+  ],
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.00273895263672,
@@ -39931,7 +40399,8 @@
   "overture_id": "9813b4ee-16e5-4afa-88e8-a86e082084d0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://marcaveteriner.com/assets/img/logo.png"
  },
  {
   "ad": "Seja Pet Bebek",
@@ -40691,7 +41160,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.siyendiveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/siyendiveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -40703,7 +41177,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "e2c5d4fe-ddf3-4446-a443-f265a162079b"
+  "overture_id": "e2c5d4fe-ddf3-4446-a443-f265a162079b",
+  "logo": "https://siyendiveteriner.com/wp-content/uploads/2025/01/cropped-logoo-180x180.png"
  },
  {
   "ad": "Skyvet Veteriner Kliniği",
@@ -40744,7 +41219,12 @@
   "mahalle": "Cevatpaşa",
   "telefon": "(0212) 617 58 00",
   "web": "https://www.smokinveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/smokinveterinerklinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -40756,7 +41236,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "a259de9f-b892-49f0-b2ec-9ddfc56e4804"
+  "overture_id": "a259de9f-b892-49f0-b2ec-9ddfc56e4804",
+  "logo": "https://www.smokinveteriner.com/wp-content/uploads/2022/12/smokin-vet-logo.png"
  },
  {
   "ad": "Snoopy Kopek Kuaforu",
@@ -40801,7 +41282,12 @@
   "mahalle": null,
   "telefon": "(0216) 361 30 29",
   "web": "http://fbf.bz/b/3vK",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -40813,7 +41299,8 @@
   "fsq_id": "4fcd433ce4b00c762cbb88be",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "SoliS Veteriner Kliniği",
@@ -41451,7 +41938,12 @@
   "mahalle": null,
   "telefon": "(0212) 694 17 32",
   "web": "http://fbf.bz/b/4oS",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -41463,7 +41955,8 @@
   "fsq_id": "4fc8ed68e4b0c2090e6b22be",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Sürpriz Pet Kuaförü",
@@ -41524,7 +42017,8 @@
   "fsq_id": "659454a0b871376bbaa47354",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://siyendiveteriner.com/wp-content/uploads/2025/01/cropped-logoo-180x180.png"
  },
  {
   "ad": "THY Periyodik Muayene Çilesi",
@@ -42638,7 +43132,12 @@
   "mahalle": null,
   "telefon": "(0212) 571 35 86",
   "web": "http://fbf.bz/b/4rT",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -42650,7 +43149,8 @@
   "fsq_id": "4fc8ee9be4b03b98c10a7b0c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Trendvet",
@@ -43468,10 +43968,15 @@
   "il": null,
   "ilce": "Maltepe",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902126214951",
   "web": "http://universalfatihhastaneleri.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/universalfatihveteriner"
+   }
+  ],
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.94613265991211,
@@ -43483,7 +43988,8 @@
   "overture_id": "65012131-f1c2-486f-8550-96734299a8f5",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://universalfatihhastaneleri.com/images/universal-fatih-logo.webp"
  },
  {
   "ad": "Universal Vethast (Fatih Hayvan Hastanesi)",
@@ -43510,7 +44016,8 @@
   "fsq_id": "68b58dd8952bf677ba8a969d",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://static.wixstatic.com/media/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/9ce6ca_bb200c76b05349868beab6e9e9356ac0%7Emv2.jpg"
  },
  {
   "ad": "Univet Hayvan Hastanesi",
@@ -43552,9 +44059,14 @@
   "il": null,
   "ilce": "Üsküdar",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "4440875",
   "web": "https://www.uskudar.bel.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/uskudarbld"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -43891,7 +44403,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.vet34.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vet34_veteriner_klinigi"
+   }
+  ],
   "calisma_saatleri": "24/7",
   "randevu": null,
   "engelli_erisimi": null,
@@ -43903,7 +44420,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "368760da-d310-423d-b08c-147edefe218b"
+  "overture_id": "368760da-d310-423d-b08c-147edefe218b",
+  "logo": "https://vet34.com/images/logo/logo.png"
  },
  {
   "ad": "VETCİTY Veteriner Kliniği",
@@ -44115,7 +44633,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.vadistanbulveterinerklinigi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vadistanbulveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -44128,7 +44651,8 @@
   "overture_id": "167ef285-3209-4307-91a7-090748cc6c4d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://vadistanbulveterinerklinigi.com/wp-content/uploads/2025/11/cropped-logo-alt-180x180.png"
  },
  {
   "ad": "Valens Veteriner Kliniği",
@@ -44525,7 +45049,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ff50aeb0-57fd-4c8f-99ce-84e7d38e0be4"
+  "overture_id": "ff50aeb0-57fd-4c8f-99ce-84e7d38e0be4",
+  "logo": "http://www.vet-center.com/content/vetcenter/images/apple-icon-57x57.png"
  },
  {
   "ad": "Vet Check Veteriner Kliniği",
@@ -44774,7 +45299,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "f665f983-ca9e-41c6-8786-7ad83a823e0a"
+  "overture_id": "f665f983-ca9e-41c6-8786-7ad83a823e0a",
+  "logo": "https://www.vetmedi.com.tr/wp-content/uploads/cropped-VETMEDI-icon-square.png"
  },
  {
   "ad": "Vet Plus Veteriner Kliniği",
@@ -44967,7 +45493,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "625caa30-48ca-474e-aa2c-b7f5680ad23f"
+  "overture_id": "625caa30-48ca-474e-aa2c-b7f5680ad23f",
+  "logo": "https://veteriner24.com/wp-content/uploads/2024/08/VetZone112px.png"
  },
  {
   "ad": "Vet Zone Veteriner Kliniği",
@@ -45027,7 +45554,8 @@
   "osm_url": "https://www.openstreetmap.org/node/12089948366",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-14"
+  "son_gorulme": "2026-12-14",
+  "logo": "https://veteriner24.com/wp-content/uploads/2024/08/VetZone112px.png"
  },
  {
   "ad": "Vet Ümraniye Veteriner Kliniği (VETÜMRANİYE)",
@@ -45082,7 +45610,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "6f33159f-be6b-4442-9567-ee3c0044ec8b"
+  "overture_id": "6f33159f-be6b-4442-9567-ee3c0044ec8b",
+  "logo": "http://vets-klinik.com/725b756a69a7d4c235070e51acd85560.png"
  },
  {
   "ad": "Vet's",
@@ -45107,7 +45636,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "6f33159f-be6b-4442-9567-ee3c0044ec8b"
+  "overture_id": "6f33159f-be6b-4442-9567-ee3c0044ec8b",
+  "logo": "http://vets-klinik.com/725b756a69a7d4c235070e51acd85560.png"
  },
  {
   "ad": "Vet's Clinic Veteriner Kliniği",
@@ -45232,7 +45762,12 @@
   "mahalle": null,
   "telefon": "(0212) 789 69 69",
   "web": "http://fbf.bz/b/3ZV",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -45244,7 +45779,8 @@
   "fsq_id": "4fcd5710e4b0ac5f602b8ffb",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Vet-çizmelikedi Veteriner Polikliniği",
@@ -45377,7 +45913,7 @@
     "deger": "https://instagram.com/vet216kosuyolu"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.008503,
@@ -45389,7 +45925,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "80e841c9-44f4-48ed-873c-2bdff15864db"
+  "overture_id": "80e841c9-44f4-48ed-873c-2bdff15864db",
+  "logo": "https://vet216kosuyolu.com/wp-content/uploads/2022/10/VET216-VETERINER-POLIKLINIGI.png"
  },
  {
   "ad": "Vet24 Veteriner Muayenehanesi",
@@ -46082,7 +46619,7 @@
   "telefon": null,
   "web": "https://vetassist.com.tr",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.999507,
@@ -46093,7 +46630,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "b18c91f0-1bb5-45ea-8aca-3d85aaaf0959"
+  "overture_id": "b18c91f0-1bb5-45ea-8aca-3d85aaaf0959",
+  "logo": "https://vetassist.com.tr/tema/genel/uploads/logo/vetassistbeyaz.png"
  },
  {
   "ad": "Vetcenter Veteriner Kliniği Tıp Merkezi",
@@ -46367,7 +46905,12 @@
   "mahalle": null,
   "telefon": "(0212) 241 81 01",
   "web": "http://fbf.bz/b/6Pf",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -46379,7 +46922,8 @@
   "fsq_id": "4fc908b1e4b03b98c11cae16",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Veterinary",
@@ -47222,7 +47766,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.veterineranadolu.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/veterineranadolu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -47251,7 +47800,12 @@
   "mahalle": null,
   "telefon": "(0212) 694 02 55",
   "web": "http://www.veterinerhekim.net/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/veterinerhekim.nett"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -47264,7 +47818,8 @@
   "overture_id": "928eae33-0093-4e29-a98a-044176520bc6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://veterinerhekim.net/wp-content/themes/veterinerhekim/assets/img/favicon.png"
  },
  {
   "ad": "Veterineria",
@@ -47279,7 +47834,12 @@
   "mahalle": null,
   "telefon": "(0216) 465 01 52",
   "web": "http://fbf.bz/b/3ZS",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -47291,7 +47851,8 @@
   "fsq_id": "4fcd570be4b0ef380f9875f5",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Veterineria",
@@ -47638,7 +48199,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "2660b580-153d-4605-a368-07e559c5b060"
+  "overture_id": "2660b580-153d-4605-a368-07e559c5b060",
+  "logo": "https://vetexpertvtm.com/assets/favicon/apple-touch-icon.png"
  },
  {
   "ad": "Vetexpert",
@@ -48325,7 +48887,7 @@
   "il": null,
   "ilce": "Küçükçekmece",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902127031474",
   "web": "https://www.vetirix.com",
   "sosyal": [
    {
@@ -48345,7 +48907,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ae9093fe-7dac-4694-9659-f69113f1195b"
+  "overture_id": "ae9093fe-7dac-4694-9659-f69113f1195b",
+  "logo": "https://assets.zyrosite.com/A1aJ1kGDa1UEObvQ/logomuz-YbN9n56BxVie0Mz9.svg"
  },
  {
   "ad": "Vetirix Veteriner Kliniği",
@@ -48797,7 +49360,12 @@
   "mahalle": null,
   "telefon": "(0216) 410 36 80",
   "web": "http://fbf.bz/b/77A",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -48810,7 +49378,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "9ddfe2e1-b846-4fc1-8b20-6499f0fc5409"
+  "overture_id": "9ddfe2e1-b846-4fc1-8b20-6499f0fc5409",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Vetlanta Veteriner Kliniği",
@@ -48908,7 +49477,7 @@
   "il": null,
   "ilce": "Bahçelievler",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+908502232930",
   "web": "http://www.vetlines.com.tr/",
   "sosyal": [],
   "calisma_saatleri": null,
@@ -48923,7 +49492,8 @@
   "overture_id": "a6294f0e-bea4-405f-b97f-d4db0680fb33",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://vetlines.com.tr/wp-content/uploads/2025/04/cropped-Sites-Favicons-08-180x180.png"
  },
  {
   "ad": "Vetline for Livestock & Poultry",
@@ -48937,7 +49507,7 @@
   "il": null,
   "ilce": "Bahçelievler",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+908502232930",
   "web": "http://www.vetlines.com.tr/",
   "sosyal": [],
   "calisma_saatleri": null,
@@ -48952,7 +49522,8 @@
   "overture_id": "e5b9232a-2e79-435c-abd9-d96757e47fdc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://vetlines.com.tr/wp-content/uploads/2025/04/cropped-Sites-Favicons-08-180x180.png"
  },
  {
   "ad": "Vetlion Veteriner Kliniği",
@@ -49082,7 +49653,12 @@
   "mahalle": null,
   "telefon": "(0216) 463 03 72",
   "web": "https://www.vetmania.net/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vet.serhatgurel"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -49094,7 +49670,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "d5b6b0a3-3ba4-49a6-adcc-c8c76ff0b082"
+  "overture_id": "d5b6b0a3-3ba4-49a6-adcc-c8c76ff0b082",
+  "logo": "https://www.vetmania.net/wp-content/uploads/2026/10/favicon.webp"
  },
  {
   "ad": "Vetmania Veteriner Kliniği",
@@ -49246,7 +49823,12 @@
   "mahalle": "Aziz Mahmut Hüdayi",
   "telefon": null,
   "web": "https://www.vetmedicaklinigi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vetmedicavetklinigi"
+   }
+  ],
   "calisma_saatleri": "24/7",
   "randevu": null,
   "engelli_erisimi": null,
@@ -49257,7 +49839,8 @@
   "osm_url": "https://www.openstreetmap.org/way/840804037",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-21",
+  "logo": "https://www.vetmedicaklinigi.com/images/icons/apple-touch-icon-57x57.png"
  },
  {
   "ad": "Vetmedica Veteriner Kliniği",
@@ -49362,9 +49945,14 @@
   "il": null,
   "ilce": "Maltepe",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "02163631363",
   "web": "http://www.vetmemorial.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vetmemorial"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -49390,7 +49978,12 @@
   "mahalle": "Sahrayıcedit Mahallesi",
   "telefon": "+90 216 363 1 363",
   "web": "http://www.vetmemorial.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vetmemorial"
+   }
+  ],
   "calisma_saatleri": "Mo-Sa 08:30-20:30",
   "randevu": null,
   "engelli_erisimi": null,
@@ -50646,7 +51239,12 @@
   "mahalle": null,
   "telefon": "(0212) 554 05 95",
   "web": "http://vivavetveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vivavetveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -50659,7 +51257,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "bfb8a211-008f-49ef-bc70-6b0dffc3498a"
+  "overture_id": "bfb8a211-008f-49ef-bc70-6b0dffc3498a",
+  "logo": "https://static.parastorage.com/client/pfavico.ico"
  },
  {
   "ad": "Vivovet Veteriner Klinigi",
@@ -51956,7 +52555,12 @@
   "mahalle": null,
   "telefon": "(0216) 434 52 11",
   "web": "http://fbf.bz/b/4kW",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -51968,7 +52572,8 @@
   "fsq_id": "4fc7f3bee4b09507a88b9c59",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Yılmaz petshop",
@@ -52348,7 +52953,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://zoomveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/zoomveteriner"
+   }
+  ],
   "calisma_saatleri": "10:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
@@ -52360,7 +52970,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "8df42480-af7f-4897-87d9-04ebcc84dd9b"
+  "overture_id": "8df42480-af7f-4897-87d9-04ebcc84dd9b",
+  "logo": "https://zoomveteriner.com/wp-content/uploads/2024/08/zoom-new-design-logo.webp"
  },
  {
   "ad": "Zoom Veteriner Kliniği",
@@ -52381,7 +52992,7 @@
     "deger": "https://instagram.com/zoomveteriner"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 10:00-20:00; Tu 10:00-20:00; We 10:00-20:00; Fr 10:00-20:00; Sa 10:00-20:00; Su 10:00-20:00; Th 12:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.97066942594629,
@@ -52392,7 +53003,8 @@
   "fsq_id": "58ca8f8c53051127f8717f47",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://zoomveteriner.com/wp-content/uploads/2024/08/zoom-new-design-logo.webp"
  },
  {
   "ad": "Zootopia Veteriner Kliniği",
@@ -52742,7 +53354,12 @@
   "mahalle": null,
   "telefon": "(0212) 864 32 33",
   "web": "http://www.farmaso.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/farmisolantiseptik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -52755,7 +53372,8 @@
   "overture_id": "159e7694-489a-4435-a1dc-b320eac0fc38",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://farmaso.com/wp-content/uploads/2019/02/farmaso-logo-web-1.png"
  },
  {
   "ad": "etiler veteriner muayenehanesi",
@@ -52938,7 +53556,12 @@
   "mahalle": null,
   "telefon": "(0216) 465 00 66",
   "web": "http://www.hisarpetcare.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/hisarpetcare"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -52951,7 +53574,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "f7795eaf-586f-4c67-aa26-b2dc99beb120"
+  "overture_id": "f7795eaf-586f-4c67-aa26-b2dc99beb120",
+  "logo": "https://hisarpetcare.com/wp-content/uploads/2019/01/cropped-hisarpet_favicon-180x180.png"
  },
  {
   "ad": "ideavet",
@@ -52994,7 +53618,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://ilgiveterinerklinigi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ilgivetklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -53076,7 +53705,12 @@
   "mahalle": "Fenerbahçe Mahallesi",
   "telefon": "+90 216 358 37 33",
   "web": "https://ixir.vet/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ixir_veteriner_klinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -53087,7 +53721,8 @@
   "osm_url": "https://www.openstreetmap.org/node/10300293709",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-14"
+  "son_gorulme": "2026-12-14",
+  "logo": "https://ixir.vet/wp-content/uploads/2019/08/cropped-bant-180x180.png"
  },
  {
   "ad": "luna petshop",
@@ -53337,7 +53972,8 @@
   "overture_id": "cd8a07cd-6a42-4878-8395-4fd6dd6130fb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media/9ce6ca_bf9cb78256ac47ed8a02c9ff3afeaf24%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/9ce6ca_bf9cb78256ac47ed8a02c9ff3afeaf24%7Emv2.png"
  },
  {
   "ad": "nöbet çıkışı",
@@ -53816,8 +54452,13 @@
   "mahalle": null,
   "telefon": "(0212) 299 66 33",
   "web": "https://tarabyapetcare.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/veterinertarabya"
+   }
+  ],
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.128998411784835,
@@ -53829,7 +54470,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "1c4b6dc9-4ce6-49d0-89b6-08f3f6b54453"
+  "overture_id": "1c4b6dc9-4ce6-49d0-89b6-08f3f6b54453",
+  "logo": "https://tarabyapetcare.com/wp-content/uploads/2026/02/tarabya-petcare-logo.webp"
  },
  {
   "ad": "uygunamama.com",
@@ -54088,7 +54730,8 @@
   "fsq_id": "5802242038fab67ef4eeb9d8",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://veteriner24.com/wp-content/uploads/2024/08/VetZone112px.png"
  },
  {
   "ad": "veterineria veteriner polikliniği",
@@ -54256,7 +54899,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "3b8811f8-abcf-4bba-9354-29bafe984578"
+  "overture_id": "3b8811f8-abcf-4bba-9354-29bafe984578",
+  "logo": "https://i0.wp.com/www.veticana.com/wp-content/uploads/2018/04/cropped-logo-1.png?fit=180%2C180"
  },
  {
   "ad": "vetistanbul veteriner kliniği",
@@ -54398,7 +55042,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "b985403a-96ca-4abe-89d5-900d4fd8a101"
+  "overture_id": "b985403a-96ca-4abe-89d5-900d4fd8a101",
+  "logo": "http://vitalveteriner.com/apple-touch-icon.png"
  },
  {
   "ad": "yonca",
@@ -54477,7 +55122,12 @@
   "mahalle": null,
   "telefon": "(0212) 660 40 37",
   "web": "http://fbf.bz/b/4kC",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -54490,7 +55140,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "dacf670c-117d-44a4-95d5-cb11d1a32472"
+  "overture_id": "dacf670c-117d-44a4-95d5-cb11d1a32472",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Çamçeşme Asm",
@@ -54750,7 +55401,8 @@
   "overture_id": "dd1efe2b-14c4-448c-aa98-fc8d005ffd00",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media/ed3fdd_85d53bccca314c859d48b59e9f5213e6%7Emv2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/ed3fdd_85d53bccca314c859d48b59e9f5213e6%7Emv2.jpg"
  },
  {
   "ad": "Çekmeköy Vet's Clinic Veteriner Polikliniği",
@@ -54904,7 +55556,8 @@
   "fsq_id": "673deaec286c37597fb9073c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.celikcesa.com.tr/wp-content/uploads/2024/07/Celik-Cesa-Logo.svg"
  },
  {
   "ad": "Çeliktepe Güvercin Severler Derneği",
@@ -54948,7 +55601,12 @@
   "mahalle": null,
   "telefon": "(0212) 923 10 24",
   "web": "http://www.gultepeveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gultepe.veteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -54961,7 +55619,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ffb715b9-64e7-49a5-850b-643158ba9940"
+  "overture_id": "ffb715b9-64e7-49a5-850b-643158ba9940",
+  "logo": "https://gultepeveteriner.com/wp-content/uploads/2023/05/gultepe-veteriner-klinigi-logo.webp"
  },
  {
   "ad": "Çeliktepe kuş sevenler derneği",
@@ -55867,7 +56526,8 @@
   "overture_id": "ac10fb57-e65f-4007-a4c9-82bd700bb982",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://fantasyescort25.xyz/wp-content/uploads/2026/12/icon-5844.png"
  },
  {
   "ad": "Ümraniye Veteriner",
@@ -55910,8 +56570,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://vetumayveteriner.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vetumayveteriner"
+   }
+  ],
+  "calisma_saatleri": "Mo 10:00-20:30; Tu 10:00-20:30; We 10:00-20:30; Th 10:00-20:30; Fr 10:00-20:30; Sa 10:00-20:30; Su 10:00-20:30",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.01701736450195,
@@ -55923,7 +56588,8 @@
   "overture_id": "df29c3a5-a531-4a56-95a5-d0a7ae531870",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.vetumayveteriner.com/assets/img/brand/logo-512.png?v=2"
  },
  {
   "ad": "Ümraniye Vita VETERİNER",
@@ -56518,7 +57184,12 @@
   "mahalle": null,
   "telefon": "(0212) 586 12 80",
   "web": "http://ilgiveterinerklinigi.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ilgivetklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -56933,7 +57604,12 @@
   "mahalle": null,
   "telefon": "(0216) 349 73 66",
   "web": "http://fbf.bz/b/7p6",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -56945,7 +57621,8 @@
   "fsq_id": "4fce252be4b0ad6f4ec38836",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "İstanbul Pet Oteli",
@@ -57422,7 +58099,12 @@
   "mahalle": null,
   "telefon": "(0216) 642 97 07",
   "web": "http://www.cekmekoyveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sansveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -57709,7 +58391,12 @@
   "mahalle": null,
   "telefon": "(0212) 580 78 78",
   "web": "http://fbf.bz/b/4A3",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -57721,7 +58408,8 @@
   "fsq_id": "4fc7fce3e4b0936e6efe2edc",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Şerifali Veteriner Kliniği | Ümraniye - Ataşehir",
@@ -57905,7 +58593,12 @@
   "mahalle": null,
   "telefon": "(0212) 607 17 00",
   "web": "https://www.sirinvet.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sirinvet"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -57977,7 +58670,8 @@
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ed99542b-21ea-4547-b112-df290a18d06e"
+  "overture_id": "ed99542b-21ea-4547-b112-df290a18d06e",
+  "logo": "https://sirinpati.com/wp-content/uploads/2026/10/sirinpati-bagcilar-veteriner-logo.webp"
  },
  {
   "ad": "Şişli Belediyesi Hayvan Barınağı",

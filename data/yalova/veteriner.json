@@ -2253,7 +2253,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.merkezveteriner.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gebzemerkezveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

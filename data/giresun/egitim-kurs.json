@@ -634,7 +634,12 @@
   "mahalle": null,
   "telefon": "(0454) 270 10 00",
   "web": "http://www.americanvip.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/americanvipturkey"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -648,7 +653,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "f7e4b540-92ef-43a6-ba96-fd9d74b577ab",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://americanvip.com.tr/upload/settings/logo.webp"
  },
  {
   "ad": "Giresun Bayrak Sürücü Kursu",

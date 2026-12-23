@@ -265,9 +265,14 @@
   "il": null,
   "ilce": "Merkez",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "0424 238 76 91",
   "web": "https://www.elazigzirvesurucukursu.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/buyukzirvesurucukursu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -280,7 +285,8 @@
   "overture_id": "c3150e1c-60da-44a1-9ac0-5b44f41b37d6",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.elazigzirvesurucukursu.com/wp-content/uploads/2020/11/logo-1.jpg"
  },
  {
   "ad": "Can Ediz Sanat ve Müzik Akademisi",
@@ -405,7 +411,12 @@
   "mahalle": null,
   "telefon": "(0424) 247 77 23",
   "web": "http://www.kapsamkariyer.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kapsam.kariyer"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

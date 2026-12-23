@@ -374,7 +374,12 @@
   "mahalle": null,
   "telefon": "(0288) 417 76 37",
   "web": "http://www.klinikaqua.com/en",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/aquadentalclinic"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -387,7 +392,8 @@
   "overture_id": "dd0bd161-5fd7-42a0-b38e-d16babe17cfd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://klinikaqua.com/wp-content/uploads/2023/12/aqua-wide-logo.png"
  },
  {
   "ad": "Deniz Baris",

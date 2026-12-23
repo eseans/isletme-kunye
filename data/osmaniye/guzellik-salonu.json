@@ -3356,8 +3356,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.essiguzellik.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/essiguzellik"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.06413269042969,
@@ -3369,7 +3374,8 @@
   "overture_id": "6223ff7e-0e87-48eb-b074-333ae992af0d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://essiguzellik.com/wp-content/uploads/2024/09/essi-logo.png"
  },
  {
   "ad": "Esteliva Estetik",

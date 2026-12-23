@@ -329,7 +329,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.aysegulsabuncu.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/psikologaysegulsabuncu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -342,7 +347,8 @@
   "overture_id": "ab05ce76-1917-43bf-bee1-3afd9d58f599",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.aysegulsabuncu.com/wp-content/uploads/2026/11/AS-favicon.png"
  },
  {
   "ad": "Ayyıldızdanışmanlık",
@@ -1724,8 +1730,13 @@
   "mahalle": null,
   "telefon": "(0850) 474 23 95",
   "web": "http://senemgorc.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/klinikpsk.senemgorc"
+   }
+  ],
+  "calisma_saatleri": "Tu 10:00-18:00; We 10:00-18:00; Th 10:00-18:00; Fr 10:00-18:00; Sa 10:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.22317123413086,
@@ -1737,7 +1748,8 @@
   "overture_id": "159dc858-e488-45ff-b820-018c2c70fe62",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://senemgorc.com/icon.svg?050f7f78828244b7"
  },
  {
   "ad": "Klinik Psikolog Şahin Uçar",

@@ -994,7 +994,8 @@
   "overture_id": "20a43773-a832-4b36-98d0-30cd384c4525",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.fizyoteam.com/wp-content/uploads/2026/05/footerlogo-2.png.webp"
  },
  {
   "ad": "Fizyoterapi Ve Rehabilitasyon Lumos Riskli Bebek Merkezi",
@@ -2123,8 +2124,13 @@
   "mahalle": null,
   "telefon": "(0232) 332 16 65",
   "web": "https://www.sibelkibar.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dr.sibel.kibar"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-18:00; Tu 09:00-18:00; We 09:00-18:00; Th 09:00-18:00; Fr 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.43309783935547,
@@ -2136,7 +2142,8 @@
   "overture_id": "6e03eb2a-3a40-4c6b-ae94-13b499549459",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.sibelkibar.com/icon-512.png"
  },
  {
   "ad": "Special Hatay Fizik Tedavi ve Rehabilitasyon Merkezi",
@@ -2165,7 +2172,8 @@
   "overture_id": "a1a2ef91-fb93-4cf8-82f1-ded787e81015",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/shapes/b3b87b_4997dd7af2d44a2b89a30abcee539cae.svg"
  },
  {
   "ad": "Therapy House ",
@@ -2326,7 +2334,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.yuzuguldufizyoterapi.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yuzuguldufizyoterapi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2339,7 +2352,8 @@
   "overture_id": "cfe7f4b8-0467-4934-9554-51167728cef2",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://yuzuguldufizyoterapi.com/wp-content/uploads/2026/01/cropped-webicon-180x180.png"
  },
  {
   "ad": "elif eczanesi",
@@ -2406,7 +2420,12 @@
   "mahalle": null,
   "telefon": "(0232) 367 70 70",
   "web": "http://egemfizik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/egemfizik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

@@ -13345,7 +13345,12 @@
   "mahalle": null,
   "telefon": "0(262) 606 14 14",
   "web": "http://www.perlaverdesport.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/perlaverdesport"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -15157,7 +15162,12 @@
   "mahalle": null,
   "telefon": "(0262) 325 46 44",
   "web": "http://fbf.bz/b/2bH",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -15170,7 +15180,8 @@
   "overture_id": "3d3fc197-546f-4cf8-802c-e4b981efaf7d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Simrace Kocaeli",

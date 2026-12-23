@@ -1247,7 +1247,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.dthilaleroglu.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dt.hilalkizirgileroglu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1260,7 +1265,8 @@
   "overture_id": "a8a8176a-0667-4942-9d13-e5e443699656",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.dthilaleroglu.com/wp-content/uploads/2022/03/cropped-fav-180x180.png"
  },
  {
   "ad": "Dişhekimi Hüseyin Taşkan",
@@ -3141,7 +3147,12 @@
   "mahalle": null,
   "telefon": "(0216) 483 16 42",
   "web": "http://www.pendiksifadis.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/pendiksifadis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

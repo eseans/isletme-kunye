@@ -3603,7 +3603,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://fbf.bz/b/PI",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3616,7 +3621,8 @@
   "overture_id": "de363615-eb91-41a3-bf59-9354c8b50030",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "HERBALİFE BESLENME OFİSİ Danışmanlık ve Koçluk Hizmetleri",
@@ -5304,8 +5310,13 @@
   "mahalle": null,
   "telefon": "(0312) 400 02 27",
   "web": "https://ozgurdiyet.com/online-diyet/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ozgur_diyet"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-18:00; Tu 09:00-18:00; We 09:00-18:00; Th 09:00-18:00; Fr 09:00-18:00; Sa 10:00-14:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.903913,
@@ -5317,7 +5328,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "c399a0b4-7a15-46c1-b958-f79689dfd58e"
+  "overture_id": "c399a0b4-7a15-46c1-b958-f79689dfd58e",
+  "logo": "https://ozgurdiyet.com/assets/images/logo.png"
  },
  {
   "ad": "Özgür Diyet / Diyetisyen Ayşegül Yılmaz",

@@ -415,7 +415,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.feridealtay.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/klinikpskferidealtay"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -502,7 +507,12 @@
   "mahalle": null,
   "telefon": "(0850) 333 83 44",
   "web": "https://www.evimdekipsikolog.com/Danismanlar/Cavide-Kaysar/2368",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gethealmeup"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -515,7 +525,8 @@
   "overture_id": "e155e275-9e02-43f6-ad1c-7e1a6cb48888",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.healmeup.com/footer-section/logo.svg"
  },
  {
   "ad": "Uzman Klinik Psikolog Dr. Latife Çekmece",

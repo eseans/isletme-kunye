@@ -2671,8 +2671,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.bagatirestetik.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/bagatir.estetik.guzellik"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:30-17:30; Tu 09:30-17:30; We 09:30-17:30; Th 09:30-17:30; Fr 09:30-17:30; Sa 09:30-18:30",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.838553,
@@ -2684,7 +2689,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "96673c47-4ace-4296-9969-4b3bc275e128"
+  "overture_id": "96673c47-4ace-4296-9969-4b3bc275e128",
+  "logo": "http://www.bagatirestetik.com/assets/img/app-icon.png"
  },
  {
   "ad": "Başkent Kuaför Metin",
@@ -4808,7 +4814,8 @@
   "overture_id": "e8515650-3451-48dd-a7b4-b91d762e3086",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.dermaguzellik.com/apple-icon.png?1e79c28f4ddde087"
  },
  {
   "ad": "Dermaclass Güzellik Salonu",
@@ -18830,7 +18837,8 @@
   "overture_id": "b5c64cc2-9300-41d4-9f2b-77777f67048a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media/b30add_c132f022e01245eab4fe484dbf36d3db%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/b30add_c132f022e01245eab4fe484dbf36d3db%7Emv2.png"
  },
  {
   "ad": "Rapunzel Saç Tasarım Merkezi",
@@ -27578,7 +27586,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.halay.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/memetbozkus"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -27590,7 +27603,8 @@
   "fsq_id": "51e7b658498e871b6296a9c4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.trdot.com/favicon.png"
  },
  {
   "ad": "olgun berber",

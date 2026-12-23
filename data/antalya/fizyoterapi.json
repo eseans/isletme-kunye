@@ -518,7 +518,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.fizyoryum.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/fizyoryum"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -531,7 +536,8 @@
   "overture_id": "595583aa-f752-4f8b-a5c4-f84c0a19312e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.fizyoryum.com/wp-content/uploads/2024/04/favicon-300x300.jpg"
  },
  {
   "ad": "Fizyosuite",
@@ -1270,7 +1276,12 @@
   "mahalle": null,
   "telefon": "(0242) 322 87 87",
   "web": "https://www.yediduyu.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/yediduyu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

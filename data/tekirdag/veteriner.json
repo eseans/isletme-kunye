@@ -916,7 +916,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.doratrakya.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/NONA123"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -929,7 +934,8 @@
   "overture_id": "ee527461-9321-4576-9e02-284ce5a375bc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://hengonghuat-ampnona.pro/assets/img/nona123-logo.webp"
  },
  {
   "ad": "Dost Veteriner Kliniği",

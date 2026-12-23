@@ -6907,7 +6907,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "fdd889f0-00dd-4dab-890b-7bc74c65dac7",
-  "alt": "tirnak"
+  "alt": "tirnak",
+  "logo": "https://emsaldogan.com/wp-content/uploads/2026/05/cropped-logo-180x180.jpg"
  },
  {
   "ad": "Epi Store Buz Lazer Epilasyon - Güzellik Salonu",
@@ -7606,8 +7607,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.essiguzellik.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/essiguzellik"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.870243,
@@ -7619,7 +7625,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "8d6e7072-a361-4cd9-8646-6190e9bb5edd"
+  "overture_id": "8d6e7072-a361-4cd9-8646-6190e9bb5edd",
+  "logo": "https://essiguzellik.com/wp-content/uploads/2024/09/essi-logo.png"
  },
  {
   "ad": "Este Clean",
@@ -16656,7 +16663,12 @@
   "mahalle": null,
   "telefon": "(0332) 322 99 92",
   "web": "http://fbf.bz/b/1j6",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -16669,7 +16681,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "02c1585d-0257-452e-bdfc-302845651a6d"
+  "overture_id": "02c1585d-0257-452e-bdfc-302845651a6d",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Nevin Demirhan Güzellik-Manikür-Pedikür Merkezi",

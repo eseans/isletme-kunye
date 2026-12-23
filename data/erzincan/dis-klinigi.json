@@ -13,7 +13,12 @@
   "mahalle": null,
   "telefon": "(0446) 224 12 02",
   "web": "http://www.drahmetkaya.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/drahmetkaya"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -152,8 +157,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://erzincanimplantmerkezi.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/erzincandisklinigi"
+   }
+  ],
+  "calisma_saatleri": "Monday,Tuesday,Wednesday,Thursday,Friday,Saturday 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.747947692871094,
@@ -165,7 +175,8 @@
   "overture_id": "aef16f8a-12db-4d64-88e0-d002b5a3b59d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://erzincanimplantmerkezi.com/wp-content/uploads/2024/01/Basliksiz-3-logo-3.png"
  },
  {
   "ad": "Diş Hekimi Serdar Cetinkaya",
@@ -551,7 +562,8 @@
   "overture_id": "f0979a37-d549-48d9-b4f5-22838d9dd667",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://img1.wsimg.com/isteam/ip/static/pwa-app/logo-default.png/:/rs=w:57,h:57,m"
  },
  {
   "ad": "Mustafa Çınar Diş Kliniği",

@@ -182,7 +182,12 @@
   "mahalle": null,
   "telefon": "(0434) 502 10 25",
   "web": "https://dentgroup.com.tr/dentgroup-bitlis-tatvan/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentgroup_clinics"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -195,7 +200,8 @@
   "overture_id": "671520fa-65eb-48cb-857c-5acfdfe2ac54",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://dentgroup.com.tr/assets/image/dg-20-logo.webp"
  },
  {
   "ad": "Dentgroup Bitlis Tatvan",

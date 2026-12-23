@@ -1975,9 +1975,14 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "04242381819",
   "web": "https://www.belindaguzellik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/belinda_guzellik_merkezi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1990,7 +1995,8 @@
   "overture_id": "c70a33b8-3a62-42c6-a974-eb5c531545bb",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.belindaguzellik.com/wp-content/uploads/2017/09/belindas.png"
  },
  {
   "ad": "Elazığ Vip Aris Güzellik Merkezi",

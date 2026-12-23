@@ -2456,7 +2456,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://mynet.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mynet"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2469,7 +2474,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "c5c4ecd9-4f99-4ab9-b96b-f1b8f95781c5"
+  "overture_id": "c5c4ecd9-4f99-4ab9-b96b-f1b8f95781c5",
+  "logo": "https://img7.mynet.com.tr/mynet-logo.png"
  },
  {
   "ad": "Berber Abdi",
@@ -3935,7 +3941,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "2c72ba99-1d2c-4f17-be2a-6c48c5c56266"
+  "overture_id": "2c72ba99-1d2c-4f17-be2a-6c48c5c56266",
+  "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
  },
  {
   "ad": "Coieffeur H&H",
@@ -17465,7 +17472,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://olanail.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/olanaill"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -24370,7 +24382,8 @@
   "fsq_id": "4ff83d37e4b002d4d3d19fe7",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://wtheme.webme.com/img/main/ios_icons/apple-touch-icon.png"
  },
  {
   "ad": "Tatiana",

@@ -7444,7 +7444,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.premiumveteriner.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/premiumveteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7457,7 +7462,8 @@
   "overture_id": "83fc7b8b-7dd2-4e1a-8d48-82c5fcf54b4b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://images.cdn-files-a.com/uploads/8066600/800_649ec9ca91bb8.png?aspect_ratio=1:1&amp;width=152&amp;format=png"
  },
  {
   "ad": "Prestij Veteriner Kliniği",

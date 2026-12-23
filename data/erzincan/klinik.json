@@ -833,7 +833,12 @@
   "mahalle": null,
   "telefon": "(0446) 223 06 11",
   "web": "http://fbf.bz/b/56X",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -845,7 +850,8 @@
   "fsq_id": "4fcd9015e4b0fb844dc9504c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Devlet Hastanesi Psikiyatri Servisi",

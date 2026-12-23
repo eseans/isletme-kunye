@@ -226,7 +226,8 @@
   "overture_id": "6d844519-351c-4be3-868f-fd633e09b159",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.erzincanassurucukursu.com/templates/erzincan_as_surucu_kursu/apple_touch_icon.png"
  },
  {
   "ad": "Erzincan Fevzipaşa Caddesi No:6",
@@ -269,7 +270,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.erzincanmuzik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/erzincanmuzik_sanatmerkezi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -282,7 +288,8 @@
   "overture_id": "16bd82a1-7816-4fc0-8de3-f1e72f7ac898",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.erzincanmuzik.com/wp-content/uploads/2023/11/cropped-Adsiz-tasarim-24.png"
  },
  {
   "ad": "Gözde Sürücü Kursu",
@@ -399,7 +406,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "fc6284a6-c543-4f6f-baf3-f2a346b068b3",
-  "alt": "surucu-kursu"
+  "alt": "surucu-kursu",
+  "logo": "https://www.karizmam.com/images/brand/apple-touch-icon.png"
  },
  {
   "ad": "Lider Sürücü Kursu",

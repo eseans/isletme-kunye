@@ -390,7 +390,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.keremoptik.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/keremoptik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

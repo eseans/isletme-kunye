@@ -645,7 +645,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.qualitasspa.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sutfestdondurma"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -658,7 +663,8 @@
   "overture_id": "91d01240-e617-4e08-b42b-d1a2b8cb2be0",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.qualitasspa.com.tr/images/apple-icon-57x57.png"
  },
  {
   "ad": "Gunes Termal",
@@ -1805,7 +1811,7 @@
   "telefon": null,
   "web": "https://yasamspaeskisehir.com/",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 11:00-23:00; Tu 11:00-23:00; We 11:00-23:00; Th 11:00-23:00; Fr 11:00-23:00; Sa 11:00-23:00; Su 11:00-23:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.77763748168945,
@@ -1817,7 +1823,8 @@
   "overture_id": "36087231-eafa-464d-962a-926ed14f916d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://yasamspaeskisehir.com/images/brand/yasam-spa-main-v5.png"
  },
  {
   "ad": "Yaşam Spa Wellnnes",

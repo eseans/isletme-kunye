@@ -221,7 +221,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://fundademirkaya.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/fundademirkayapv"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -234,7 +239,8 @@
   "overture_id": "5fb2b6fa-059c-4286-bf83-af120dbfdd91",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://fundademirkaya.com/wp-content/uploads/2015/04/cropped-fav-180x180.png"
  },
  {
   "ad": "Genç Fotoğrafçılık",

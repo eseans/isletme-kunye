@@ -170,8 +170,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://sophiapsikolojim.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sophiapsikolojim"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:00-23:00; Tu 08:00-23:00; We 08:00-23:00; Th 08:00-23:00; Fr 08:00-23:00; Sa 08:00-23:00; Su 08:00-23:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.918758392333984,
@@ -183,7 +188,8 @@
   "overture_id": "38e3acf2-c14a-4742-8100-63fd2b495657",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://sophiapsikolojim.com/assets/img/logo.webp"
  },
  {
   "ad": "Diyarbakır Persona Psikoterapi Eğitim ve Danışmanlık",
@@ -348,7 +354,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.psikologbaharyasin.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/baharpsikoterapi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -441,7 +452,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://ideallgroup.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ideallgroup"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

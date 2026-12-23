@@ -6427,7 +6427,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://godofink.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/godofinkokurcalar"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -6440,7 +6445,8 @@
   "overture_id": "d18de69b-bfdb-4d07-b80e-01510312620f",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://godofink.com/logo.png"
  },
  {
   "ad": "Gold Art Tattoo Gallery",

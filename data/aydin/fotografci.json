@@ -13,7 +13,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.25karemedya.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/25kare_"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -26,7 +31,8 @@
   "overture_id": "1a9fe0cc-44a1-4d94-a409-42c28d17adbd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media/9721a0_a26ff489ac7043808a69e411657642f7%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/9721a0_a26ff489ac7043808a69e411657642f7%7Emv2.png"
  },
  {
   "ad": "Ajans Kuşadası",
@@ -190,9 +196,14 @@
   "il": null,
   "ilce": "Ödemiş",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902325082508",
   "web": "http://www.askfotografcilik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/askfotografciliik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

@@ -2523,7 +2523,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.basakbicer.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/fztdyt.basakbicer"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2536,7 +2541,8 @@
   "overture_id": "5a9177ad-b278-4d23-9049-acd815bfd734",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.basakbicer.com/wp-content/uploads/2020/09/basakbicer-150x150.png"
  },
  {
   "ad": "Fizyoterapist & Diyetisyen Başak Biçer",
@@ -2552,7 +2558,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.basakbicer.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/fztdyt.basakbicer"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2565,7 +2576,8 @@
   "overture_id": "e4544779-81e1-4375-aae3-965e018f095b",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.basakbicer.com/wp-content/uploads/2020/09/basakbicer-150x150.png"
  },
  {
   "ad": "Fizyoterapist Altuğ Şişman | Fizik Tedavi",
@@ -3029,7 +3041,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://fizyoterapistnazlidilan.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/fzt.nazlidilan"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3042,7 +3059,8 @@
   "overture_id": "da932227-d0f0-4d9b-b3a2-c3c69285cf96",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://fizyoterapistnazlidilan.com/wp-content/uploads/2026/02/cropped-caddebostan-fizyoterapist-nazli-dilan-bektas-solak-1-180x180.webp"
  },
  {
   "ad": "Fizyoterapist Semih Karacimen Fizik Tedavi Merkezi",
@@ -3801,8 +3819,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.gtherapy.com.tr/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gtherapyturkiye"
+   }
+  ],
+  "calisma_saatleri": "Mo 08:00-22:00; Tu 08:00-22:00; We 08:00-22:00; Th 08:00-22:00; Fr 08:00-22:00; Sa 09:00-18:00; Su 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 41.08414840698242,

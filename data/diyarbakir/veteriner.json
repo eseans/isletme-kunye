@@ -1015,7 +1015,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://pakizeveteriner.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/pakize_veteriner"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1028,7 +1033,8 @@
   "overture_id": "80a829f7-2d25-4639-a1b4-4346a2651a68",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://pakizeveteriner.com.tr/wp-content/uploads/2025/05/cropped-SaveClipApp_202944485_504862277598906_1207424567350472169_n-Picsart-AiImageEnhancer.png"
  },
  {
   "ad": "Panem Veteriner Kliniği",

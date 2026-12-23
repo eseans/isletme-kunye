@@ -1294,7 +1294,12 @@
   "mahalle": null,
   "telefon": "(0452) 666 60 65",
   "web": "http://www.amerikankultur.org.tr/ordu",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/amerikankulturofficial"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1307,7 +1312,8 @@
   "overture_id": "219959a9-ef94-415a-b283-71af7140c077",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://amerikankultur.com/assets/images/Akdlogo.png"
  },
  {
   "ad": "Ordu Dans Akademisi",

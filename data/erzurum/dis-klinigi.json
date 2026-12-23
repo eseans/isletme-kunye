@@ -67,7 +67,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.akdentadsm.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/akdentadsm"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -96,7 +101,12 @@
   "mahalle": null,
   "telefon": "(0442) 316 07 07",
   "web": "https://www.akdentadsm.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/akdentadsm"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -326,7 +336,12 @@
   "mahalle": null,
   "telefon": "(0442) 442 09 25",
   "web": "https://www.dis25.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dis25adsm"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -830,8 +845,13 @@
   "mahalle": null,
   "telefon": "(0442) 317 10 49",
   "web": "https://erzurumdis.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/denterzurum"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-22:00; Tu 09:00-22:00; We 09:00-22:00; Th 09:00-22:00; Fr 09:00-22:00; Sa 09:00-22:00; Su 09:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.8956298828125,
@@ -843,7 +863,8 @@
   "overture_id": "7f33a504-f060-4991-bd11-211c576cec60",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://erzurumdis.com/medya/vc67_3NCFBQs-150.webp"
  },
  {
   "ad": "Palandoken Dis Klinigi",
@@ -1158,7 +1179,12 @@
   "mahalle": null,
   "telefon": "(0442) 233 54 64",
   "web": "http://www.elitdisklinigi.net",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dt_metinkrgl"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1171,7 +1197,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "c002c8bb-e4be-408c-96ae-0e5b4bb5f4a2"
+  "overture_id": "c002c8bb-e4be-408c-96ae-0e5b4bb5f4a2",
+  "logo": "http://www.elitdisklinigi.net/favicons/apple-icon-57x57.png"
  },
  {
   "ad": "erzurum agiz ve dis sagligi merkezi",

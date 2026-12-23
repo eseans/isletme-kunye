@@ -448,7 +448,12 @@
   "mahalle": null,
   "telefon": "(0216) 670 13 13",
   "web": "http://www.atasunoptik.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/atasunoptik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -461,7 +466,8 @@
   "overture_id": "def4dc0a-9273-4c83-a050-9c00b8c08ee3",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.atasunoptik.com.tr/Content/img/logo.svg"
  },
  {
   "ad": "Atasun Optik",

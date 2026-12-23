@@ -1223,7 +1223,12 @@
   "mahalle": null,
   "telefon": "(0442) 234 18 98",
   "web": "http://eslamer.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/eslamererzurum"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1893,7 +1898,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://ardahan.edu.tr/dosyalar/Duyuru_Etkinlik/2024/1505/%C3%A7al%C4%B1%C5%9Ftay%20program%C4%B1.pdf?utm_source=chatgpt.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ardahanuniresmi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1906,7 +1916,8 @@
   "overture_id": "4cd6298e-fb23-4b38-8b62-a1808c635d42",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://ardahan.edu.tr/images/aru-logo.png"
  },
  {
   "ad": "HG Bayan Kuaforu",

@@ -2586,7 +2586,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.fitupdiyet.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/fitupdiyet"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2599,7 +2604,8 @@
   "overture_id": "fe1be038-72ad-41f9-b44d-9d56d0b2a0c1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://fitupdiyet.com/assets/img/logo.png"
  },
  {
   "ad": "Fitness CLUP",
@@ -5387,7 +5393,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.wingtsunturkey.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/sifuerdalkaraal"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5591,7 +5602,12 @@
   "mahalle": null,
   "telefon": "(0284) 213 21 38",
   "web": "http://www.zorluav.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/zorluav"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5604,7 +5620,8 @@
   "overture_id": "4a1a8193-b9e2-4df3-8eaf-12393e25b6ec",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.zorluav.com/img/setting/adsiz-tasarim--1--b5f6014.webp"
  },
  {
   "ad": "b-fit",

@@ -1779,7 +1779,8 @@
   "overture_id": "2fec6c85-ed8e-4825-8e44-8856600e08ce",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.yansima.com.tr/favicon-180.png"
  },
  {
   "ad": "Klinik Psikolog Sinem KASAPOĞLU DOĞMUŞ",
@@ -2858,7 +2859,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.psikologmeryemalbayrak.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/psikologmeryemalbayrak"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2887,8 +2893,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://psikologmusaballi.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/psikologmusaballi"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-14:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.78670883178711,
@@ -2900,7 +2911,8 @@
   "overture_id": "227499fc-08ac-4ddf-82e4-cff722027421",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://psikologmusaballi.com/apple-touch-icon.png"
  },
  {
   "ad": "Psikolog Nurullah Doğru | Konyaaltı",

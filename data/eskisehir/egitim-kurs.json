@@ -5722,7 +5722,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
   "overture_id": "fda50a9f-efd7-4de5-ba2a-2de4be234bd2",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.ukla.com.tr/images/logo.png"
  },
  {
   "ad": "Ulusal Sanatçılar Derneği",
@@ -5780,7 +5781,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "66408e1b-5603-43ae-8b15-4aa09016ff05",
-  "alt": "surucu-kursu"
+  "alt": "surucu-kursu",
+  "logo": "https://s2.wp.com/i/webclip.png?m=1713868326i"
  },
  {
   "ad": "Vilayet Psikoteknik Merkezi",
@@ -5824,8 +5826,13 @@
   "mahalle": null,
   "telefon": "(0222) 230 81 81",
   "web": "http://www.vilayetsurucukursu.net",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/vilayetsurucukursunet"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-18:30; Tu 09:00-18:30; We 09:00-18:30; Th 09:00-18:30; Fr 09:00-18:30; Fr 09:00-18:30; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.77033069524591,
@@ -5911,7 +5918,12 @@
   "mahalle": null,
   "telefon": "(0222) 290 22 22",
   "web": "http://www.wimbledonacademy.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/wimbledonlaturkiye"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5925,7 +5937,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "165aaeff-a0a0-4bee-9e3c-481ef1de3fcd",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.wimbledonacademy.com.tr/site/images/apple-touch-icon-57x57-precomposed.png?v=2.16"
  },
  {
   "ad": "Winner Dj",
@@ -5969,7 +5982,12 @@
   "mahalle": null,
   "telefon": "(0222) 234 26 27",
   "web": "http://www.ydsacademy.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ydsacademyturkey"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5983,7 +6001,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "eb4a8bf5-f4d6-4cc3-bbc2-016eb7e0b5e5",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://ydsacademy.com/wp-content/uploads/2018/05/yds-logo-01-1.png"
  },
  {
   "ad": "Yds Academy Eskişehir",
@@ -6604,7 +6623,12 @@
   "mahalle": null,
   "telefon": "(0222) 231 35 96",
   "web": "http://www.onderdil.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/onderdilkursu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -6858,8 +6882,13 @@
   "mahalle": null,
   "telefon": "(0222) 220 01 20",
   "web": "http://www.esurucukursu.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/esenlersurucukursu"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-20:00; Tu 09:00-20:00; We 09:00-20:00; Th 09:00-20:00; Fr 09:00-20:00; Sa 09:00-19:00; Su 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.77549105229069,
@@ -6870,7 +6899,8 @@
   "fsq_id": "50015419e4b066e96eb25c89",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.esurucukursu.com/apple-touch-icon.png"
  },
  {
   "ad": "Özel Eskişehir Sevgi Umutları Özel Eğitim ve Rehabilitasyon Merkezi",
@@ -7024,7 +7054,12 @@
   "mahalle": null,
   "telefon": "(0222) 233 29 79",
   "web": "http://www.tekniksurucu.net",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/teknik_surucu_kursu_eskisehir"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

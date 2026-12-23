@@ -6035,7 +6035,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.kuzeyegedent.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kuzeyegedent"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -6047,7 +6052,8 @@
   "fsq_id": "668f743891ea9c2d759425ca",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://img1.wsimg.com/isteam/ip/3bcb0703-746b-41ee-af41-04c809d65ee9/KUZEY%20EGE%20YAZILI%20LOGO%20PNG.png/:/rs=w:57,h:57,m"
  },
  {
   "ad": "Kuzey Ege DİŞ Deposu",

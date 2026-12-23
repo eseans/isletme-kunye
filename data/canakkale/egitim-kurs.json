@@ -666,7 +666,12 @@
   "mahalle": null,
   "telefon": "(0286) 317 06 16",
   "web": "http://www.amerikankultur.org.tr/biga",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/amerikankulturofficial"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -679,7 +684,8 @@
   "overture_id": "6dbed5e4-fc5d-421f-ac2e-9949965d75fd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://amerikankultur.com/assets/images/Akdlogo.png"
  },
  {
   "ad": "Biga Işıklar Sürücü Kursu",

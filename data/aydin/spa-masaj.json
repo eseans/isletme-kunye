@@ -820,7 +820,7 @@
   "telefon": "(0256) 614 43 79",
   "web": "http://mavikelebekmasaj.com/",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 00:00-23:59; Tu 00:00-23:59; We 00:00-23:59; Th 00:00-23:59; Fr 00:00-23:59; Sa 00:00-23:59; Su 00:00-23:59",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.886600494384766,
@@ -832,7 +832,8 @@
   "overture_id": "9c8d159c-86d4-4fed-b1ad-b9aa45ef0292",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://mavikelebekmasaj.com/lion-logo.png?v=lion36"
  },
  {
   "ad": "Caprice Spa",
@@ -2106,7 +2107,12 @@
   "mahalle": null,
   "telefon": "(0232) 893 10 84",
   "web": "http://hotelbeyt.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/hedefbeytotel"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2118,7 +2124,8 @@
   "fsq_id": "57a4cafc498e9c85e98b564c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://hotelbeyt.com/images/favicon/favicon.png"
  },
  {
   "ad": "Hedef Dağ Hotel Termal & Spa",
@@ -2191,7 +2198,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.hermosaspadenizli.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/hermossaspa"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2360,7 +2372,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.kaprismasajsalonu.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/kaprismasajsalonu"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2623,9 +2640,14 @@
   "il": null,
   "ilce": "Tire",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "02325112828",
   "web": "http://www.ramadatire.com/Spa",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ramadabywyndhamtire"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2798,7 +2820,12 @@
   "mahalle": null,
   "telefon": "(0232) 898 32 82",
   "web": "http://fbf.bz/b/afn",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2810,7 +2837,8 @@
   "fsq_id": "4fc93e95e4b024903630a31c",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Martı Otel Spa & Hamam",
@@ -2993,7 +3021,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://mensisspa.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/mensisspakusadasi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3006,7 +3039,8 @@
   "overture_id": "4522290b-9f87-42f0-9878-c6993b0c832a",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://mensisspawellness.com/wp-content/uploads/2021/08/site-logo-dark.svg"
  },
  {
   "ad": "Mersin Beach Club Spa - Hamam",

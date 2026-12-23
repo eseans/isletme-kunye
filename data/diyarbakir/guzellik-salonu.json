@@ -413,7 +413,12 @@
   "mahalle": null,
   "telefon": "(0412) 229 62 63",
   "web": "http://www.ervamedikal.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ervamedikal"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -554,7 +559,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.phi-academy.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/branko_babic_phiacademy"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -567,7 +577,8 @@
   "overture_id": "a8c3b467-2ed0-4ded-93e9-5e292afe8bbc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.phi-academy.com/_nuxt/icons/icon_512x512.884f74.png"
  },
  {
   "ad": "Arel Kuaför",
@@ -1329,7 +1340,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.bellalazer.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/bellalazerguzellik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

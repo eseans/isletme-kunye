@@ -47,8 +47,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.adalarfotograf.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/adalarfotograf"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.78435516357422,
@@ -60,7 +65,8 @@
   "overture_id": "8c4e8bd6-9615-439f-a28e-cc2e43c6d9d9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://adalarfotograf.com/logo-dark.png"
  },
  {
   "ad": "Alfared Ajans Fotoğraf ve Video",
@@ -263,7 +269,8 @@
   "overture_id": "9351abe2-17a0-4752-a420-28996191945c",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.cameoyapim.com/static/img/pwa/apple-icon-180.png?v=1.0.1"
  },
  {
   "ad": "Eskişehir Image Photo Studio",
@@ -553,7 +560,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.lidyafotograf.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/lidya.fotograf"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -663,7 +675,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.royalajans.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/royalajanswedding"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -750,7 +767,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.studyoidris.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/studyoidris"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -763,7 +785,8 @@
   "overture_id": "bac64ba5-ed58-4628-a15b-9055a1706008",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.wixstatic.com/media/fbb948_79debb80d24a460f941dbc9afc34229e%7Emv2_d_3543_3543_s_4_2.jpg/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/fbb948_79debb80d24a460f941dbc9afc34229e%7Emv2_d_3543_3543_s_4_2.jpg"
  },
  {
   "ad": "Stüdyonet Fotoğrafçılık",

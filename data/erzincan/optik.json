@@ -113,7 +113,8 @@
   "overture_id": "7b1337fa-865e-49e8-981b-8174587a6723",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://coskunoptik.com/wp-content/uploads/2026/01/bir2uc-logo.svg"
  },
  {
   "ad": "Erkerem Optik",
@@ -158,7 +159,12 @@
   "mahalle": null,
   "telefon": "(0446) 212 20 22",
   "web": "http://www.keremoptik.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/keremoptik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

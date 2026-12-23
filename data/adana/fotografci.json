@@ -100,7 +100,12 @@
   "mahalle": null,
   "telefon": "(0322) 363 29 85",
   "web": "http://www.flascoloralbum.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/flascoloralbum"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -859,7 +864,7 @@
   "telefon": null,
   "web": "http://www.yazarcolor.com/",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.99828338623047,
@@ -871,6 +876,7 @@
   "overture_id": "b0c2d78e-1a6c-48e3-b021-85610ca8c056",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.yazarcolor.com/apple-touch-icon.png"
  }
 ]

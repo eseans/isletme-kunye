@@ -223,7 +223,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "11639b7e-4a6f-444b-a0b8-85c8a18917cc"
+  "overture_id": "11639b7e-4a6f-444b-a0b8-85c8a18917cc",
+  "logo": "https://www.allindentalclinic.com/apple-touch-icon.png"
  },
  {
   "ad": "ANTALYA ADSM MAAŞ BİRİMİ",
@@ -1445,7 +1446,12 @@
   "mahalle": "Saray Mahallesi",
   "telefon": null,
   "web": "https://www.alanyadental.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/alanyadental"
+   }
+  ],
   "calisma_saatleri": "Mo-Str 09:00-18:00",
   "lat": 36.5473473,
   "lng": 31.9943567,
@@ -1972,7 +1978,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "dda3f58d-f6ae-4bb5-9c8c-70658c7a7d4c"
+  "overture_id": "dda3f58d-f6ae-4bb5-9c8c-70658c7a7d4c",
+  "logo": "https://alpismile.com/wp-content/uploads/2026/11/alpismile-site-icon-300x300.png"
  },
  {
   "ad": "Alpi Diş Antalya | Alpi Smile Antalya",
@@ -2000,7 +2007,8 @@
   "fsq_id": "6ae997eef85de876fbf7424e",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://alpismile.com/wp-content/uploads/2026/11/alpismile-site-icon-300x300.png"
  },
  {
   "ad": "Alp’s Dental Clinic",
@@ -2124,8 +2132,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.amazingsmileturkey.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/amazingsmileturkey"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00; Su 00:00-00:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.873722,
@@ -2137,7 +2150,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "070cc04f-5849-4ee8-bd49-4f3c2454f6a1"
+  "overture_id": "070cc04f-5849-4ee8-bd49-4f3c2454f6a1",
+  "logo": "https://www.amazingsmileturkey.com/wp-content/uploads/2024/04/AST-LOGO-FINAL-C-768x229-1.png"
  },
  {
   "ad": "Andepol - Antalya dental Clinic",
@@ -2214,7 +2228,12 @@
   "mahalle": null,
   "telefon": "(0242) 324 66 40",
   "web": "http://www.dent.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/Antmodern"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2227,7 +2246,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "d699d170-7bbf-4fd9-bcef-bac3918d2d8e"
+  "overture_id": "d699d170-7bbf-4fd9-bcef-bac3918d2d8e",
+  "logo": "http://www.dent.com.tr/assets/images/favicon-v2.png?v=2"
  },
  {
   "ad": "Antaklinik Ağız Ve Diş Sağlığı Polikliniği",
@@ -2242,7 +2262,12 @@
   "mahalle": null,
   "telefon": "(0242) 643 51 51",
   "web": "http://antaklinik.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/antaklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2255,7 +2280,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "37bea3b5-f5eb-4237-8ff8-d4650dad9f84"
+  "overture_id": "37bea3b5-f5eb-4237-8ff8-d4650dad9f84",
+  "logo": "https://antaklinik.com/wp-content/uploads/2020/11/logo.jpeg"
  },
  {
   "ad": "Antalya Ağız ve Diş Sağlığı Hastanesi",
@@ -3005,7 +3031,12 @@
   "mahalle": null,
   "telefon": "(0242) 332 26 26",
   "web": "http://anteraklinik.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/anteraklinik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3017,7 +3048,8 @@
   "fsq_id": "527e30d711d21ba4db81fe36",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://anteraklinik.com/assets/img/logos/favicon.png"
  },
  {
   "ad": "Anterapark Dental Clinic",
@@ -3148,7 +3180,12 @@
   "mahalle": null,
   "telefon": "(0242) 324 98 78",
   "web": "http://www.dent.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/Antmodern"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3160,7 +3197,8 @@
   "fsq_id": "4fe45d20e4b065cd6e96bab4",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.dent.com.tr/assets/images/favicon-v2.png?v=2"
  },
  {
   "ad": "Anıl Dündar",
@@ -3599,9 +3637,14 @@
   "il": null,
   "ilce": "Kepez",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 242 334 0107",
   "web": "http://www.atalyadis.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/atalyadis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3613,7 +3656,8 @@
   "fsq_id": "4daea2935da3cca6f0acae70",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://atalyadis.com/wp-content/uploads/2021/04/cropped-Antalya-logo-1-180x180.png"
  },
  {
   "ad": "Atalya Ağız ve Diş Sağlığı Polikliniği",
@@ -3816,7 +3860,12 @@
   "mahalle": null,
   "telefon": "(0242) 244 70 07",
   "web": "https://www.avrupadis.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/avrupadis"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -3829,7 +3878,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ab9b7e2d-1e8a-4a50-aac0-972df79def59"
+  "overture_id": "ab9b7e2d-1e8a-4a50-aac0-972df79def59",
+  "logo": "https://avrupadis.com/app/Images/logolight_1764936320.svg"
  },
  {
   "ad": "Aydan Danisman",
@@ -4582,8 +4632,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.belekdentalclinic.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/belekdentalclinic"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-19:00; Tu 09:00-19:00; We 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; Sa 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.9140739440918,
@@ -4595,7 +4650,8 @@
   "overture_id": "eeadedd4-43c4-40a8-9e72-b721da5dd860",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.belekdentalclinic.com/assets/images/favicon.svg"
  },
  {
   "ad": "Beliz Dental Clinic",
@@ -7083,7 +7139,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "ca21d23d-9cab-45df-a41c-00d9989d85be"
+  "overture_id": "ca21d23d-9cab-45df-a41c-00d9989d85be",
+  "logo": "https://dentlaracity.com/storage/uploads/2026/06/dl-947849938cb12e46.webp"
  },
  {
   "ad": "Dent Lotus Ağız ve Diş Sağlığı Polikliniği",
@@ -7098,7 +7155,12 @@
   "mahalle": null,
   "telefon": "(0242) 230 46 46",
   "web": "https://www.dentlotustr.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentlotustr"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -7684,9 +7746,14 @@
   "il": null,
   "ilce": "Kepez",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+902422304646",
   "web": "https://www.dentlotustr.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentlotustr"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -24420,9 +24487,14 @@
   "il": null,
   "ilce": "Konyaaltı",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "444 88 21",
   "web": "https://dentgroup.com.tr/uzm-dt-cagasan-pirpir/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentgroup_clinics"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -24435,7 +24507,8 @@
   "overture_id": "0e660323-fb63-4b95-80ef-09c0131114e4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://dentgroup.com.tr/assets/image/dg-20-logo.webp"
  },
  {
   "ad": "Dr. Can Unal",
@@ -32590,7 +32663,8 @@
   "overture_id": "f58962aa-f9ec-42a7-afd3-2691a9019c63",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
  },
  {
   "ad": "Lara Dent",
@@ -53158,7 +53232,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.esclinicturkey.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/esclinicantalya"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

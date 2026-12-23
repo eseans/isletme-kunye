@@ -298,7 +298,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "https://www.ankaplato.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ankaplato"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -311,7 +316,8 @@
   "overture_id": "97f21768-93b4-49b4-be3d-f6940ddf09ef",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.ankaplato.com/icon.jpg?icon.0l54o4u80gzhn.jpg"
  },
  {
   "ad": "Ankadraj",
@@ -805,7 +811,8 @@
   "overture_id": "26b6f81e-8a07-4885-a415-8faa3091baf7",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
  },
  {
   "ad": "Dijital Medya",
@@ -974,7 +981,8 @@
   "overture_id": "37a799e0-ff5a-44eb-afa8-a47835a9b900",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
  },
  {
   "ad": "Edessa Fotoğraf",
@@ -1796,9 +1804,14 @@
   "il": null,
   "ilce": "Çankaya",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "+90 312 440 75 76",
   "web": "http://fulyauskup.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/fulyauskupphotography"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1811,7 +1824,8 @@
   "overture_id": "66299160-c562-4281-8109-a8730557bded",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://fulyauskup.com/favicon.svg"
  },
  {
   "ad": "G360 Sanal Tur",
@@ -1840,7 +1854,8 @@
   "osm_url": "https://www.openstreetmap.org/node/14329477241",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-21",
+  "logo": "https://g360.ai/logo.png?v=2921"
  },
  {
   "ad": "Goya Prodüksiyon",

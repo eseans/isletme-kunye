@@ -138,7 +138,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "f5bb539e-5670-40a7-8402-e4f55936d493",
-  "alt": "fitness"
+  "alt": "fitness",
+  "logo": "http://www.igdirakademi.com/images/icons/apple-icon-57x57.png"
  },
  {
   "ad": "Aralık,Iğdır - Aralık",
@@ -476,7 +477,8 @@
   "fsq_id": "528ceeb3498e3f39861bd8a9",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "http://www.igdirakademi.com/images/icons/apple-icon-57x57.png"
  },
  {
   "ad": "Iğdır Demiryumruk Boks Kulübü",
@@ -984,7 +986,8 @@
   "overture_id": "9e38aaab-e3c2-42e2-9085-0ff345b6ec10",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.igdirakademi.com/images/icons/apple-icon-57x57.png"
  },
  {
   "ad": "Relax Fitness",
@@ -1223,7 +1226,12 @@
   "mahalle": null,
   "telefon": "(0476) 227 79 91",
   "web": "http://igdir.gsb.gov.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gencliksporbak"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1237,7 +1245,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "2fb42b50-e7f1-4bf0-a408-e8265e67afbc",
-  "alt": "fitness"
+  "alt": "fitness",
+  "logo": "http://igdir.gsb.gov.tr/assets/img/favicon3.ico"
  },
  {
   "ad": "Şahinler Fitness Center",

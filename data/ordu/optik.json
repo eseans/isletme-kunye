@@ -100,7 +100,12 @@
   "mahalle": null,
   "telefon": "(0452) 220 11 65",
   "web": "http://www.atasunoptik.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/atasunoptik"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -113,7 +118,8 @@
   "overture_id": "c154e15a-0290-4f20-bd56-400c54a9f4ad",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.atasunoptik.com.tr/Content/img/logo.svg"
  },
  {
   "ad": "Cadde Optik",

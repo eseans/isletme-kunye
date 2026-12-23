@@ -228,7 +228,12 @@
   "mahalle": null,
   "telefon": "(0456) 213 73 00",
   "web": "http://www.gumushane.bel.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/belediyegumushane"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -241,7 +246,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-11-05",
-  "overture_id": "c2ba64ee-4fe1-4d1d-a664-22d771c26856"
+  "overture_id": "c2ba64ee-4fe1-4d1d-a664-22d771c26856",
+  "logo": "http://www.gumushane.bel.tr/assets/img/favicon.svg"
  },
  {
   "ad": "Hüsamettin Konak Diş Sağlığı Merkezi",

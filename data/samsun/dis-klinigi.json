@@ -1026,7 +1026,12 @@
   "mahalle": null,
   "telefon": "(0362) 313 00 20",
   "web": "http://www.dentistanbul.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dentistanbulhospital"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1039,7 +1044,8 @@
   "overture_id": "9142ca11-1fe5-48cd-921e-9340e1746391",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "http://www.dentistanbul.com.tr/assets2/favicon/apple-touch-icon.png"
  },
  {
   "ad": "Dentsa Zirkon Diş Ptotez Laboratuvarı",

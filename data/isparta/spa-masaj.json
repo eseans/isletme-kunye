@@ -157,7 +157,12 @@
   "mahalle": null,
   "telefon": "(0246) 500 25 25",
   "web": "http://www.baridahotels.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/baridahotelsisparta"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1154,7 +1159,8 @@
   "overture_id": "918bbc0a-acdb-4af7-92b8-d3e428521d94",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://mavispavemasaj.com/wp-content/uploads/2026/12/ai-logo-e59bbee6a087efbc9amiccheck-studio-logo-1fd10d.webp"
  },
  {
   "ad": "Ottoman SPA Merkezi",

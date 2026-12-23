@@ -1013,7 +1013,12 @@
   "mahalle": null,
   "telefon": "(0352) 235 07 39",
   "web": "http://fbf.bz/b/1RV",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/firsatbufirsatcom"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -1026,7 +1031,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "948a76ed-25fd-4c38-9e5d-fbf0f87096d2"
+  "overture_id": "948a76ed-25fd-4c38-9e5d-fbf0f87096d2",
+  "logo": "https://www.firsatbufirsat.com/assets/images/logo/fbf-512-vEFFqRA.png"
  },
  {
   "ad": "Aydın bayan kuaförü",
@@ -5874,8 +5880,13 @@
   "mahalle": null,
   "telefon": "(0352) 230 59 59",
   "web": "http://www.essiguzellik.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/essiguzellik"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 38.71971893310547,
@@ -5887,7 +5898,8 @@
   "overture_id": "a2453bda-b92b-46bd-bfe5-8fdac58e5f5d",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://essiguzellik.com/wp-content/uploads/2024/09/essi-logo.png"
  },
  {
   "ad": "Este Klinik",

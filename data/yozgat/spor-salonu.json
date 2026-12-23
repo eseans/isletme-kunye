@@ -689,7 +689,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.gencfb.org/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/gencfb_org"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -702,7 +707,8 @@
   "overture_id": "8a97a5ba-bff0-4e5d-8de3-7172b4c3db81",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.gencfb.org/logo/gfb-logo.png"
  },
  {
   "ad": "Gymnasium Park",
