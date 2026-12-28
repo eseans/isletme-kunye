@@ -79,35 +79,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13811129004",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "ANKÜFOT (Ankara Amatör Fotoğrafçılık ve Sinema Derneği",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [
-   "4bf58dd8d48988d1ab941735",
-   "63be6904847c3692a84b9b7c"
-  ],
-  "adres": "Kocatepe Mh. Bayındır-2 Sk. 63/13 Çankaya ANKARA",
-  "il": null,
-  "ilce": "Mamak",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.933865,
-  "lng": 32.881264,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.933865,32.881264",
-  "yandex_url": "https://yandex.com/maps/?text=ANKÜFOT (Ankara Amatör Fotoğrafçılık ve Sinema Derneği&ll=32.881264%2C39.933865&z=17",
-  "osm_url": null,
-  "fsq_id": "58ad603f761b1a7bf05f5e12",
-  "kaynak": "foursquare",
-  "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Ahmet Çelik Fotoğrafçılık",
@@ -378,6 +350,34 @@
   "son_gorulme": "2026-12-22"
  },
  {
+  "ad": "ANKÜFOT (Ankara Amatör Fotoğrafçılık ve Sinema Derneği",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [
+   "4bf58dd8d48988d1ab941735",
+   "63be6904847c3692a84b9b7c"
+  ],
+  "adres": "Kocatepe Mh. Bayındır-2 Sk. 63/13 Çankaya ANKARA",
+  "il": null,
+  "ilce": "Mamak",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.933865,
+  "lng": 32.881264,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.933865,32.881264",
+  "yandex_url": "https://yandex.com/maps/?text=ANKÜFOT (Ankara Amatör Fotoğrafçılık ve Sinema Derneği&ll=32.881264%2C39.933865&z=17",
+  "osm_url": null,
+  "fsq_id": "58ad603f761b1a7bf05f5e12",
+  "kaynak": "foursquare",
+  "ilk_gorulme": "2026-11-05",
+  "son_gorulme": "2026-11-05"
+ },
+ {
   "ad": "Arkhe Visual Studio",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -549,7 +549,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13811078493",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Batıkent Fotoğrafçım Stüdyo Öykü",
@@ -668,6 +668,35 @@
   "son_gorulme": "2026-12-22"
  },
  {
+  "ad": "BİO Sanat Stüdyo",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "Dumlupınar Bulvarı 9A, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "http://instagram.com/biosanatstudyo",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.97355270385742,
+  "lng": 32.854427337646484,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.97355270385742,32.854427337646484",
+  "yandex_url": "https://yandex.com/maps/?text=BİO Sanat Stüdyo&ll=32.854427337646484%2C39.97355270385742&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "719ee9fe-9325-44c5-89db-e9a63074ef02",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Burç Fotoğraf",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -689,7 +718,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14141041799",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "By. Dk Photography",
@@ -718,35 +747,6 @@
   "overture_id": "080bf0aa-8177-4565-b507-795b8b38a7dc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "BİO Sanat Stüdyo",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "Dumlupınar Bulvarı 9A, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": "http://instagram.com/biosanatstudyo",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.97355270385742,
-  "lng": 32.854427337646484,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.97355270385742,32.854427337646484",
-  "yandex_url": "https://yandex.com/maps/?text=BİO Sanat Stüdyo&ll=32.854427337646484%2C39.97355270385742&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "719ee9fe-9325-44c5-89db-e9a63074ef02",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-12-22",
   "son_gorulme": "2026-12-22"
  },
  {
@@ -785,6 +785,30 @@
   "logo": "https://www.cgmbox.com/assets/cropped-cgmbox_favicon_c-180x180.png"
  },
  {
+  "ad": "Çınar Fotoğrafçılık",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9491186,
+  "lng": 32.6400617,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9491186%2C32.6400617",
+  "yandex_url": "https://yandex.com/maps/?text=%C3%87%C4%B1nar%20Foto%C4%9Fraf%C3%A7%C4%B1l%C4%B1k%20Ankara&ll=32.6400617%2C39.9491186&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/14273721146",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-11-03",
+  "son_gorulme": "2026-12-28"
+ },
+ {
   "ad": "Dağ bayır gezen adam",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -813,6 +837,30 @@
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-12-22",
   "logo": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_96x96.png"
+ },
+ {
+  "ad": "dema stüdyoları",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.8698746,
+  "lng": 32.8276197,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8698746%2C32.8276197",
+  "yandex_url": "https://yandex.com/maps/?text=dema%20st%C3%BCdyolar%C4%B1%20Ankara&ll=32.8276197%2C39.8698746&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/11206702643",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-11-03",
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Dijital Medya",
@@ -865,36 +913,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14506022141",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-21",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "DÜĞÜN FotoĞRafÇIsi & Romart",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "4016. Cad. 10A D:41, Etimesgut",
-  "il": null,
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.96449661254883,
-  "lng": 32.61113739013672,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96449661254883,32.61113739013672",
-  "yandex_url": "https://yandex.com/maps/?text=DÜĞÜN FotoĞRafÇIsi & Romart&ll=32.61113739013672%2C39.96449661254883&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "64ea312a-9778-466a-9b76-f5659efa7533",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Düğün Fotoğrafçısı",
@@ -952,6 +971,35 @@
   "overture_id": "485c3763-7661-4dc9-b81f-74600bc6e142",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "DÜĞÜN FotoĞRafÇIsi & Romart",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "4016. Cad. 10A D:41, Etimesgut",
+  "il": null,
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.96449661254883,
+  "lng": 32.61113739013672,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.96449661254883,32.61113739013672",
+  "yandex_url": "https://yandex.com/maps/?text=DÜĞÜN FotoĞRafÇIsi & Romart&ll=32.61113739013672%2C39.96449661254883&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "64ea312a-9778-466a-9b76-f5659efa7533",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-12-22",
   "son_gorulme": "2026-12-22"
  },
  {
@@ -1129,7 +1177,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13675871595",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Engin Erten Ankara Dugun Fotografcisi",
@@ -1185,64 +1233,6 @@
   "osm_url": null,
   "fsq_id": null,
   "overture_id": "553b6e34-e4e1-4d97-9921-7509d87f66fc",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "FOTO BİLGE Ankara",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "AYVALI MAH. SEVAL CAD., Keçiören",
-  "il": null,
-  "ilce": "Keçiören",
-  "mahalle": null,
-  "telefon": "(0312) 331 82 72",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.98328399658203,
-  "lng": 32.81964111328125,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98328399658203,32.81964111328125",
-  "yandex_url": "https://yandex.com/maps/?text=FOTO BİLGE Ankara&ll=32.81964111328125%2C39.98328399658203&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "2954ec68-5f6b-4fcb-9424-9c15a5317215",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "FOTO MEKAN",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "Anıttepe Mahallesi, Dögol Cd. No:7/A, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": "(0312) 212 58 59",
-  "web": "http://www.studyomekan.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.934654235839844,
-  "lng": 32.83589553833008,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.934654235839844,32.83589553833008",
-  "yandex_url": "https://yandex.com/maps/?text=FOTO MEKAN&ll=32.83589553833008%2C39.934654235839844&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "8693d275-f765-4c6f-9e7e-6179f006d3fc",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-12-22"
@@ -1391,6 +1381,35 @@
   "son_gorulme": "2026-11-05"
  },
  {
+  "ad": "FOTO BİLGE Ankara",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "AYVALI MAH. SEVAL CAD., Keçiören",
+  "il": null,
+  "ilce": "Keçiören",
+  "mahalle": null,
+  "telefon": "(0312) 331 82 72",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.98328399658203,
+  "lng": 32.81964111328125,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98328399658203,32.81964111328125",
+  "yandex_url": "https://yandex.com/maps/?text=FOTO BİLGE Ankara&ll=32.81964111328125%2C39.98328399658203&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "2954ec68-5f6b-4fcb-9424-9c15a5317215",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Foto Fotografci Emin",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -1478,6 +1497,88 @@
   "son_gorulme": "2026-12-22"
  },
  {
+  "ad": "FOTO MEKAN",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "Anıttepe Mahallesi, Dögol Cd. No:7/A, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0312) 212 58 59",
+  "web": "http://www.studyomekan.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.934654235839844,
+  "lng": 32.83589553833008,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.934654235839844,32.83589553833008",
+  "yandex_url": "https://yandex.com/maps/?text=FOTO MEKAN&ll=32.83589553833008%2C39.934654235839844&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "8693d275-f765-4c6f-9e7e-6179f006d3fc",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Foto Özlem",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9484667,
+  "lng": 32.6617805,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9484667%2C32.6617805",
+  "yandex_url": "https://yandex.com/maps/?text=Foto%20%C3%96zlem%20Ankara&ll=32.6617805%2C39.9484667&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/13947804352",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-11-03",
+  "son_gorulme": "2026-12-28"
+ },
+ {
+  "ad": "Foto Özlem",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "Cevizlidere Cd. 44/A, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0312) 472 89 57",
+  "web": "http://www.fotoozlem.com/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.885292053222656,
+  "lng": 32.817779541015625,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.885292053222656,32.817779541015625",
+  "yandex_url": "https://yandex.com/maps/?text=Foto Özlem&ll=32.817779541015625%2C39.885292053222656&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "0e01f0f8-de4e-4c0b-a04f-ced551cecbac",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Foto Seren",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -1499,7 +1600,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14290279660",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Foto Stil",
@@ -1523,7 +1624,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13918216818",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Foto Tema",
@@ -1576,36 +1677,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4661050652",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "Foto Yücel",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "Tıp Fakültesi Cd. 201 B, Mamak",
-  "il": null,
-  "ilce": "Mamak",
-  "mahalle": null,
-  "telefon": "(0312) 364 20 52",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.92526626586914,
-  "lng": 32.90158462524414,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.92526626586914,32.90158462524414",
-  "yandex_url": "https://yandex.com/maps/?text=Foto Yücel&ll=32.90158462524414%2C39.92526626586914&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "3cec8aad-7991-44d8-98e0-a147bad65526",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Foto Yıldırım",
@@ -1629,7 +1701,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14167212288",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Foto Yıldız",
@@ -1653,7 +1725,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14167225557",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Foto Yıldız",
@@ -1685,54 +1757,30 @@
   "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "Foto Özlem",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9484667,
-  "lng": 32.6617805,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9484667%2C32.6617805",
-  "yandex_url": "https://yandex.com/maps/?text=Foto%20%C3%96zlem%20Ankara&ll=32.6617805%2C39.9484667&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/13947804352",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "Foto Özlem",
+  "ad": "Foto Yücel",
   "sektor": "fotografci",
   "kategori": "fotografci",
   "alt": "etkinlik",
   "hizmet_ipuclari": [
    "event_photography_service"
   ],
-  "adres": "Cevizlidere Cd. 44/A, Çankaya",
+  "adres": "Tıp Fakültesi Cd. 201 B, Mamak",
   "il": null,
-  "ilce": "Çankaya",
+  "ilce": "Mamak",
   "mahalle": null,
-  "telefon": "(0312) 472 89 57",
-  "web": "http://www.fotoozlem.com/",
+  "telefon": "(0312) 364 20 52",
+  "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.885292053222656,
-  "lng": 32.817779541015625,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.885292053222656,32.817779541015625",
-  "yandex_url": "https://yandex.com/maps/?text=Foto Özlem&ll=32.817779541015625%2C39.885292053222656&z=17",
+  "lat": 39.92526626586914,
+  "lng": 32.90158462524414,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.92526626586914,32.90158462524414",
+  "yandex_url": "https://yandex.com/maps/?text=Foto Yücel&ll=32.90158462524414%2C39.92526626586914&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "0e01f0f8-de4e-4c0b-a04f-ced551cecbac",
+  "overture_id": "3cec8aad-7991-44d8-98e0-a147bad65526",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-12-22"
@@ -1771,7 +1819,7 @@
   "sektor": "fotografci",
   "kategori": "fotografci",
   "hizmet_ipuclari": [],
-  "adres": "İvedik Cd. No:ESKİ - 454, İvedik Cd. 362/D, Yenimahalle",
+  "adres": null,
   "il": "Ankara",
   "ilce": "Yenimahalle",
   "mahalle": null,
@@ -1788,9 +1836,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12651679969",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-22",
-  "overture_id": "239fea8a-1537-4638-878a-499ac8db840b",
-  "alt": "etkinlik"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Fulya Üsküp Photography",
@@ -1854,8 +1900,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14329477241",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21",
-  "logo": "https://g360.ai/logo.png?v=2921"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Goya Prodüksiyon",
@@ -1949,7 +1994,7 @@
   "osm_url": "https://www.openstreetmap.org/node/11203819437",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Hamdi Akman Photography",
@@ -2137,6 +2182,104 @@
   "logo": "https://huevideocast.com/wp-content/uploads/2025/03/cropped-hue_fav-180x180.png"
  },
  {
+  "ad": "İlkadım Stüdyo",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "Sokullu Mehmet Paşa Cd. 61/a, Çankaya",
+  "il": null,
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": "(0312) 482 00 86",
+  "web": "http://www.ilkadimstudyo.com/",
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/ilkadimstudyo"
+   }
+  ],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.888954162597656,
+  "lng": 32.83651351928711,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.888954162597656,32.83651351928711",
+  "yandex_url": "https://yandex.com/maps/?text=İlkadım Stüdyo&ll=32.83651351928711%2C39.888954162597656&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "4e50cb47-5fe5-49ae-845c-d3b30072c9ae",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "İncek Boğaz Ankara Fotoğraf Platosu | Düğün Fotoğraf Dış Çekim | Evlilik Teklifi",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "Taşpınar Mahallesi No:1/B",
+  "il": null,
+  "ilce": null,
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://incekbogazplato.com/",
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/incekbogazplato"
+   }
+  ],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.800907135009766,
+  "lng": 32.782318115234375,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.800907135009766,32.782318115234375",
+  "yandex_url": "https://yandex.com/maps/?text=İncek Boğaz Ankara Fotoğraf Platosu | Düğün Fotoğraf Dış Çekim | Evlilik Teklifi&ll=32.782318115234375%2C39.800907135009766&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "71798e7a-36f7-4a7a-8957-047e0f21b086",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22",
+  "logo": "https://incekbogazplato.com/wp-content/uploads/2025/01/incekbogaz-logo.png"
+ },
+ {
+  "ad": "inn White Ankara",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "Yaylabağ Mahallesi Yaylabağ Küme Evleri no: 375 Gölbaşı/Ankara, Gölbaşı",
+  "il": null,
+  "ilce": "Gölbaşı",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://instagram.com/sevenweddingcom?igshid=xu6wkne0znyj",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.8171272277832,
+  "lng": 32.86015701293945,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8171272277832,32.86015701293945",
+  "yandex_url": "https://yandex.com/maps/?text=inn White Ankara&ll=32.86015701293945%2C39.8171272277832&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "5300fb7b-21c7-46d8-af7f-321018e96587",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
   "ad": "Juno Wedding",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -2274,7 +2417,7 @@
   "osm_url": "https://www.openstreetmap.org/node/9421173101",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Kodak Express",
@@ -2298,7 +2441,7 @@
   "osm_url": "https://www.openstreetmap.org/node/10286231784",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Koksal Pastanesi",
@@ -2421,7 +2564,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14506028433",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-21",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Luca Fotoğraf Reklam",
@@ -2451,30 +2594,6 @@
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "MERİÇ FOTOĞRAF",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.8709714,
-  "lng": 32.8297745,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8709714%2C32.8297745",
-  "yandex_url": "https://yandex.com/maps/?text=MER%C4%B0%C3%87%20FOTO%C4%9ERAF%20Ankara&ll=32.8297745%2C39.8709714&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/11203819507",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
  },
  {
   "ad": "Mahmut Güzel Medya Ajans Stüdyo",
@@ -2533,9 +2652,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12410502074",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-22",
-  "overture_id": "9fb1aed5-06d0-4191-850d-0e1d794e29d0",
-  "alt": "etkinlik"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Menekşe Stüdyo",
@@ -2559,7 +2676,31 @@
   "osm_url": "https://www.openstreetmap.org/node/14506022181",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-21",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
+ },
+ {
+  "ad": "MERİÇ FOTOĞRAF",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.8709714,
+  "lng": 32.8297745,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8709714%2C32.8297745",
+  "yandex_url": "https://yandex.com/maps/?text=MER%C4%B0%C3%87%20FOTO%C4%9ERAF%20Ankara&ll=32.8297745%2C39.8709714&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/11203819507",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-11-03",
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Mtt Digital Photography",
@@ -2706,7 +2847,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13938507304",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Plato Juno",
@@ -2875,9 +3016,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12995141627",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-22",
-  "overture_id": "bd382871-bd35-4635-9851-8bfd069a771a",
-  "alt": "etkinlik"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "SANAT Fotoğraf Platosu",
@@ -2909,40 +3048,11 @@
   "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "SY Fotoğraf Film",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "19 Mayıs Cd. No: 27 / B, Keçiören",
-  "il": null,
-  "ilce": "Keçiören",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.98508834838867,
-  "lng": 32.84941482543945,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98508834838867,32.84941482543945",
-  "yandex_url": "https://yandex.com/maps/?text=SY Fotoğraf Film&ll=32.84941482543945%2C39.98508834838867&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "03f36185-63e7-41b9-a447-461df044af92",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
- },
- {
   "ad": "Sayar",
   "sektor": "fotografci",
   "kategori": "fotografci",
   "hizmet_ipuclari": [],
-  "adres": "Uğur Mumcu Cd. No:97, Çankaya",
+  "adres": null,
   "il": "Ankara",
   "ilce": "Çankaya",
   "mahalle": null,
@@ -2959,9 +3069,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4624060642",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-22",
-  "overture_id": "4b863d41-ac97-49a2-a75e-99455a55b318",
-  "alt": "etkinlik"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Simurg Ajans",
@@ -3137,18 +3245,18 @@
   "osm_url": "https://www.openstreetmap.org/node/5257075167",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Studio M",
   "sektor": "fotografci",
   "kategori": "fotografci",
   "hizmet_ipuclari": [],
-  "adres": "357. Cad. Merkez İşhanı No:159 P:13, Yenimahalle",
+  "adres": null,
   "il": "Ankara",
   "ilce": "Yenimahalle",
   "mahalle": null,
-  "telefon": "(0312) 336 15 26",
+  "telefon": null,
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -3161,9 +3269,36 @@
   "osm_url": "https://www.openstreetmap.org/node/12365117623",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-22",
-  "overture_id": "24c04398-3a65-4eab-b06b-c3d12690ae2f",
-  "alt": "etkinlik"
+  "son_gorulme": "2026-12-28"
+ },
+ {
+  "ad": "studio parking",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "D, Atapark Mahallesi, Atapark Caddesi No:21, Keçiören",
+  "il": null,
+  "ilce": "Keçiören",
+  "mahalle": null,
+  "telefon": "(0312) 581 02 03",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 40.00898361206055,
+  "lng": 32.845802307128906,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.00898361206055,32.845802307128906",
+  "yandex_url": "https://yandex.com/maps/?text=studio parking&ll=32.845802307128906%2C40.00898361206055&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "26eb7881-2754-46dc-841e-56246a09164b",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Studio Stil",
@@ -3187,7 +3322,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14430069425",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Studyo Elcin",
@@ -3269,7 +3404,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13947821943",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Ayça",
@@ -3293,18 +3428,18 @@
   "osm_url": "https://www.openstreetmap.org/node/13023092208",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Canan",
   "sektor": "fotografci",
   "kategori": "fotografci",
   "hizmet_ipuclari": [],
-  "adres": "Vatan Cd. 53/A, Yenimahalle",
+  "adres": null,
   "il": "Ankara",
   "ilce": "Yenimahalle",
   "mahalle": null,
-  "telefon": "(0312) 335 84 89",
+  "telefon": null,
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
@@ -3317,9 +3452,7 @@
   "osm_url": "https://www.openstreetmap.org/node/12645241642",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-22",
-  "overture_id": "1b1e1ebb-1ac3-4aa4-850d-49de4c92e7ff",
-  "alt": "etkinlik"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Canan",
@@ -3343,7 +3476,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13527199441",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Cemre",
@@ -3404,6 +3537,59 @@
   "son_gorulme": "2026-12-22"
  },
  {
+  "ad": "Stüdyo Çağrı",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "Kızlarpınarı Cd. No:81 D:C, Keçiören",
+  "il": null,
+  "ilce": "Keçiören",
+  "mahalle": null,
+  "telefon": "(0312) 358 75 83",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.98849105834961,
+  "lng": 32.875144958496094,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98849105834961,32.875144958496094",
+  "yandex_url": "https://yandex.com/maps/?text=Stüdyo Çağrı&ll=32.875144958496094%2C39.98849105834961&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "95fcf0db-eec8-4783-ba0b-f30e1e43d817",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
+ },
+ {
+  "ad": "Stüdyo Çağrı",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Keçiören",
+  "mahalle": null,
+  "telefon": "+90 312 358 75 83",
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9884484,
+  "lng": 32.8751935,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9884484%2C32.8751935",
+  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%87a%C4%9Fr%C4%B1%20Ankara&ll=32.8751935%2C39.9884484&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/14371357120",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-12-07",
+  "son_gorulme": "2026-12-28"
+ },
+ {
   "ad": "Stüdyo Hayat",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -3425,7 +3611,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14021746676",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Hollywood",
@@ -3449,7 +3635,7 @@
   "osm_url": "https://www.openstreetmap.org/node/13727058218",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Karanfil",
@@ -3502,7 +3688,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14506022133",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-21",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Kemal",
@@ -3526,7 +3712,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14405936042",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Mos",
@@ -3550,7 +3736,7 @@
   "osm_url": "https://www.openstreetmap.org/node/14359346137",
   "kaynak": "osm",
   "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Nehir",
@@ -3574,14 +3760,14 @@
   "osm_url": "https://www.openstreetmap.org/node/12361991537",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Nova",
   "sektor": "fotografci",
   "kategori": "fotografci",
   "hizmet_ipuclari": [],
-  "adres": "Dikmen Cd No:326, Çankaya",
+  "adres": null,
   "il": "Ankara",
   "ilce": "Çankaya",
   "mahalle": null,
@@ -3598,9 +3784,7 @@
   "osm_url": "https://www.openstreetmap.org/node/11203819539",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-22",
-  "overture_id": "08b267dd-f771-4c0b-a90d-0ad6c826aaf2",
-  "alt": "etkinlik"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Stüdyo Nücevher",
@@ -3661,6 +3845,78 @@
   "son_gorulme": "2026-12-22"
  },
  {
+  "ad": "Stüdyo Özcan",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Çankaya",
+  "mahalle": null,
+  "telefon": null,
+  "web": "https://www.instagram.com/studyoozcan/",
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.8920035,
+  "lng": 32.7015966,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8920035%2C32.7015966",
+  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%96zcan%20Ankara&ll=32.7015966%2C39.8920035&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/11127306498",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-11-03",
+  "son_gorulme": "2026-12-28"
+ },
+ {
+  "ad": "Stüdyo Özçağ",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Elmadağ",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9190983,
+  "lng": 33.2305714,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9190983%2C33.2305714",
+  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%96z%C3%A7a%C4%9F%20Ankara&ll=33.2305714%2C39.9190983&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/6515484117",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-11-03",
+  "son_gorulme": "2026-12-28"
+ },
+ {
+  "ad": "Stüdyo Özen",
+  "sektor": "fotografci",
+  "kategori": "fotografci",
+  "hizmet_ipuclari": [],
+  "adres": null,
+  "il": "Ankara",
+  "ilce": "Etimesgut",
+  "mahalle": null,
+  "telefon": null,
+  "web": null,
+  "sosyal": [],
+  "calisma_saatleri": null,
+  "randevu": null,
+  "engelli_erisimi": null,
+  "lat": 39.9359586,
+  "lng": 32.6368101,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9359586%2C32.6368101",
+  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%96zen%20Ankara&ll=32.6368101%2C39.9359586&z=17",
+  "osm_url": "https://www.openstreetmap.org/node/13782790693",
+  "kaynak": "osm",
+  "ilk_gorulme": "2026-11-03",
+  "son_gorulme": "2026-12-28"
+ },
+ {
   "ad": "Stüdyo Sami",
   "sektor": "fotografci",
   "kategori": "fotografci",
@@ -3711,132 +3967,65 @@
   "osm_url": "https://www.openstreetmap.org/node/12070868972",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
-  "ad": "Stüdyo Çağrı",
+  "ad": "SY Fotoğraf Film",
   "sektor": "fotografci",
   "kategori": "fotografci",
   "alt": "etkinlik",
   "hizmet_ipuclari": [
    "event_photography_service"
   ],
-  "adres": "Kızlarpınarı Cd. No:81 D:C, Keçiören",
+  "adres": "19 Mayıs Cd. No: 27 / B, Keçiören",
   "il": null,
   "ilce": "Keçiören",
   "mahalle": null,
-  "telefon": "(0312) 358 75 83",
+  "telefon": null,
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.98849105834961,
-  "lng": 32.875144958496094,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98849105834961,32.875144958496094",
-  "yandex_url": "https://yandex.com/maps/?text=Stüdyo Çağrı&ll=32.875144958496094%2C39.98849105834961&z=17",
+  "lat": 39.98508834838867,
+  "lng": 32.84941482543945,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.98508834838867,32.84941482543945",
+  "yandex_url": "https://yandex.com/maps/?text=SY Fotoğraf Film&ll=32.84941482543945%2C39.98508834838867&z=17",
   "osm_url": null,
   "fsq_id": null,
-  "overture_id": "95fcf0db-eec8-4783-ba0b-f30e1e43d817",
+  "overture_id": "03f36185-63e7-41b9-a447-461df044af92",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-12-22"
  },
  {
-  "ad": "Stüdyo Çağrı",
+  "ad": "Şale Global Medya Prodüksiyon",
   "sektor": "fotografci",
   "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
-  "ilce": "Keçiören",
-  "mahalle": null,
-  "telefon": "+90 312 358 75 83",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9884484,
-  "lng": 32.8751935,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9884484%2C32.8751935",
-  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%87a%C4%9Fr%C4%B1%20Ankara&ll=32.8751935%2C39.9884484&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/14371357120",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-12-07",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "Stüdyo Özcan",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
+  "alt": "etkinlik",
+  "hizmet_ipuclari": [
+   "event_photography_service"
+  ],
+  "adres": "2137. Sk. No:5 D:2, Çankaya",
+  "il": null,
   "ilce": "Çankaya",
   "mahalle": null,
-  "telefon": null,
-  "web": "https://www.instagram.com/studyoozcan/",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.8920035,
-  "lng": 32.7015966,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8920035%2C32.7015966",
-  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%96zcan%20Ankara&ll=32.7015966%2C39.8920035&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/11127306498",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "Stüdyo Özen",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
+  "telefon": "(0312) 544 69 69",
   "web": null,
   "sosyal": [],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
-  "lat": 39.9359586,
-  "lng": 32.6368101,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9359586%2C32.6368101",
-  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%96zen%20Ankara&ll=32.6368101%2C39.9359586&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/13782790693",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "Stüdyo Özçağ",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
-  "ilce": "Elmadağ",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9190983,
-  "lng": 33.2305714,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9190983%2C33.2305714",
-  "yandex_url": "https://yandex.com/maps/?text=St%C3%BCdyo%20%C3%96z%C3%A7a%C4%9F%20Ankara&ll=33.2305714%2C39.9190983&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/6515484117",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "lat": 39.915626525878906,
+  "lng": 32.76970291137695,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.915626525878906,32.76970291137695",
+  "yandex_url": "https://yandex.com/maps/?text=Şale Global Medya Prodüksiyon&ll=32.76970291137695%2C39.915626525878906&z=17",
+  "osm_url": null,
+  "fsq_id": null,
+  "overture_id": "7090c3b1-28de-40d9-a547-e03d46953251",
+  "kaynak": "overture",
+  "ilk_gorulme": "2026-11-26",
+  "son_gorulme": "2026-12-22"
  },
  {
   "ad": "Tales Of Wed",
@@ -3918,7 +4107,7 @@
   "osm_url": "https://www.openstreetmap.org/node/62674171",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "VE44 Ankara Plato İncek",
@@ -4035,7 +4224,7 @@
   "osm_url": "https://www.openstreetmap.org/node/4978557426",
   "kaynak": "osm",
   "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
+  "son_gorulme": "2026-12-28"
  },
  {
   "ad": "Zarif Kare Fotoğrafçılık / Vesikalık-Düğün-Nişan",
@@ -4093,210 +4282,6 @@
   "overture_id": "973372dd-09f1-4aa2-8b90-56d61884cf43",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "dema stüdyoları",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.8698746,
-  "lng": 32.8276197,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8698746%2C32.8276197",
-  "yandex_url": "https://yandex.com/maps/?text=dema%20st%C3%BCdyolar%C4%B1%20Ankara&ll=32.8276197%2C39.8698746&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/11206702643",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "inn White Ankara",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "Yaylabağ Mahallesi Yaylabağ Küme Evleri no: 375 Gölbaşı/Ankara, Gölbaşı",
-  "il": null,
-  "ilce": "Gölbaşı",
-  "mahalle": null,
-  "telefon": null,
-  "web": "https://instagram.com/sevenweddingcom?igshid=xu6wkne0znyj",
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.8171272277832,
-  "lng": 32.86015701293945,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.8171272277832,32.86015701293945",
-  "yandex_url": "https://yandex.com/maps/?text=inn White Ankara&ll=32.86015701293945%2C39.8171272277832&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "5300fb7b-21c7-46d8-af7f-321018e96587",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "studio parking",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "D, Atapark Mahallesi, Atapark Caddesi No:21, Keçiören",
-  "il": null,
-  "ilce": "Keçiören",
-  "mahalle": null,
-  "telefon": "(0312) 581 02 03",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 40.00898361206055,
-  "lng": 32.845802307128906,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=40.00898361206055,32.845802307128906",
-  "yandex_url": "https://yandex.com/maps/?text=studio parking&ll=32.845802307128906%2C40.00898361206055&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "26eb7881-2754-46dc-841e-56246a09164b",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "Çınar Fotoğrafçılık",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "hizmet_ipuclari": [],
-  "adres": null,
-  "il": "Ankara",
-  "ilce": "Etimesgut",
-  "mahalle": null,
-  "telefon": null,
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.9491186,
-  "lng": 32.6400617,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.9491186%2C32.6400617",
-  "yandex_url": "https://yandex.com/maps/?text=%C3%87%C4%B1nar%20Foto%C4%9Fraf%C3%A7%C4%B1l%C4%B1k%20Ankara&ll=32.6400617%2C39.9491186&z=17",
-  "osm_url": "https://www.openstreetmap.org/node/14273721146",
-  "kaynak": "osm",
-  "ilk_gorulme": "2026-11-03",
-  "son_gorulme": "2026-12-21"
- },
- {
-  "ad": "İlkadım Stüdyo",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "Sokullu Mehmet Paşa Cd. 61/a, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": "(0312) 482 00 86",
-  "web": "http://www.ilkadimstudyo.com/",
-  "sosyal": [
-   {
-    "tur": "instagram",
-    "deger": "https://instagram.com/ilkadimstudyo"
-   }
-  ],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.888954162597656,
-  "lng": 32.83651351928711,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.888954162597656,32.83651351928711",
-  "yandex_url": "https://yandex.com/maps/?text=İlkadım Stüdyo&ll=32.83651351928711%2C39.888954162597656&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "4e50cb47-5fe5-49ae-845c-d3b30072c9ae",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
- },
- {
-  "ad": "İncek Boğaz Ankara Fotoğraf Platosu | Düğün Fotoğraf Dış Çekim | Evlilik Teklifi",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "Taşpınar Mahallesi No:1/B",
-  "il": null,
-  "ilce": null,
-  "mahalle": null,
-  "telefon": null,
-  "web": "https://incekbogazplato.com/",
-  "sosyal": [
-   {
-    "tur": "instagram",
-    "deger": "https://instagram.com/incekbogazplato"
-   }
-  ],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.800907135009766,
-  "lng": 32.782318115234375,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.800907135009766,32.782318115234375",
-  "yandex_url": "https://yandex.com/maps/?text=İncek Boğaz Ankara Fotoğraf Platosu | Düğün Fotoğraf Dış Çekim | Evlilik Teklifi&ll=32.782318115234375%2C39.800907135009766&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "71798e7a-36f7-4a7a-8957-047e0f21b086",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22",
-  "logo": "https://incekbogazplato.com/wp-content/uploads/2025/01/incekbogaz-logo.png"
- },
- {
-  "ad": "Şale Global Medya Prodüksiyon",
-  "sektor": "fotografci",
-  "kategori": "fotografci",
-  "alt": "etkinlik",
-  "hizmet_ipuclari": [
-   "event_photography_service"
-  ],
-  "adres": "2137. Sk. No:5 D:2, Çankaya",
-  "il": null,
-  "ilce": "Çankaya",
-  "mahalle": null,
-  "telefon": "(0312) 544 69 69",
-  "web": null,
-  "sosyal": [],
-  "calisma_saatleri": null,
-  "randevu": null,
-  "engelli_erisimi": null,
-  "lat": 39.915626525878906,
-  "lng": 32.76970291137695,
-  "maps_url": "https://www.google.com/maps/search/?api=1&query=39.915626525878906,32.76970291137695",
-  "yandex_url": "https://yandex.com/maps/?text=Şale Global Medya Prodüksiyon&ll=32.76970291137695%2C39.915626525878906&z=17",
-  "osm_url": null,
-  "fsq_id": null,
-  "overture_id": "7090c3b1-28de-40d9-a547-e03d46953251",
-  "kaynak": "overture",
-  "ilk_gorulme": "2026-11-26",
   "son_gorulme": "2026-12-22"
  }
 ]

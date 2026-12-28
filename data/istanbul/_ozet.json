@@ -1,29 +1,25 @@
 {
   "sehir": "Istanbul",
-  "tarih": "2026-12-21",
+  "tarih": "2026-12-28",
   "kaynak": "© OpenStreetMap katkıcıları (ODbL)",
   "parca_sayisi": 39,
-  "hatali_parca": [
-    "Maltepe: Overpass uc noktalarinin hepsi bos/gedikli dondu",
-    "Kadıköy: Overpass uc noktalarinin hepsi bos/gedikli dondu",
-    "Beşiktaş: Overpass uc noktalarinin hepsi bos/gedikli dondu"
-  ],
+  "hatali_parca": [],
   "sektorler": {
-    "dis-klinigi": 9756,
-    "klinik": 28642,
-    "guzellik-salonu": 17771,
-    "kuafor": 36068,
-    "spor-salonu": 11049,
-    "spa-masaj": 1808,
-    "dovme": 1981,
-    "veteriner": 2026,
-    "psikoloji": 875,
-    "diyetisyen": 440,
-    "fizyoterapi": 230,
-    "tamamlayici-tip": 10,
-    "egitim-kurs": 4384,
-    "optik": 1059,
-    "fotografci": 515
+    "dis-klinigi": 9876,
+    "klinik": 29030,
+    "guzellik-salonu": 17998,
+    "kuafor": 36705,
+    "spor-salonu": 11297,
+    "spa-masaj": 1849,
+    "dovme": 2007,
+    "veteriner": 2053,
+    "psikoloji": 924,
+    "diyetisyen": 468,
+    "fizyoterapi": 251,
+    "tamamlayici-tip": 11,
+    "egitim-kurs": 4512,
+    "optik": 1129,
+    "fotografci": 583
   },
-  "toplam": 116614
+  "toplam": 118693
 }
