@@ -3562,7 +3562,8 @@
   "overture_id": "bbfd83af-db43-4dff-8e55-b1310373a125",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://s.pinimg.com/webapp/logo_transparent_144x144-3da7a67b.png"
  },
  {
   "ad": "Caner Çağlar",
@@ -13229,7 +13230,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.tattoosapiens.art/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/tattoosapiens.art"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13477,7 +13483,12 @@
   "mahalle": null,
   "telefon": "(0242) 753 39 32",
   "web": "http://www.tattoodragos.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/tattoodragos"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

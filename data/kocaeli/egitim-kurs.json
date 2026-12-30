@@ -5733,9 +5733,14 @@
   "il": null,
   "ilce": null,
   "mahalle": null,
-  "telefon": null,
+  "telefon": "4448365",
   "web": "http://www.teol.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/teoldilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5749,7 +5754,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "0ef8498b-201e-43a7-bd9b-0ef902e6d309",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.teol.com.tr/wp-content/uploads/2024/03/cropped-T-Logo-180x180.png"
  },
  {
   "ad": "The English Institute of California",

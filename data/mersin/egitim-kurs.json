@@ -5918,7 +5918,12 @@
   "mahalle": null,
   "telefon": "(0850) 611 09 23",
   "web": "http://www.teol.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/teoldilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -5931,7 +5936,8 @@
   "overture_id": "c966b552-dd78-4e9e-bbd0-6a402ea1ebbd",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.teol.com.tr/wp-content/uploads/2024/03/cropped-T-Logo-180x180.png"
  },
  {
   "ad": "TOEFL",

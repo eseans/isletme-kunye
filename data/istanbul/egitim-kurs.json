@@ -128243,7 +128243,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.kazanim-k12.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/alfayez_schools"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -128256,7 +128261,8 @@
   "overture_id": "88325ed4-fbeb-458f-aeff-fd64e8878dab",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://kazanim-k12.com/wp-content/uploads/2022/12/cropped-Layer-0-180x180.png"
  },
  {
   "ad": "مدرسة أوز سيركجي لتعليم القيادة",

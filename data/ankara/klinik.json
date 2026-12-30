@@ -7085,7 +7085,8 @@
   "fsq_id": "4efc113e4690a04b13a0d92f",
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
-  "son_gorulme": "2026-11-05"
+  "son_gorulme": "2026-11-05",
+  "logo": "https://www.acibadem.com.tr/images/acibadem-saglik-grubu.png"
  },
  {
   "ad": "Acıbadem Ankara Hastanesi",
@@ -12505,8 +12506,13 @@
   "mahalle": null,
   "telefon": "(0312) 230 86 73",
   "web": "http://aktifyasam.com.tr",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/aktif_yasam_ftr"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-21:00; Tu 09:00-21:00; We 09:00-21:00; Th 09:00-21:00; Fr 09:00-21:00; Sa 09:00-18:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 39.92346122749965,
@@ -12518,7 +12524,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "c2ca1321-7e76-4697-8f10-70bdc056d1cf"
+  "overture_id": "c2ca1321-7e76-4697-8f10-70bdc056d1cf",
+  "logo": "https://www.aktifyasam.com.tr/assests/logo-aktif.png"
  },
  {
   "ad": "Aktif Yaşam Kulübü",

@@ -2468,7 +2468,12 @@
   "mahalle": null,
   "telefon": "(0850) 611 04 96",
   "web": "http://www.teol.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/teoldilokullari"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -2482,7 +2487,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "997fa46e-0803-4fc1-9a65-c91ed8554fa8",
-  "alt": "dil-kursu"
+  "alt": "dil-kursu",
+  "logo": "https://www.teol.com.tr/wp-content/uploads/2024/03/cropped-T-Logo-180x180.png"
  },
  {
   "ad": "Teol Dil Okulları Genel Merkez",

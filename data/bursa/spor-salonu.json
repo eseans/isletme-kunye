@@ -17478,7 +17478,7 @@
   "telefon": null,
   "web": "http://www.gympark.com.tr/",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 08:30-23:00; Tu 08:30-23:00; We 08:30-23:00; Th 08:30-23:00; Fr 08:30-23:00; Sa 10:00-20:00; Su 10:00-15:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.21573257446289,
@@ -17508,7 +17508,7 @@
   "telefon": null,
   "web": "http://www.gympark.com.tr/",
   "sosyal": [],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 08:30-23:00; Tu 08:30-23:00; We 08:30-23:00; Th 08:30-23:00; Fr 08:30-23:00; Sa 10:00-20:00; Su 10:00-15:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 40.21891784667969,
@@ -24678,7 +24678,8 @@
   "overture_id": "abe48bad-8140-498c-8189-23f647b04556",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://latam-files.hostgator.com/system/temporary-page/images/favicons/favicon-120.png"
  },
  {
   "ad": "My Wellness Sport Club",
@@ -25226,7 +25227,12 @@
   "mahalle": null,
   "telefon": "(0224) 245 68 00",
   "web": "http://www.nilfit.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/bursanilfit"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

@@ -2498,8 +2498,13 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.dostpetshop.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/dostpetshop"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:30-21:00; Tu 09:30-21:00; We 09:30-21:00; Th 09:30-21:00; Fr 09:30-21:00; Sa 09:30-21:00; Su 15:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 37.83296585083008,

@@ -13602,7 +13602,7 @@
     "deger": "https://instagram.com/demirpencesportcenter"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 10:00-23:00; Tu 10:00-23:00; We 10:00-23:00; Th 10:00-23:00; Fr 10:00-23:00; Sa 10:00-23:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.88695526123047,
@@ -13614,7 +13614,8 @@
   "overture_id": "2c29a1ee-1174-4a9d-8b69-096eae384bd9",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://demirpencesportcenter.com/wp-content/plugins/demirpence-site/assets/img/logo-dpsc.png"
  },
  {
   "ad": "Demirspor Fitness",
@@ -13892,7 +13893,7 @@
     "deger": "https://instagram.com/dincalyagymworld"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 06:00-23:00; Tu 06:00-23:00; We 06:00-23:00; Th 06:00-23:00; Fr 06:00-23:00; Sa 06:00-23:00; Su 09:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.90113067626953,
@@ -13904,7 +13905,8 @@
   "overture_id": "00095c81-dba9-4b1b-8672-a79f592d513e",
   "kaynak": "overture",
   "ilk_gorulme": "2026-11-26",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.dincalyagym.com.tr/assets/img/logo.svg?v=1796810764"
  },
  {
   "ad": "DiveEx Dive Center",
@@ -37641,7 +37643,12 @@
   "mahalle": null,
   "telefon": "(0242) 228 18 82",
   "web": "https://playstudyo.fit/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/playstudyo_kurumsal"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

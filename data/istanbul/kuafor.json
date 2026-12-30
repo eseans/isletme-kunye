@@ -925152,7 +925152,12 @@
   "mahalle": null,
   "telefon": "(0212) 284 68 62",
   "web": "http://www.trio.com.tr",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/trioulus"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -925165,7 +925170,8 @@
   "kaynak": "foursquare",
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
-  "overture_id": "1f31f1bf-c294-4425-87a8-a5f1cd5630f6"
+  "overture_id": "1f31f1bf-c294-4425-87a8-a5f1cd5630f6",
+  "logo": "https://www.trio.com.tr/wp-content/uploads/2024/01/cropped-trio-favicon-180x180.png"
  },
  {
   "ad": "Trio Kuafor By Özcan Çolak",
@@ -926265,9 +926271,14 @@
   "il": null,
   "ilce": "Küçükçekmece",
   "mahalle": null,
-  "telefon": null,
+  "telefon": "0212 401 34 72",
   "web": "http://www.tuenkuafor.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/tuenbeauty"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,

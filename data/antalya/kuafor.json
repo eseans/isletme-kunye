@@ -15921,7 +15921,8 @@
   "overture_id": "dce09a25-cb35-41ee-8d3e-5d5609d41a61",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.baceskuafor.com/skin/logo/wwwbaceskuaforcom/logo.webp"
  },
  {
   "ad": "Baces Kuaför",
@@ -17258,8 +17259,13 @@
   "mahalle": null,
   "telefon": "(0850) 703 58 84",
   "web": "https://barberstown.com/",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/barberstown"
+   }
+  ],
+  "calisma_saatleri": "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.885746002197266,
@@ -17271,7 +17277,8 @@
   "overture_id": "3c1d83cf-aad1-4dac-96a8-de2cb9f85ae4",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://barberstown.com/wp-content/uploads/2021/09/barberstown-logo-1.png"
  },
  {
   "ad": "BarbersTown®",

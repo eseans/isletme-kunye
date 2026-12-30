@@ -513,8 +513,13 @@
   "mahalle": null,
   "telefon": "(0242) 349 22 99",
   "web": "http://www.acapellasanatevi.com",
-  "sosyal": [],
-  "calisma_saatleri": null,
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/acapellasanatevi"
+   }
+  ],
+  "calisma_saatleri": "Mo 09:00-20:00; Tu 09:00-20:00; We 09:00-20:00; Th 09:00-20:00; Fr 09:00-20:00; Sa 09:00-20:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.861692,
@@ -527,7 +532,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "0d96e865-aca5-4b03-9bca-e4e15c9e1d51",
-  "alt": "sanat"
+  "alt": "sanat",
+  "logo": "https://acapellasanatevi.com/assets/logo.webp"
  },
  {
   "ad": "Activelife Event Dance Studio",
@@ -1178,7 +1184,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "1cceee5f-176a-4fd4-a5c1-800e2678bd5b",
-  "alt": "surucu-kursu"
+  "alt": "surucu-kursu",
+  "logo": "https://aksumtsk.com/img/logo/aksu.svg"
  },
  {
   "ad": "Aktan Sürücü Kursları",
@@ -4830,7 +4837,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.chitchat.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/chitchatcourse"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -10602,7 +10614,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://multidil.com.tr/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/multidil"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -12829,7 +12846,7 @@
     "deger": "https://instagram.com/sevgimmtsk"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 08:00-19:00; Tu 08:00-19:00; We 08:00-19:00; Th 08:00-19:00; Fr 08:00-19:00; Sa 08:00-19:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.85382365483759,
@@ -12842,7 +12859,8 @@
   "ilk_gorulme": "2026-11-05",
   "son_gorulme": "2026-12-22",
   "overture_id": "a6fed683-f5d1-4fdc-baa3-8e4e234dc85d",
-  "alt": "surucu-kursu"
+  "alt": "surucu-kursu",
+  "logo": "https://sevgimsurucukursu.com/uploads/logo-web.png"
  },
  {
   "ad": "Sevimli Surucu Kursu",
@@ -14134,7 +14152,12 @@
   "mahalle": null,
   "telefon": "(0242) 248 48 19",
   "web": "http://www.taa-antalya.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/supraslot"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -17038,7 +17061,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://www.unalozdaldilkursu.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/unal.ozdal"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -17051,7 +17079,8 @@
   "overture_id": "1e819bb7-7c25-4f97-a72b-2feca2ae1859",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://unalozdaldilkursu.com/wp-content/uploads/2024/09/unalhocaicon.png"
  },
  {
   "ad": "Özel Üç Yildiz ve Altinkum Is Makineleri Operatorluk Kursu Eğitim Alani",

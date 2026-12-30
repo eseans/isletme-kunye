@@ -13495,7 +13495,12 @@
   "mahalle": null,
   "telefon": "(0212) 873 00 20",
   "web": "https://www.elitveteriner.com",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/elitveterinerklinigi"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -13508,7 +13513,8 @@
   "overture_id": "efaff8c8-059b-4c6a-8b39-bc5d41ab6cf8",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://www.elitveteriner.com/wp-content/uploads/2022/07/nazilli_veteriner.png"
  },
  {
   "ad": "Derya Veteriner Kliniği Ve Pet Kuaför",

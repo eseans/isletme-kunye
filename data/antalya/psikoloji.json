@@ -621,7 +621,7 @@
     "deger": "https://instagram.com/antalyapsikologofisi"
    }
   ],
-  "calisma_saatleri": null,
+  "calisma_saatleri": "Mo 08:00-22:00; Tu 08:00-22:00; We 08:00-22:00; Th 08:00-22:00; Fr 08:00-22:00; Sa 08:00-22:00; Su 08:00-22:00",
   "randevu": null,
   "engelli_erisimi": null,
   "lat": 36.87035369873047,
@@ -4091,7 +4091,12 @@
   "mahalle": null,
   "telefon": null,
   "web": "http://Www.psikolojievim.com/",
-  "sosyal": [],
+  "sosyal": [
+   {
+    "tur": "instagram",
+    "deger": "https://instagram.com/psikolojiievim"
+   }
+  ],
   "calisma_saatleri": null,
   "randevu": null,
   "engelli_erisimi": null,
@@ -4104,7 +4109,8 @@
   "overture_id": "c3903937-660c-4feb-8381-60c05ba0adf1",
   "kaynak": "overture",
   "ilk_gorulme": "2026-12-22",
-  "son_gorulme": "2026-12-22"
+  "son_gorulme": "2026-12-22",
+  "logo": "https://static.parastorage.com/client/pfavico.ico"
  },
  {
   "ad": "Özel Sağlık Meslek Hizmet Birimi - Klinik Psikolog İrem Nur Sabancı",
