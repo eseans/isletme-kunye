@@ -108,6 +108,10 @@ for ks in kume.values():
   for k in ks:
     for i, v in DUZELT.get(k[7], {}).items():
       if i.isdigit(): k[int(i)] = v
+# Sahibinin istegiyle eklenen kayitlar (eklenen.json; Turkiye'yi scripts/sahip_istekleri.mjs isler).
+EKLE = json.load(open('eklenen.json', encoding='utf-8')) if os.path.exists('eklenen.json') else []
+for e in EKLE:
+  if e['ulke'] == 'es' and e['kayit'][7] not in KALDIR: kume.setdefault((e['il'], e['sektor']), []).append(list(e['kayit']))
 ozet = []
 os.makedirs('site/es', exist_ok=True)
 for (prov, sek), ks in kume.items():

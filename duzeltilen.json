@@ -1,11 +1,68 @@
 {
- "_not": "Isletme sahibinin istegiyle duzeltilen alanlar (id -> {alan_indeksi: deger}). 0 ad, 3 web, 8 instagram, 9 adres.",
+ "_not": "Isletme sahibinin istegiyle duzeltilen alanlar (id -> {alan_indeksi: deger}). 0 ad, 1 ilce, 2 telefon, 3 web, 4 enlem, 5 boylam, 8 instagram, 9 adres, 12 logo.",
  "73aa91d8dae3420a8e2a3fdd78f0d225": {
   "0": "7STAR BARBERSHOP",
-  "9": "Carrer de Joaquim Ruyra 18-22, Local 2, 08918 Badalona",
-  "8": "7starbarberbcn",
   "3": "",
+  "8": "7starbarberbcn",
+  "9": "Carrer de Joaquim Ruyra 18-22, Local 2, 08918 Badalona",
   "tarih": "2026-12-09",
   "neden": "sahibi istedi (WhatsApp, Celal)"
+ },
+ "4554bc743a574ce0a022c1b36a7dad08": {
+  "1": "Bakırköy",
+  "3": "https://www.applemedmedical.com/",
+  "4": 40.9909,
+  "5": 28.835,
+  "9": "NEF 22 Ataköy, Ataköy 7-8-9-10. Kısım Mah. Çobançeşme E-5 Yan Yol Cad. D Blok Daire: 42, Bakırköy",
+  "tarih": "2027-01-01",
+  "neden": "sahibi istedi: tasindi (e-posta); adres ve konum kendi sitesinden"
+ },
+ "8099db8771e04e5f82c51568b5ddfbe6": {
+  "0": "YES CLUB BARBER",
+  "3": "https://yesclubbarber.es/",
+  "4": 40.3255,
+  "5": -3.8569,
+  "9": "Calle Baleares 16, 28937 Móstoles",
+  "tarih": "2027-01-01",
+  "neden": "sahibi istedi (e-posta 2026-12-30)"
+ },
+ "2054b17c2a4f487787fa573e7ad53e82": {
+  "0": "Dr. Oğuz Uçar Medical Aesthetic Clinic",
+  "3": "https://www.droguzucar.com/",
+  "9": "İsmet İnönü-1 Cad. 732. Sok. Aypalas Residence Kat: 4 No: 34/36, Tepebaşı",
+  "tarih": "2027-01-01",
+  "neden": "sahibi istedi (e-posta 2026-12-30); adres kendi sitesinden"
+ },
+ "82302ba87e324cd7bec9bd8e3dc46e47": {
+  "0": "Uzm. Dr. Halit Abdullah Muayenehanesi",
+  "9": "Toros Mah. 805. Sok. No:14 Kurgu Plaza 1, Daire 2, Konyaaltı",
+  "tarih": "2027-01-01",
+  "neden": "sahibi istedi (e-posta 2026-12-28)"
+ },
+ "e430f4b78cb34d0fab633976198419ea": {
+  "3": "https://doctorkarabat.com/",
+  "tarih": "2027-01-01",
+  "neden": "sahibi istedi (e-posta 2026-12-26)"
+ },
+ "cb0e5ab4787549f1bd97746cd9468ca0": {
+  "3": "",
+  "8": "",
+  "12": "",
+  "tarih": "2027-01-01",
+  "neden": "sahibi istedi (e-posta 2026-12-21): baska hekimin sitesi, instagrami ve logosu"
+ },
+ "13c9cc4ae3f1471c9ce3ff3d3452fd9e": {
+  "9": "Calle Carrera de las Angustias, 13 y 5, 29740 Torre del Mar, Málaga",
+  "tarih": "2027-01-01",
+  "neden": "sahibi istedi (e-posta 2026-12-05)"
+ },
+ "672b80b6c089912a65551833": {
+  "1": "Gaziemir",
+  "3": "https://www.bohemveterinerklinigi.com/",
+  "4": 38.3288,
+  "5": 27.1268,
+  "9": "Gazi Mah. Hasan Güven Cad. Çiçekkent Sitesi No:100/A, Gaziemir",
+  "tarih": "2027-01-01",
+  "neden": "tasindi (e-posta 2026-11-25); adres ve konum kendi sitesinden"
  }
 }

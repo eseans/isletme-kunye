@@ -26,6 +26,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSy
 import { join } from 'node:path'
 import { createHash } from 'node:crypto'
 import { slugla, telefonTemizle } from '../topla.mjs'
+import { istekleriOku, istekleriUygula } from './sahip_istekleri.mjs'
 
 // 81 il (iller.json); hangi illerde veri varsa o iller yayina girer.
 const IL_AD = Object.fromEntries(JSON.parse(readFileSync('iller.json', 'utf8')).map(([s, a]) => [s, a]))
@@ -84,6 +85,7 @@ export const DUZELT = [
   ['veteriner', kelime('veteriner|vet')],
   ['optik', kelime('optik|gözlükçü')],
 ]
+const istek = istekleriOku()
 const tasinan = {}
 // Coklu sektorlu isletmenin kalacagi sektor: ozelden genele.
 const ONCELIK = ['dis-klinigi', 'diyetisyen', 'psikoloji', 'fizyoterapi', 'veteriner', 'optik', 'dovme', 'fotografci',
@@ -137,6 +139,8 @@ for (const sehir of readdirSync('data')) {
       return false
     })
   }
+  // 4) Isletme sahibinin istekleri (kaldirilan/duzeltilen/eklenen.json) son sozu soyler.
+  istekleriUygula(kumeler, 'tr', sehir, istek)
   for (const sektor of Object.keys(kumeler)) {
     if (!kumeler[sektor].length) continue
     // 5'ten az kayitli liste ince sayfa: yayinda ama sitemap'te yok (worker noindex verir).
